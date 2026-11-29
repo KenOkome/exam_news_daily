@@ -1,0 +1,345 @@
+{
+  "date": "2026-11-29",
+  "updated_at": "11月29日 09:36",
+  "categories": {
+    "junior": {
+      "report": {
+        "title": "2027年中学受験最新動向：午後入試・英語・併願戦略の全貌",
+        "summary": "直近1週間は合不合判定テストの偏差値判明や大手塾幹部による最新動向の解説が相次ぎました。午後入試の活用や英語型・帰国生入試の拡大、人気校の併願動向が浮き彫りとなり、受験生は出願と過去問演習の本格的な見直しを迫られています。",
+        "key_trends": "慶應中等部などの女子人気校や、広尾学園小石川・安田学園の狙い目入試回が注目を集めています。また、千葉県立中では千葉・東葛飾で志願者数が増加傾向にあり、法政大系列校化による女子校の過去問需要の変化など、併願パターン構築に直結する動きが加速しています。",
+        "advice": "模試の判定結果と直近の過去問正答率のギャップを分析し、得点源と失点分野の対策を急ぎましょう。1月校の安易な「模試代わり受験」は避け、進学意志のある学校に絞った出願計画の作成と、時事問題対策や英語資格の早期確認を徹底してください。",
+        "analyzed_at": "11/29 09:36"
+      },
+      "news": [
+        {
+          "id": "5a6c6acd8c",
+          "category_id": "junior",
+          "title": "難関中学校で類題の実績！─2027年度中学入試に向けて、2026年重大ニュースを“得点源”にするTOMAS「コレ時事オンライン講座」配信中",
+          "headline": "TOMAS、2026年時事を的中へ導くオンライン講座配信",
+          "points": [
+            "2027年度中学入試を見据え、2026年の重大ニュースを難関校の合格点へと直結させる特化型講座。",
+            "過去の難関中での高い類題的中実績を背景に、効率的な時事問題対策として直前期の得点源を確立。"
+          ],
+          "takeaway": "時事問題の対策を後回しにせず、今のうちから重要ニュースの背景まで深く理解する学習を取り入れましょう。",
+          "source": "PR TIMES",
+          "pub_date": "11/26 18:30",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14bERMc2lZSFVGTjYyNndnMVlwa3kySHhBRXh0QW5fMXo0WGNwWXB5TG0tdGYyVHpad1F2Yk9LRXlBcWFtTHFmeENxTXRNeFhhM1I5U1UwVUhLRzVfU1VxblhNLTI4MFZRUnc?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "847ee091b1",
+          "category_id": "junior",
+          "title": "【2027年中学受験】何が変わる？ 午後入試・英語・併願校選び…SAPIX本部長が最新動向を解説",
+          "headline": "2027年中受は午後入試と英語が鍵に",
+          "points": [
+            "SAPIX本部長が2027年入試の最新動向として午後入試の拡大と英語選択の重要性を指摘している。",
+            "多様化する試験方式に対応するため、従来とは異なるスケジュール管理や併願校選びが求められる。"
+          ],
+          "takeaway": "英語型入試を検討する家庭は早期の資格取得を確認し、午後入試の疲労度も考慮した綿密な併願パターンを作成しましょう。",
+          "source": "リセマム",
+          "pub_date": "11/26 14:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mblJDWHBsQTNFM3NOblktaVg5emhqRHhGMEpVMmJyZzdpUUxSNmNsd1JLSW9yNnNIODRUY2N6YUFzOFB1MXNfemRBTEVEN1BOYTNuMEJrVkNPZ0NQ?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "0e15aa7bae",
+          "category_id": "junior",
+          "title": "【中学受験2027】人気校の併願先は…四谷大塚「第5回合不合」トップ20",
+          "headline": "四谷大塚合不合から分析する最難関校の併願戦略",
+          "points": [
+            "第5回合不合判定テストのデータに基づき、人気校の具体的な併願先上位20校が判明した。",
+            "首都圏の難関校を目指す受験生にとって、最新の併願パターンを把握することは直前期の出願校選定に直結する。"
+          ],
+          "takeaway": "模試の判定だけでなく、上位校の実際の併願動向を踏まえて第2志望以下の過去問演習の優先順位を再調整してください。",
+          "source": "リセマム",
+          "pub_date": "11/26 10:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vVG14bHItajJUNjVrZHJMS3dQRld1NWlsTm1CWVBKYUlESFMwSEJfT3hBZE51R2tpeTZUaTg3V01qaDlxMnQzXzVuY2gydGRwZml3cDFiTG1jMm5k?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "11314dff2c",
+          "category_id": "junior",
+          "title": "【中学受験2027】四谷大塚、第5回合不合判定テスト（11/15実施）偏差値…筑駒74・桜蔭70",
+          "headline": "第5回合不合テストの難関校最新偏差値が判明",
+          "points": [
+            "四谷大塚が11月15日に実施した第5回合不合判定テストの偏差値が公表され、筑駒が74、桜蔭が70となった。",
+            "秋以降の受験生全体の学力層の移動や志望校別の位置づけを正確に測るための極めて重要な指標となる。"
+          ],
+          "takeaway": "今回の偏差値と判定を直近の過去問正答率と突き合わせ、得点源と失点分野のギャップを早期に埋める対策を徹底しましょう。",
+          "source": "リセマム",
+          "pub_date": "11/25 19:03",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IWm83cDRTc0xROFU2NzhydnU3dHUzd0UtY3BrVTJvSnB3djMyMDVfR3Rja2FkN2JGRkZKcWZIa0QxVUlJV3R1Y1JHUGJiMFB2cWFvaWF5bFYxeTRw?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "b51503b384",
+          "category_id": "junior",
+          "title": "女子人気が高まる「慶應義塾中等部」、好調な「広尾学園小石川」「安田学園」の狙い目入試回 東京共学校1【首都圏中学入試2027】",
+          "headline": "慶應中等部と広尾小石川・安田学園の狙い目入試回",
+          "points": [
+            "女子人気が急上昇する慶應中等部をはじめ、好調な広尾学園小石川や安田学園の具体的な狙い目入試回が解説された。",
+            "東京の共学校人気が過熱する中で、合格確率を高めるための正確な入試回選びが合否を分けるカギになる。"
+          ],
+          "takeaway": "志望校の倍率変動を見据え、複数回チャンスがある学校はどの回を受験するか過去問の相性も含めて今すぐ決定してください。",
+          "source": "ダイヤモンド・オンライン",
+          "pub_date": "11/24 16:00",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16cVFNczlTRm9sU2pWa2lySmRVek4xeWdSV013VHdpV2Y2UVJuSnJSRlU0QktCVnptc3dNVGsxTXAyaFdtMmJZU19QYTc?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "2342728d59",
+          "category_id": "junior",
+          "title": "【中学受験】「1月入試を模試代わりに受験」は本当にタイパがいい？ ベテラン講師が明かすデメリット",
+          "headline": "1月入試の模試代わり受験に潜む致命的リスク",
+          "points": [
+            "埼玉・千葉などの1月入試を単なる模試感覚で安易に受験することには、不合格によるメンタル崩壊などの大きなデメリットが存在する。",
+            "本番特有の緊張感や合格実績づくりとしての有効性がある一方で、過度な併願校設定が生徒の自信を削ぐ原因になり得る。"
+          ],
+          "takeaway": "1月校は腕試しではなく必ず進学意志のある学校のみを選定し、直前のモチベーション管理を最優先にした出願戦略を構築しましょう。",
+          "source": "au Webポータル",
+          "pub_date": "11/16 17:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90Z3doaEZXcHpjNkNWTUdzNU5FcC1qcURVTmkyMUdQQVB4a1BlZGZtSTFLYXZCQ181UXdQN2hWaXFvWXdUcjNaQkJEVVJ5eWxBQTY1VU95TkFGbjZ3SWZMWDNyZU1wNEhXY1BtR2Jn?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        }
+      ]
+    },
+    "high": {
+      "report": {
+        "title": "首都圏高校入試の最新動向と多様化する進路選択のポイント",
+        "summary": "直近1週間は、不登校生や内申点に不安を持つ生徒向けの支援制度や特別選抜に関する情報が相次いで発信されています。千葉県の地域連携アクティブスクールや都立のチャレンジスクールなど、従来の学力や内申点に依存しない多様な進路選択の重要性が高まっています。",
+        "key_trends": "千葉県や東京都において、不登校や欠席日数に配慮した進学支援、内申点不要の入試制度に関するオンラインセミナーや解説が活発化しています。また、都立高校のTIPSフォーラム開催や神奈川の定時制データ公開など、受験生が客観的な数値や最新傾向を把握しやすい環境が整いつつあります。",
+        "advice": "不登校や内申点に不安のある受験生と保護者は、作文や面接重視の入試制度に関するオンライン説明会や個別相談会へ積極的に参加してください。模試の得点や公開されたデータをもとに自身の立ち位置を確認し、早期に個別面談の準備を進めましょう。",
+        "analyzed_at": "11/29 09:36"
+      },
+      "news": [
+        {
+          "id": "051e6ac1ab",
+          "category_id": "high",
+          "title": "【12/2(水)無料オンライン】千葉県・不登校からの高校進学！地域連携アクティブスクール超徹底解説〜通信制・定時制・私立高校との比較も紹介〜",
+          "headline": "千葉県の不登校生向け進学支援！地域連携アクティブスクールの全貌",
+          "points": [
+            "不登校経験者が進学しやすい地域連携アクティブスクールの仕組みを網羅的に解説する無料オンラインイベント。",
+            "通信制高校や定時制、一般私立高校との具体的な比較を通じて、生徒に最適な選択肢を見極めるための判断材料を提供。"
+          ],
+          "takeaway": "不登校からの進路選択で悩む保護者は参加し、多様な選択肢の特徴を把握した上で個別面談に備えましょう。",
+          "source": "PR TIMES",
+          "pub_date": "11/27 11:30",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Kd2VZQlNUQkNKLVNoam1uRnhtQktsMUVXLU1KZGdqRmQ4RU5aTGIyaElCcmZLcjhIQkh1bk1JX05tNzlFVTBkeWp4ZnNUUzhYUnFFODJuZGVxZUdIeE1lcTF2NExQZXp6QXc?oc=5",
+          "is_new": false,
+          "badge_label": "📍千葉注目",
+          "badge_cls": "badge-chiba"
+        },
+        {
+          "id": "d689490972",
+          "category_id": "high",
+          "title": "「都立高校TIPSフォーラム2026」12月19日（土）、有明GYM-EXで開催",
+          "headline": "都立高校入試の最新動向を網羅！有明GYM-EXでTIPSフォーラム開催",
+          "points": [
+            "都立高校受験の必須情報や攻略法が集結する大規模な「都立高校TIPSフォーラム2026」が12月19日に有明GYM-EXで開催。",
+            "最新の入試傾向や対策のノウハウを直接収集できるため、受験生・保護者にとって見逃せない重要なイベント。"
+          ],
+          "takeaway": "都立志望者は早めに日程を押さえ、最新の出題傾向や対策情報を収集して直前期の学習戦略に役立てましょう。",
+          "source": "PR TIMES",
+          "pub_date": "11/27 11:18",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBseHJfeUxNSUplWEpQMzB2M0hjay1yUUQwbmZSZGNlS2dESE1TVFVaN0xFN25ZM0dqdDU4bEJOS090RXlKTE1QWm5Fb2lnbVpnbFRBVnZaQ3FDQlM1b1VuaWYtTXBfNnJoQnc?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "7f562c95aa",
+          "category_id": "high",
+          "title": "個別指導塾「キズキ共育塾」、「内申点に頼らない東京都の高校受験」26日開催",
+          "headline": "内申点不要の都立受験を解説！キズキ共育塾が26日セミナー",
+          "points": [
+            "キズキ共育塾が不登校や起立性調節障害の生徒を対象とした「内申点に頼らない東京都の高校受験セミナー」を26日に開催する。",
+            "オール1や不登校の経歴があっても受験可能な学校選びや、本番の学力検査で逆転合格を狙う具体的な学習戦略が明かされる。"
+          ],
+          "takeaway": "内申点で不利な生徒は一般入試や推薦の仕組みを早めに理解し、当日の学力試験一発勝負に特化した対策を今から計画的に進めましょう。",
+          "source": "ICT教育ニュース",
+          "pub_date": "11/25 15:18",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fTlNQVV9UNzNvdWF2VXRfeVlTd1B6aU9wcm9mbHAzbFFUVEdxaG9NYi1UbDhWclNIbXZfb3kteVVpcWNzaFRKYW5HZndXNTVQcm85UFVFZGVSZw?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "08cacd2fa7",
+          "category_id": "high",
+          "title": "【11/26無料オンライン開催】不登校から東京都立高校へ！内申点に頼らない高校受験、チャレンジスクール・エンカレッジスクールを徹底解説 | 株式会社キズキのプレスリリース",
+          "headline": "都立不登校支援校の受検戦略と内申対策",
+          "points": [
+            "キズキが11月26日に不登校生向けの都立チャレンジスクール・エンカレッジスクール解説セミナーをオンライン開催する。",
+            "内申点に過度に頼らない特別選抜の仕組みや、学習遅れをカバーしながら合格を目指す具体的な受検対策が学べる。"
+          ],
+          "takeaway": "不登校や欠席日数に不安を持つ中3生は、作文や面接重視の入試制度を早めに把握し、個別相談会へ参加を。",
+          "source": "PR TIMES",
+          "pub_date": "11/24 11:30",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wQzcwNm1ycEE4b08zYkViSkZZQkh0NHlGVzQ0VXBPNU4yMTlrbXZLLTQtdjlrbTd6cWpSVmc1dGVVLXFoMDF3aGRVQkV0VFpwS2ZkNXQ2dVZqeG5WaVZZTndtUTNwT2swZmc?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "3952206c1b",
+          "category_id": "high",
+          "title": "神奈川の公立高校入試（定時制） ２０２６年度の平均点と得点分布 データで見る高校入試",
+          "headline": "神奈川公立定時制入試の平均点・分布公開",
+          "points": [
+            "神奈川県教育委員会等より2026年度の公立高校定時制入試における平均点と詳細な得点分布データが発表された",
+            "多様な学びの受け皿となる定時制の難易度や学力層の傾向を正確に把握し、適切な志望校選定を行うための必須データとなる"
+          ],
+          "takeaway": "定時制を視野に入れる受験生は、公開された平均点と自身の模試の得点を比較し、基礎学力の定着度を確認して対策を練りましょう。",
+          "source": "カナロコ",
+          "pub_date": "11/24 05:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00bjYxTi1sOWo3VzJweVNubTRHMTBxbUhYXzMtTW55b1JGYjlyZUdXbG9DWVZRMF85dFBZZF9WeWVXTnF6b3lSdGp4TVFNbFNIRkcyVzRiNzN4UFlJOU84MU0xY2F4a3hhV19mXw?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "0d8dd083b9",
+          "category_id": "high",
+          "title": "神奈川の中学生の進路先、注目点は？２０２６年春の公立中卒業生まとめ データで見る高校入試",
+          "headline": "神奈川公立中卒業生の進路データ解読",
+          "points": [
+            "2026年春の公立中学校卒業生の進路動向に関する最新データが公開された。",
+            "私立高の授業料無償化や共通選抜の制度変更を見据えた受験生の動きが注目される。"
+          ],
+          "takeaway": "志望校選びの基準が変わるため、最新の私立動向と公立倍率の変化を早めに比較検討しましょう。",
+          "source": "カナロコ",
+          "pub_date": "11/23 05:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWHdXS3dNMFFQeDZOVXVnRE5pNk1yeVlOcWIxMWNTRTMxRDJDd2RHVVdpSlV3dEdlMWpuN29WcXNSQ1A5aEFMaXhBYVRJcm1ERjdWbjIwZEtmQ0UyWkxzbmxwUkJEbHZFYk1ZXw?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        }
+      ]
+    },
+    "univ": {
+      "report": {
+        "title": "総合型選抜の主役化と2027年入試に向けた最新動向",
+        "summary": "総合型選抜の入学者割合が21.0%に上昇して選抜の主役となる一方、不透明さや経済・体験格差の課題が浮き彫りになっています。また、2027年入試では東大志望者増による難関大志向の鮮明化や、学外試験場の縮小傾向が顕著になっています。",
+        "key_trends": "総合型選抜では高1・2からの主体的な探究活動や高校との連携が不可欠ですが、塾依存や経済格差の歪みも指摘されています。さらに2027年国公立入試では難関大志向が強まり、私立・国公立ともに学外試験場が減少傾向にあるため、受験環境の変化に注意が必要です。",
+        "advice": "高1・2生は早期からの基礎固めと計画的な模試活用で難関大の要求水準に備えましょう。総合型選抜を検討する場合は過度な塾依存を避け、高校の進路指導部と連携して実績作りを進めてください。また、2027年受験者は学外会場の減少を想定し、遠方受験の宿泊先確保などを今からシミュレーションしましょう。",
+        "analyzed_at": "11/29 09:36"
+      },
+      "news": [
+        {
+          "id": "558eac24ef",
+          "category_id": "univ",
+          "title": "総合型選抜の入学者割合21・０％に 文科省、２０２６年度大学入試の状況公表",
+          "headline": "総合型選抜の入学者割合が21.0%に上昇し選抜の主役に",
+          "points": [
+            "文部科学省の公表によると2026年度大学入試における総合型選抜の入学者の割合が全体で21.0%に達した。",
+            "年々拡大傾向にある総合型選抜は一般選抜と並ぶ重要な入学経路として定着し、早期の対策が不可欠である。"
+          ],
+          "takeaway": "高1・高2段階からの主体的な探究活動や課外実績の積み上げが合否を分けるため、志望校の選抜要件を早めに確認しましょう。",
+          "source": "月刊私塾界",
+          "pub_date": "昨日 14:16",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFdk1nTVhDZEtUOWJ5cDk2eVphWW5GOVI3TFhUT1Q3ajVBbDBxY3ZheGIwVGVtTDU5OUJoOURCWVMwb2REV1B2TzdrakpQWXhhcmc?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "4d7c13aab6",
+          "category_id": "univ",
+          "title": "【大学受験2027】学外試験場は減少…国公立50・私立372大学が設置",
+          "headline": "大学入試2027：学外試験場の縮小傾向が顕著に",
+          "points": [
+            "国公立50大学・私立372大学が学外試験場を設置し、地方受験や移動の選択肢が従来より制限される。",
+            "本会場での受験が基本となるため、宿泊手配や交通経路の複数確保など早い段階でのスケジュール調整が不可欠。"
+          ],
+          "takeaway": "高2生は2027年入試での学外会場減少を想定し、遠方受験なら宿泊先の早期確保と移動リスクのシミュレーションを今から始めましょう。",
+          "source": "リセマム",
+          "pub_date": "11/26 12:45",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lZlczY2hhYmI1a1d4aXNOeGZVYkRpbV90MG52UGJtbjV4R3M2Rl9helZmNWo2amZyX0x3RXpOUzNwdDczWWlnMkNmWDNMUkhyQTZHUjQ3NDlvU2VBYmd5dF83RDlXZw?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "b335cf0c36",
+          "category_id": "univ",
+          "title": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意",
+          "headline": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講…",
+          "points": [
+            "PR TIMESによる「最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意」の最新レポートです。",
+            "大学受験における志望校選びや直前期の学習戦略に関わる重要トピックが取り上げられています。"
+          ],
+          "takeaway": "最新の入試トレンドを踏まえつつ、志望校の過去問分析と日々の基礎定着をぶれずに継続していきましょう。",
+          "source": "共同通信PRワイヤー",
+          "pub_date": "11/25 18:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ySEF2cUhDVERPbHJtaVBQQVBRTkpEbmJfMUQzNkFmRmoxT0QzVjh3bjh6MUNBbEtWcWdXR2pzVkMzLWRRTTRRUnZnMk82SW1HUFh1N0ZpRDA0OFU?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "e2dcbe15c5",
+          "category_id": "univ",
+          "title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは (ABEMA TIMES)",
+          "headline": "総合型選抜の不透明さと経済・体験格差の歪みが浮き彫りに",
+          "points": [
+            "高額な塾費用や課外活動の格差が合否に影響するという総合型選抜特有の構造的課題が指摘されています。",
+            "専門家からは、制度自体の問題だけでなく、高校側の情報提供や指導体制の不足も原因として挙げられています。"
+          ],
+          "takeaway": "総合型選抜を利用する際は、塾への過度な依存を避け、高校の進路指導部と密に連携して独自の実績作りを進めましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/21 19:15",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEFybEFVcEI1dHQ2eTlRMk53Mk81Zm93RWV6S2FBcWxZV2JhU0J2WGFVV0wzXzE5MHZnRTdHdVVuZTNFRk1vZkViNUk3bHBxRnFZVHYtT2diLThmcm9yUWdwaVZFZlVXcUl1dURleTAxUmloRXQycHJEcjBGRnFmQkJQVWZTcVNSYWljTHh3?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "3242ace9a9",
+          "category_id": "univ",
+          "title": "2027年大学入試予測・国公立編 東大志望者が大幅増、「難関大志向」が鮮明に（高校生新聞）",
+          "headline": "2027年国公立入試は東大志望者増で難関大志向が鮮明化",
+          "points": [
+            "東大をはじめとする難関国公立大学の志望者が大幅に増加する傾向が予測されています。",
+            "安定志向の裏返しとして、上位層を中心にトップ校への挑戦を譲らない難関大志向が強まっています。"
+          ],
+          "takeaway": "高1・高2段階から基礎固めを徹底し、早期の模試活用で難関大の要求水準に届く学力を計画的に養成してください。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/21 18:01",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1X3VESU9hS2ZVVm9uUkx0RktLZnNZME5lMHpYNjZqbW5nWXctaWJqNFNoOGtPbkltTUd5M1AxcTYwR3BsOE1Pc0loZThlb1hRd0hFX3VVSXM5TUkyc1h1QXBrQ3E4aFNodk83a0NKbG5McmhRdFgxR01zZFVEMXc?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "aac4de6d06",
+          "category_id": "univ",
+          "title": "“AIカンニング”相次ぐ韓国で大学入試の共通テスト控え、受験生に注意喚起（2026年11月18日掲載）｜日テレNEWS NNN",
+          "headline": "韓国の共通テストでAIカンニング懸念と厳戒態勢が波紋",
+          "points": [
+            "韓国の大学修学能力試験において、AI機器を用いた巧妙な不正行為に対する注意喚起が相次いで発令されました。",
+            "テクノロジーの急速な発展に伴い、国内外のペーパーテスト全般で公平性担保の仕組み作りが急務となっています。"
+          ],
+          "takeaway": "試験の厳格化が進むグローバルな動向を念頭に置き、受験生は公正な努力をベースとした実力勝負の対策に集中しましょう。",
+          "source": "日テレNEWS NNN",
+          "pub_date": "11/18 17:00",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHdCNWpzalVlWjc5LXdPRW1DSGJkZnBuVk5IXzBIN0VkMk50VmNNYjdTcFFoa1pvTkFMNDJabjA0OFF4eFR3c0FHWkd4bVNwaWQwM0ZhYlZlWWIza1RDeHdyWWdEMnpqcUFOTWkyM25tQTJ1a0l6NlIyV1ZvM0F2SXBwRGU?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    }
+  }
+}

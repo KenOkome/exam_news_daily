@@ -1,22 +1,45 @@
 {
-  "updated_at": "2026-11-28T10:57:42.613087+09:00",
+  "updated_at": "2026-11-29T09:36:00.541808+09:00",
   "count": 120,
   "articles": {
+    "558eac24ef": {
+      "id": "558eac24ef",
+      "category_id": "univ",
+      "title": "総合型選抜の入学者割合21・０％に 文科省、２０２６年度大学入試の状況公表",
+      "raw_title": "総合型選抜の入学者割合21・０％に 文科省、２０２６年度大学入試の状況公表 - 月刊私塾界",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFdk1nTVhDZEtUOWJ5cDk2eVphWW5GOVI3TFhUT1Q3ajVBbDBxY3ZheGIwVGVtTDU5OUJoOURCWVMwb2REV1B2TzdrakpQWXhhcmc?oc=5",
+      "pub_date": "昨日 14:16",
+      "pub_iso": "2026-11-28T14:16:40+09:00",
+      "pub_ts": 1795843000,
+      "is_new": true,
+      "source": "月刊私塾界",
+      "badge_label": "📝制度・日程",
+      "badge_cls": "badge-system",
+      "score": 21.0,
+      "headline": "総合型選抜の入学者割合が21.0%に上昇し選抜の主役に",
+      "points": [
+        "文部科学省の公表によると2026年度大学入試における総合型選抜の入学者の割合が全体で21.0%に達した。",
+        "年々拡大傾向にある総合型選抜は一般選抜と並ぶ重要な入学経路として定着し、早期の対策が不可欠である。"
+      ],
+      "takeaway": "高1・高2段階からの主体的な探究活動や課外実績の積み上げが合否を分けるため、志望校の選抜要件を早めに確認しましょう。",
+      "is_ai_summary": true
+    },
     "051e6ac1ab": {
       "id": "051e6ac1ab",
       "category_id": "high",
-      "title": "【12/2(水)無料オンライン】千葉県・不登校からの高校進学！地域連携アクティブスクール超徹底解説～通信制・定時制・私立高校との比較も紹介～",
-      "raw_title": "【12/2(水)無料オンライン】千葉県・不登校からの高校進学！地域連携アクティブスクール超徹底解説～通信制・定時制・私立高校との比較も紹介～ - Infoseek",
+      "title": "【12/2(水)無料オンライン】千葉県・不登校からの高校進学！地域連携アクティブスクール超徹底解説〜通信制・定時制・私立高校との比較も紹介〜",
+      "raw_title": "【12/2(水)無料オンライン】千葉県・不登校からの高校進学！地域連携アクティブスクール超徹底解説〜通信制・定時制・私立高校との比較も紹介〜 - PR TIMES",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TcDZfLWZhVnFYZFc5WXptX2xFX2Y3UV9KLTFKWUVDZDEzT3N3MGduODdEeGktdktKQ0I4UVhjclpUWnJoSE5NTEktM3RxaEsxRWI5dmNvYW5aNkJHOXhvSW9ZVzRaa3dvcWlpU3hnb19OZw?oc=5",
-      "pub_date": "昨日 23:40",
-      "pub_iso": "2026-11-27T23:40:00+09:00",
-      "pub_ts": 1795790400,
-      "is_new": true,
-      "source": "Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Kd2VZQlNUQkNKLVNoam1uRnhtQktsMUVXLU1KZGdqRmQ4RU5aTGIyaElCcmZLcjhIQkh1bk1JX05tNzlFVTBkeWp4ZnNUUzhYUnFFODJuZGVxZUdIeE1lcTF2NExQZXp6QXc?oc=5",
+      "pub_date": "11/27 11:30",
+      "pub_iso": "2026-11-27T11:30:02+09:00",
+      "pub_ts": 1795746602,
+      "is_new": false,
+      "source": "PR TIMES",
       "badge_label": "📍千葉注目",
       "badge_cls": "badge-chiba",
-      "score": 18.5,
+      "score": 14.5,
       "headline": "千葉県の不登校生向け進学支援！地域連携アクティブスクールの全貌",
       "points": [
         "不登校経験者が進学しやすい地域連携アクティブスクールの仕組みを網羅的に解説する無料オンラインイベント。",
@@ -32,14 +55,14 @@
       "raw_title": "「都立高校TIPSフォーラム2026」12月19日（土）、有明GYM-EXで開催 - PR TIMES",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBseHJfeUxNSUplWEpQMzB2M0hjay1yUUQwbmZSZGNlS2dESE1TVFVaN0xFN25ZM0dqdDU4bEJOS090RXlKTE1QWm5Fb2lnbVpnbFRBVnZaQ3FDQlM1b1VuaWYtTXBfNnJoQnc?oc=5",
-      "pub_date": "昨日 11:18",
+      "pub_date": "11/27 11:18",
       "pub_iso": "2026-11-27T11:18:35+09:00",
       "pub_ts": 1795745915,
-      "is_new": true,
+      "is_new": false,
       "source": "PR TIMES",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 20.5,
+      "score": 16.5,
       "headline": "都立高校入試の最新動向を網羅！有明GYM-EXでTIPSフォーラム開催",
       "points": [
         "都立高校受験の必須情報や攻略法が集結する大規模な「都立高校TIPSフォーラム2026」が12月19日に有明GYM-EXで開催。",
@@ -62,36 +85,13 @@
       "source": "PR TIMES",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 16.5,
+      "score": 12.5,
       "headline": "TOMAS、2026年時事を的中へ導くオンライン講座配信",
       "points": [
         "2027年度中学入試を見据え、2026年の重大ニュースを難関校の合格点へと直結させる特化型講座。",
         "過去の難関中での高い類題的中実績を背景に、効率的な時事問題対策として直前期の得点源を確立。"
       ],
       "takeaway": "時事問題の対策を後回しにせず、今のうちから重要ニュースの背景まで深く理解する学習を取り入れましょう。",
-      "is_ai_summary": true
-    },
-    "4d7c13aab6": {
-      "id": "4d7c13aab6",
-      "category_id": "univ",
-      "title": "【大学受験2027】学外試験場は減少…国公立50・私立372大学が設置",
-      "raw_title": "【大学受験2027】学外試験場は減少…国公立50・私立372大学が設置 - リセマム",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04d3hSMWJ6d1otOUxmNU1iZEhMY1RNajIzbGp5a2YwekUzUE0zRDhjZGNsMzlISGQ5Mnp1TUZsQ0tONUFNbWtRcDNGdmlvWjN2RWdQMnAteHQ0TnpxTXUw?oc=5",
-      "pub_date": "11/26 15:15",
-      "pub_iso": "2026-11-26T15:15:03+09:00",
-      "pub_ts": 1795673703,
-      "is_new": false,
-      "source": "リセマム",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 17.0,
-      "headline": "大学入試2027：学外試験場の縮小傾向が顕著に",
-      "points": [
-        "国公立50大学・私立372大学が学外試験場を設置し、地方受験や移動の選択肢が従来より制限される。",
-        "本会場での受験が基本となるため、宿泊手配や交通経路の複数確保など早い段階でのスケジュール調整が不可欠。"
-      ],
-      "takeaway": "高2生は2027年入試での学外会場減少を想定し、遠方受験なら宿泊先の早期確保と移動リスクのシミュレーションを今から始めましょう。",
       "is_ai_summary": true
     },
     "1fba16c5f6": {
@@ -131,13 +131,36 @@
       "source": "リセマム",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
-      "score": 14.5,
+      "score": 10.5,
       "headline": "2027年中受は午後入試と英語が鍵に",
       "points": [
         "SAPIX本部長が2027年入試の最新動向として午後入試の拡大と英語選択の重要性を指摘している。",
         "多様化する試験方式に対応するため、従来とは異なるスケジュール管理や併願校選びが求められる。"
       ],
       "takeaway": "英語型入試を検討する家庭は早期の資格取得を確認し、午後入試の疲労度も考慮した綿密な併願パターンを作成しましょう。",
+      "is_ai_summary": true
+    },
+    "4d7c13aab6": {
+      "id": "4d7c13aab6",
+      "category_id": "univ",
+      "title": "【大学受験2027】学外試験場は減少…国公立50・私立372大学が設置",
+      "raw_title": "【大学受験2027】学外試験場は減少…国公立50・私立372大学が設置 - リセマム",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lZlczY2hhYmI1a1d4aXNOeGZVYkRpbV90MG52UGJtbjV4R3M2Rl9helZmNWo2amZyX0x3RXpOUzNwdDczWWlnMkNmWDNMUkhyQTZHUjQ3NDlvU2VBYmd5dF83RDlXZw?oc=5",
+      "pub_date": "11/26 12:45",
+      "pub_iso": "2026-11-26T12:45:02+09:00",
+      "pub_ts": 1795664702,
+      "is_new": false,
+      "source": "リセマム",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 13.0,
+      "headline": "大学入試2027：学外試験場の縮小傾向が顕著に",
+      "points": [
+        "国公立50大学・私立372大学が学外試験場を設置し、地方受験や移動の選択肢が従来より制限される。",
+        "本会場での受験が基本となるため、宿泊手配や交通経路の複数確保など早い段階でのスケジュール調整が不可欠。"
+      ],
+      "takeaway": "高2生は2027年入試での学外会場減少を想定し、遠方受験なら宿泊先の早期確保と移動リスクのシミュレーションを今から始めましょう。",
       "is_ai_summary": true
     },
     "0e15aa7bae": {
@@ -147,14 +170,14 @@
       "raw_title": "【中学受験2027】人気校の併願先は…四谷大塚「第5回合不合」トップ20＜PR＞ - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vVG14bHItajJUNjVrZHJMS3dQRld1NWlsTm1CWVBKYUlESFMwSEJfT3hBZE51R2tpeTZUaTg3V01qaDlxMnQzXzVuY2gydGRwZml3cDFiTG1jMm5k?oc=5",
-      "pub_date": "昨日 10:45",
+      "pub_date": "11/26 10:45",
       "pub_iso": "2026-11-26T10:45:03+09:00",
       "pub_ts": 1795657503,
-      "is_new": true,
+      "is_new": false,
       "source": "リセマム",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
-      "score": 14.0,
+      "score": 10.0,
       "headline": "四谷大塚合不合から分析する最難関校の併願戦略",
       "points": [
         "第5回合不合判定テストのデータに基づき、人気校の具体的な併願先上位20校が判明した。",
@@ -177,7 +200,7 @@
       "source": "リセマム",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
-      "score": 12.0,
+      "score": 8.0,
       "headline": "第5回合不合テストの難関校最新偏差値が判明",
       "points": [
         "四谷大塚が11月15日に実施した第5回合不合判定テストの偏差値が公表され、筑駒が74、桜蔭が70となった。",
@@ -190,14 +213,14 @@
       "id": "b335cf0c36",
       "category_id": "univ",
       "title": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意",
-      "raw_title": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意 - 沖縄タイムス社",
+      "raw_title": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意 - 共同通信PRワイヤー",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16QlRJUkhmNXR2b0pfa0h5LXJtM3lSMVRJYXFjVWxiWENxMXJVMjYtTXJ1M293a01mRVZ0RDBUM2puZXNiUG5fX2Y5NmlObG9Ccjdkand6b2kwR0FLZ0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ySEF2cUhDVERPbHJtaVBQQVBRTkpEbmJfMUQzNkFmRmoxT0QzVjh3bjh6MUNBbEtWcWdXR2pzVkMzLWRRTTRRUnZnMk82SW1HUFh1N0ZpRDA0OFU?oc=5",
       "pub_date": "11/25 18:00",
       "pub_iso": "2026-11-25T18:00:00+09:00",
       "pub_ts": 1795597200,
       "is_new": false,
-      "source": "沖縄タイムス社",
+      "source": "共同通信PRワイヤー",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
       "score": 12.5,
@@ -430,7 +453,7 @@
       "source": "ダイヤモンド・オンライン",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 12.5,
+      "score": 9.5,
       "headline": "慶應中等部と広尾小石川・安田学園の狙い目入試回",
       "points": [
         "女子人気が急上昇する慶應中等部をはじめ、好調な広尾学園小石川や安田学園の具体的な狙い目入試回が解説された。",
@@ -476,7 +499,7 @@
       "source": "PR TIMES",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 17.0,
+      "score": 10.0,
       "headline": "都立不登校支援校の受検戦略と内申対策",
       "points": [
         "キズキが11月26日に不登校生向けの都立チャレンジスクール・エンカレッジスクール解説セミナーをオンライン開催する。",
@@ -784,6 +807,29 @@
       "takeaway": "英語外部試験や英検のスコアを活用できる併願先を早い段階でリストアップし、4科目に加えた選択肢を検討しましょう。",
       "is_ai_summary": true
     },
+    "e2dcbe15c5": {
+      "id": "e2dcbe15c5",
+      "category_id": "univ",
+      "title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは (ABEMA TIMES)",
+      "raw_title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは (ABEMA TIMES) - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEFybEFVcEI1dHQ2eTlRMk53Mk81Zm93RWV6S2FBcWxZV2JhU0J2WGFVV0wzXzE5MHZnRTdHdVVuZTNFRk1vZkViNUk3bHBxRnFZVHYtT2diLThmcm9yUWdwaVZFZlVXcUl1dURleTAxUmloRXQycHJEcjBGRnFmQkJQVWZTcVNSYWljTHh3?oc=5",
+      "pub_date": "11/21 19:15",
+      "pub_iso": "2026-11-21T19:15:48+09:00",
+      "pub_ts": 1795256148,
+      "is_new": false,
+      "source": "Yahoo!ニュース",
+      "badge_label": "📝制度・日程",
+      "badge_cls": "badge-system",
+      "score": 12.5,
+      "headline": "総合型選抜の不透明さと経済・体験格差の歪みが浮き彫りに",
+      "points": [
+        "高額な塾費用や課外活動の格差が合否に影響するという総合型選抜特有の構造的課題が指摘されています。",
+        "専門家からは、制度自体の問題だけでなく、高校側の情報提供や指導体制の不足も原因として挙げられています。"
+      ],
+      "takeaway": "総合型選抜を利用する際は、塾への過度な依存を避け、高校の進路指導部と密に連携して独自の実績作りを進めましょう。",
+      "is_ai_summary": true
+    },
     "3242ace9a9": {
       "id": "3242ace9a9",
       "category_id": "univ",
@@ -798,7 +844,7 @@
       "source": "Yahoo!ニュース",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 12.0,
+      "score": 10.0,
       "headline": "2027年国公立入試は東大志望者増で難関大志向が鮮明化",
       "points": [
         "東大をはじめとする難関国公立大学の志望者が大幅に増加する傾向が予測されています。",
@@ -828,29 +874,6 @@
         "将来的なオンライン化やCBT方式の本格導入を見据えた実証実験として大きな注目を集めています。"
       ],
       "takeaway": "今後の入試制度改革や出題方式のデジタル化に備え、日頃からPC操作やオンライン環境に慣れておくことが重要です。",
-      "is_ai_summary": true
-    },
-    "e2dcbe15c5": {
-      "id": "e2dcbe15c5",
-      "category_id": "univ",
-      "title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは（ABEMA TIMES）",
-      "raw_title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは（ABEMA TIMES） - Yahoo!ニュース",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKdGNpTS1fOEpGdnB0eFNncE10bl9Sekc1MXJlb1pHU2F0Z3ZmWkdjeXlDaWl4X1F4a256eUpNYVEyLUV5aFNuYUZhcGZMZjBjdmpBM0cyQlJBdkZna1hvOVVBRWkwVFR2NmVpX0R0ZnM2cW5vVjgtbGhBZG03WXc?oc=5",
-      "pub_date": "11/21 17:00",
-      "pub_iso": "2026-11-21T17:00:38+09:00",
-      "pub_ts": 1795248038,
-      "is_new": false,
-      "source": "Yahoo!ニュース",
-      "badge_label": "📝制度・日程",
-      "badge_cls": "badge-system",
-      "score": 14.5,
-      "headline": "総合型選抜の不透明さと経済・体験格差の歪みが浮き彫りに",
-      "points": [
-        "高額な塾費用や課外活動の格差が合否に影響するという総合型選抜特有の構造的課題が指摘されています。",
-        "専門家からは、制度自体の問題だけでなく、高校側の情報提供や指導体制の不足も原因として挙げられています。"
-      ],
-      "takeaway": "総合型選抜を利用する際は、塾への過度な依存を避け、高校の進路指導部と密に連携して独自の実績作りを進めましょう。",
       "is_ai_summary": true
     },
     "814dcb1fcf": {
@@ -1159,14 +1182,14 @@
       "raw_title": "“AIカンニング”相次ぐ韓国で大学入試の共通テスト控え、受験生に注意喚起（2026年11月18日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHdCNWpzalVlWjc5LXdPRW1DSGJkZnBuVk5IXzBIN0VkMk50VmNNYjdTcFFoa1pvTkFMNDJabjA0OFF4eFR3c0FHWkd4bVNwaWQwM0ZhYlZlWWIza1RDeHdyWWdEMnpqcUFOTWkyM25tQTJ1a0l6NlIyV1ZvM0F2SXBwRGU?oc=5",
-      "pub_date": "11/18 17:24",
-      "pub_iso": "2026-11-18T17:24:00+09:00",
-      "pub_ts": 1794990240,
+      "pub_date": "11/18 17:00",
+      "pub_iso": "2026-11-18T17:00:00+09:00",
+      "pub_ts": 1794988800,
       "is_new": false,
       "source": "日テレNEWS NNN",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 10.0,
+      "score": 8.0,
       "headline": "韓国の共通テストでAIカンニング懸念と厳戒態勢が波紋",
       "points": [
         "韓国の大学修学能力試験において、AI機器を用いた巧妙な不正行為に対する注意喚起が相次いで発令されました。",
@@ -1495,6 +1518,29 @@
         "算数と国語の基礎固めから応用への橋渡しとなる、低・中学年期からの具体的な学習アプローチが学べる。"
       ],
       "takeaway": "低学年のうちから正しい学習習慣と模試の復習サイクルを確立するため、保護者は最新の受験情報を積極的に取りに行こう。",
+      "is_ai_summary": true
+    },
+    "2342728d59": {
+      "id": "2342728d59",
+      "category_id": "junior",
+      "title": "【中学受験】「1月入試を模試代わりに受験」は本当にタイパがいい？ ベテラン講師が明かすデメリット",
+      "raw_title": "【中学受験】「1月入試を模試代わりに受験」は本当にタイパがいい？ ベテラン講師が明かすデメリット - au Webポータル",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90Z3doaEZXcHpjNkNWTUdzNU5FcC1qcURVTmkyMUdQQVB4a1BlZGZtSTFLYXZCQ181UXdQN2hWaXFvWXdUcjNaQkJEVVJ5eWxBQTY1VU95TkFGbjZ3SWZMWDNyZU1wNEhXY1BtR2Jn?oc=5",
+      "pub_date": "11/16 17:00",
+      "pub_iso": "2026-11-16T17:00:00+09:00",
+      "pub_ts": 1794816000,
+      "is_new": false,
+      "source": "au Webポータル",
+      "badge_label": "📊模試・倍率",
+      "badge_cls": "badge-exam",
+      "score": 10.0,
+      "headline": "1月入試の模試代わり受験に潜む致命的リスク",
+      "points": [
+        "埼玉・千葉などの1月入試を単なる模試感覚で安易に受験することには、不合格によるメンタル崩壊などの大きなデメリットが存在する。",
+        "本番特有の緊張感や合格実績づくりとしての有効性がある一方で、過度な併願校設定が生徒の自信を削ぐ原因になり得る。"
+      ],
+      "takeaway": "1月校は腕試しではなく必ず進学意志のある学校のみを選定し、直前のモチベーション管理を最優先にした出願戦略を構築しましょう。",
       "is_ai_summary": true
     },
     "2baf636668": {
@@ -2707,50 +2753,6 @@
         "国公立医学部を目指す受験生にとって定員枠の変動は出願戦略に直結するため、早めの情報確認が必須です。"
       ],
       "takeaway": "志望校の募集定員や配点変更の有無を夏前までに必ず確認し、共通テストと二次試験の目標得点率を再設定しましょう。",
-      "is_ai_summary": true
-    },
-    "e4529d316e": {
-      "id": "e4529d316e",
-      "category_id": "univ",
-      "title": "【大学受験2027】筑波大、医学群医学類の募集人員発表（リセマム）",
-      "raw_title": "【大学受験2027】筑波大、医学群医学類の募集人員発表（リセマム） - Yahoo!ニュース",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUU5GZzdvWW9ueFVuUGZBZ3dWWURVeEhzNkFkc0hlWXJUSDJtZTRhVThiVE1zYWJfTV9RX09rTEFsSEJPSEhNcGxqODA0WTZaY3g3alJvbnRTQzFJWGtMNjFTUE9raDVsLWZXYnRnTW1yWnZDOGdMeGtweGpJVEE?oc=5",
-      "pub_date": "11/05 18:45",
-      "pub_iso": "2026-11-05T18:45:03+09:00",
-      "pub_ts": 1793871903,
-      "is_new": false,
-      "source": "Yahoo!ニュース",
-      "badge_label": "📝制度・日程",
-      "badge_cls": "badge-system",
-      "headline": "筑波大医学群医学類2027年募集人員判明、国公立医学部志望者は定員動向の緻密な把握が必須",
-      "points": [
-        "筑波大学が2027年度入試における医学群医学類の募集人員を正式に公表し、受験生間での注目が高まっている。",
-        "国公立大医学部はわずかな定員変動が倍率や合格ラインに直結するため、早期の正確な情報収集が不可欠となる。"
-      ],
-      "takeaway": "高1・高2生は最新の募集人員を前提に志望校計画を再点検し、科目別の早期対策で合格可能性を高めましょう。",
-      "is_ai_summary": true
-    },
-    "700d69b72d": {
-      "id": "700d69b72d",
-      "category_id": "high",
-      "title": "千葉県立高のあり方、理数教育の課題や遠隔授業で意見まとめ",
-      "raw_title": "千葉県立高のあり方、理数教育の課題や遠隔授業で意見まとめ - リセマム",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jM2RtQ2RnckJJdkFfbktKdnhpUUZzN0NxcXJXVFZBVE9aSTVqOU1xcmVETVkzcGJBSUQzdE1reXBpRkpYaGxDVjctWndLZ3NJMHlrdUZzWlhUWWpEeFVzaVAwNTE4UQ?oc=5",
-      "pub_date": "11/05 14:55",
-      "pub_iso": "2026-11-05T14:55:02+09:00",
-      "pub_ts": 1793858102,
-      "is_new": false,
-      "source": "リセマム",
-      "badge_label": "📍千葉注目",
-      "badge_cls": "badge-chiba",
-      "headline": "千葉県立高改革：理数教育と遠隔授業導入へ",
-      "points": [
-        "千葉県立高校の今後のあり方について、理数教育の強化や遠隔授業の活用に関する具体的な意見がまとめられました。",
-        "これからの時代に求められる専門性の高い学びや、地域間格差を是正する新しい授業形態の導入に向けた議論が加速します。"
-      ],
-      "takeaway": "志望校選びの際は、各校の理数系プログラムの充実度やICT教育・オンライン授業の導入状況を事前に確認しておきましょう。",
       "is_ai_summary": true
     }
   }
