@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-11-29T09:36:00.541808+09:00",
+  "updated_at": "2026-11-30T10:19:25.512427+09:00",
   "count": 120,
   "articles": {
+    "755b5ab8ee": {
+      "id": "755b5ab8ee",
+      "category_id": "high",
+      "title": "都立高校生による探究活動の成果発表イベント「都立高校TIPSフォーラム2026」12/19に開催",
+      "raw_title": "都立高校生による探究活動の成果発表イベント「都立高校TIPSフォーラム2026」12/19に開催 - 教育家庭新聞",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SOUZuQks1Ulh1YjItWDVpdXBjVVFudlJqTy1fbXdIN1BmT01iRE5YR3FwUVdhTm5vWWJmUGRhNXNoLXJlRFd6VG9aLURheWppalRZ?oc=5",
+      "pub_date": "昨日 10:07",
+      "pub_iso": "2026-11-29T10:07:55+09:00",
+      "pub_ts": 1795914475,
+      "is_new": true,
+      "source": "教育家庭新聞",
+      "badge_label": "📝制度・日程",
+      "badge_cls": "badge-system",
+      "score": 16.5,
+      "headline": "都立高探究成果TIPSフォーラム開催",
+      "points": [
+        "12月19日に都立高校生による探究活動の成果発表イベントである都立高校TIPSフォーラム2026が開催決定",
+        "近年の都立高校入試や大学入試で重視される探究的な学びやプレゼン力の具体的な成果を発信する場となる"
+      ],
+      "takeaway": "推薦入試や総合型選抜を視野に入れる受験生は、先輩たちの優れた探究テーマの傾向を情報収集し対策に活かしましょう。",
+      "is_ai_summary": true
+    },
     "558eac24ef": {
       "id": "558eac24ef",
       "category_id": "univ",
@@ -9,20 +32,43 @@
       "raw_title": "総合型選抜の入学者割合21・０％に 文科省、２０２６年度大学入試の状況公表 - 月刊私塾界",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFdk1nTVhDZEtUOWJ5cDk2eVphWW5GOVI3TFhUT1Q3ajVBbDBxY3ZheGIwVGVtTDU5OUJoOURCWVMwb2REV1B2TzdrakpQWXhhcmc?oc=5",
-      "pub_date": "昨日 14:16",
+      "pub_date": "11/28 14:16",
       "pub_iso": "2026-11-28T14:16:40+09:00",
       "pub_ts": 1795843000,
-      "is_new": true,
+      "is_new": false,
       "source": "月刊私塾界",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 21.0,
+      "score": 17.0,
       "headline": "総合型選抜の入学者割合が21.0%に上昇し選抜の主役に",
       "points": [
         "文部科学省の公表によると2026年度大学入試における総合型選抜の入学者の割合が全体で21.0%に達した。",
         "年々拡大傾向にある総合型選抜は一般選抜と並ぶ重要な入学経路として定着し、早期の対策が不可欠である。"
       ],
       "takeaway": "高1・高2段階からの主体的な探究活動や課外実績の積み上げが合否を分けるため、志望校の選抜要件を早めに確認しましょう。",
+      "is_ai_summary": true
+    },
+    "e98001a124": {
+      "id": "e98001a124",
+      "category_id": "junior",
+      "title": "女子人気が高まる「慶應義塾中等部」、好調な「広尾学園小石川」「安田学園」の狙い目入試回 東京共学校1【首都圏中学入試2027】（ダイヤモンド・オンライン）",
+      "raw_title": "女子人気が高まる「慶應義塾中等部」、好調な「広尾学園小石川」「安田学園」の狙い目入試回 東京共学校1【首都圏中学入試2027】（ダイヤモンド・オンライン） - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTDAxWXBXa3VtajVhVTgyT2dTQTBOTEFyOEFCNE1zbWRDNmZiTTBqa29DWHhfRW44TmhBcHU5WDVGbXc0eGZ4elEtRWhxbDd1T2pHbGRod3dvNUlmTzQ1SkZyRHhXWVplWG9JcWd0cGw2TWpFQ0VGNGxuUFYtRVU?oc=5",
+      "pub_date": "11/27 16:00",
+      "pub_iso": "2026-11-27T16:00:00+09:00",
+      "pub_ts": 1795762800,
+      "is_new": false,
+      "source": "Yahoo!ニュース",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 12.5,
+      "headline": "女子人気の中等部と注目共学校の狙い目",
+      "points": [
+        "慶應義塾中等部は女子の志望者が急増し、難易度上昇と併願パターンの再構築が急務となっています。",
+        "広尾学園小石川や安田学園などの好調な東京共学校では、特定の回に受験生が集中する傾向があります。"
+      ],
+      "takeaway": "志望校の最新の人気動向と入試回の倍率変化を過去問分析と併せて確認し、複数日程の戦略的併願プランを早めに組み立てましょう。",
       "is_ai_summary": true
     },
     "051e6ac1ab": {
@@ -62,7 +108,7 @@
       "source": "PR TIMES",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 16.5,
+      "score": 12.5,
       "headline": "都立高校入試の最新動向を網羅！有明GYM-EXでTIPSフォーラム開催",
       "points": [
         "都立高校受験の必須情報や攻略法が集結する大規模な「都立高校TIPSフォーラム2026」が12月19日に有明GYM-EXで開催。",
@@ -213,17 +259,17 @@
       "id": "b335cf0c36",
       "category_id": "univ",
       "title": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意",
-      "raw_title": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意 - 共同通信PRワイヤー",
+      "raw_title": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意 - 上毛新聞電子版",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ySEF2cUhDVERPbHJtaVBQQVBRTkpEbmJfMUQzNkFmRmoxT0QzVjh3bjh6MUNBbEtWcWdXR2pzVkMzLWRRTTRRUnZnMk82SW1HUFh1N0ZpRDA0OFU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iNDRZTGJFV2RCeTRnNGw3UUUwN2c0Q1JDSEhwV3ZFWFQwd0FnZ3VsemdmMFlFSU9MbUFZSmh0YkxwY3lTM3llbnhScFZjZWkyV2NJY3poRm5ydw?oc=5",
       "pub_date": "11/25 18:00",
       "pub_iso": "2026-11-25T18:00:00+09:00",
       "pub_ts": 1795597200,
       "is_new": false,
-      "source": "共同通信PRワイヤー",
+      "source": "上毛新聞電子版",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 12.5,
+      "score": 9.5,
       "headline": "最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講…",
       "points": [
         "PR TIMESによる「最難関大学受験専門塾「厚胤塾」、12月7日から冬期講習を開講。高校1・2年生の総復習・先取りから共通テスト・医学部対策まで、冬期特別講座をご用意」の最新レポートです。",
@@ -246,7 +292,7 @@
       "source": "ICT教育ニュース",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 12.5,
+      "score": 9.5,
       "headline": "内申点不要の都立受験を解説！キズキ共育塾が26日セミナー",
       "points": [
         "キズキ共育塾が不登校や起立性調節障害の生徒を対象とした「内申点に頼らない東京都の高校受験セミナー」を26日に開催する。",
@@ -460,6 +506,29 @@
         "東京の共学校人気が過熱する中で、合格確率を高めるための正確な入試回選びが合否を分けるカギになる。"
       ],
       "takeaway": "志望校の倍率変動を見据え、複数回チャンスがある学校はどの回を受験するか過去問の相性も含めて今すぐ決定してください。",
+      "is_ai_summary": true
+    },
+    "91386624e4": {
+      "id": "91386624e4",
+      "category_id": "high",
+      "title": "【60代の都民に聞いた】ネームバリューが強いと思う「都立高校」ランキング！ 2位は「都立西高校」、1位は？ (ねとらぼ)",
+      "raw_title": "【60代の都民に聞いた】ネームバリューが強いと思う「都立高校」ランキング！ 2位は「都立西高校」、1位は？ (ねとらぼ) - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR1NVVWsyLXBrdXJudUQyMGVreTYyc19QcWVfYWtzdFZ3NElETjY5R0tvdzVjYlRiZmlpa2FrOGpnUnJLR3Fwc1pvLXBzNE1HN2ZmdUxyd3dqWHlzY1cyQXRvUGxVVEdXZ08yLWhJSXpvbGc3S0w1ZE80dm9ZZW1qMWsySDFEX1pCNG1hQjln?oc=5",
+      "pub_date": "11/24 12:58",
+      "pub_iso": "2026-11-24T12:58:29+09:00",
+      "pub_ts": 1795492709,
+      "is_new": false,
+      "source": "Yahoo!ニュース",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 9.5,
+      "headline": "ネームバリューが強い都立高校ランキング",
+      "points": [
+        "60代の都民を対象としたネームバリューが強いと思う都立高校ランキングで2位に都立西高校が選出",
+        "長年にわたり地域や世代を超えて圧倒的なブランド力と進学実績を誇る伝統校の評価が改めて浮き彫りに"
+      ],
+      "takeaway": "志望校選びでは偏差値だけでなく、地域社会での認知度や歴史的背景も踏まえた長期的な視点を持つことが大切です。",
       "is_ai_summary": true
     },
     "1445ad4961": {
@@ -807,29 +876,6 @@
       "takeaway": "英語外部試験や英検のスコアを活用できる併願先を早い段階でリストアップし、4科目に加えた選択肢を検討しましょう。",
       "is_ai_summary": true
     },
-    "e2dcbe15c5": {
-      "id": "e2dcbe15c5",
-      "category_id": "univ",
-      "title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは (ABEMA TIMES)",
-      "raw_title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは (ABEMA TIMES) - Yahoo!ニュース",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEFybEFVcEI1dHQ2eTlRMk53Mk81Zm93RWV6S2FBcWxZV2JhU0J2WGFVV0wzXzE5MHZnRTdHdVVuZTNFRk1vZkViNUk3bHBxRnFZVHYtT2diLThmcm9yUWdwaVZFZlVXcUl1dURleTAxUmloRXQycHJEcjBGRnFmQkJQVWZTcVNSYWljTHh3?oc=5",
-      "pub_date": "11/21 19:15",
-      "pub_iso": "2026-11-21T19:15:48+09:00",
-      "pub_ts": 1795256148,
-      "is_new": false,
-      "source": "Yahoo!ニュース",
-      "badge_label": "📝制度・日程",
-      "badge_cls": "badge-system",
-      "score": 12.5,
-      "headline": "総合型選抜の不透明さと経済・体験格差の歪みが浮き彫りに",
-      "points": [
-        "高額な塾費用や課外活動の格差が合否に影響するという総合型選抜特有の構造的課題が指摘されています。",
-        "専門家からは、制度自体の問題だけでなく、高校側の情報提供や指導体制の不足も原因として挙げられています。"
-      ],
-      "takeaway": "総合型選抜を利用する際は、塾への過度な依存を避け、高校の進路指導部と密に連携して独自の実績作りを進めましょう。",
-      "is_ai_summary": true
-    },
     "3242ace9a9": {
       "id": "3242ace9a9",
       "category_id": "univ",
@@ -874,6 +920,29 @@
         "将来的なオンライン化やCBT方式の本格導入を見据えた実証実験として大きな注目を集めています。"
       ],
       "takeaway": "今後の入試制度改革や出題方式のデジタル化に備え、日頃からPC操作やオンライン環境に慣れておくことが重要です。",
+      "is_ai_summary": true
+    },
+    "e2dcbe15c5": {
+      "id": "e2dcbe15c5",
+      "category_id": "univ",
+      "title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは（ABEMA TIMES）",
+      "raw_title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは（ABEMA TIMES） - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKdGNpTS1fOEpGdnB0eFNncE10bl9Sekc1MXJlb1pHU2F0Z3ZmWkdjeXlDaWl4X1F4a256eUpNYVEyLUV5aFNuYUZhcGZMZjBjdmpBM0cyQlJBdkZna1hvOVVBRWkwVFR2NmVpX0R0ZnM2cW5vVjgtbGhBZG03WXc?oc=5",
+      "pub_date": "11/21 17:00",
+      "pub_iso": "2026-11-21T17:00:38+09:00",
+      "pub_ts": 1795248038,
+      "is_new": false,
+      "source": "Yahoo!ニュース",
+      "badge_label": "📝制度・日程",
+      "badge_cls": "badge-system",
+      "score": 12.5,
+      "headline": "総合型選抜の不透明さと経済・体験格差の歪みが浮き彫りに",
+      "points": [
+        "高額な塾費用や課外活動の格差が合否に影響するという総合型選抜特有の構造的課題が指摘されています。",
+        "専門家からは、制度自体の問題だけでなく、高校側の情報提供や指導体制の不足も原因として挙げられています。"
+      ],
+      "takeaway": "総合型選抜を利用する際は、塾への過度な依存を避け、高校の進路指導部と密に連携して独自の実績作りを進めましょう。",
       "is_ai_summary": true
     },
     "814dcb1fcf": {
@@ -966,6 +1035,29 @@
         "子どもの適性や主体性を無視した早期化・高額化する受験勉強が家庭や児童の精神面に与える負の影響が懸念されている。"
       ],
       "takeaway": "模試の偏差値だけに一喜一憂せず、我が子が本当に学びたい環境か再点検し、家庭の軸に沿った志望校選びを徹底しましょう。",
+      "is_ai_summary": true
+    },
+    "cb29460886": {
+      "id": "cb29460886",
+      "category_id": "univ",
+      "title": "2027年大学入試予測・私立編 慶應大の志望者が大幅増、浪人生の動きにも注意（高校生新聞）",
+      "raw_title": "2027年大学入試予測・私立編 慶應大の志望者が大幅増、浪人生の動きにも注意（高校生新聞） - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5POEZYallqYmw0b3BaZ0Ewa2ZTb2JIUU9mQkJPWktsVFFZc21DSU56VHJoQlRnc19xTkpEVVV5UFM5c1BoVk03U09wd2ZQaHVRNWs5dXNOOFEzVUNLMldJeEM4STNVZFVJdHVDUHQ4RTFqWjlxQ2hucVM4OGRfVWs?oc=5",
+      "pub_date": "11/20 17:00",
+      "pub_iso": "2026-11-20T17:00:00+09:00",
+      "pub_ts": 1795161600,
+      "is_new": false,
+      "source": "Yahoo!ニュース",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 8.0,
+      "headline": "2027年慶應大志望者増と浪人生動向の対策",
+      "points": [
+        "2027年入試の私立編において慶應義塾大学の志望者が大幅に増加する予測が示されています。",
+        "現役生の動向に加え浪人生の出願動向や学習ペースの変化にも細心の注意が必要です。"
+      ],
+      "takeaway": "志望者増を見据え早めの基礎固めと過去問分析を徹底し、安全校の併願戦略を早めに組み立てましょう。",
       "is_ai_summary": true
     },
     "60ef948861": {
@@ -1501,17 +1593,17 @@
       "id": "c0ba8fd38b",
       "category_id": "junior",
       "title": "【無料セミナー】東京個別指導学院が主催 首都圏の小学3年生～5年生の保護者対象 中学受験の志望校選びと模試活用法、算数＆国語の効果的な学習法を専門家が解説",
-      "raw_title": "【無料セミナー】東京個別指導学院が主催 首都圏の小学3年生～5年生の保護者対象 中学受験の志望校選びと模試活用法、算数＆国語の効果的な学習法を専門家が解説 - ニコニコニュース",
+      "raw_title": "【無料セミナー】東京個別指導学院が主催 首都圏の小学3年生～5年生の保護者対象 中学受験の志望校選びと模試活用法、算数＆国語の効果的な学習法を専門家が解説 - PR TIMES",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LSkk0OUNMVDNLa3VmcU9hWGhVUlF5MmhXNDZUdkxpejhOVHQ1UWdZV2c4cURkcGxUV3lHZzNjRm5iVWNTLWFQX1VLeVRRcWI5NE9Sb2MzeFNJU2lIR2pYbUFIa3czYkFEZzhZbGJOWmtkNEdOZkNSSEdZRQ?oc=5",
-      "pub_date": "11/16 17:51",
-      "pub_iso": "2026-11-16T17:51:49+09:00",
-      "pub_ts": 1794819109,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40cDNvTVdnTWp0RGdnZVpnY2ticUJ5WDdlU3BiaEhxRVBQbjh3dnl1OWQtRzZRMlVMeEcwV1gtWER3RUJpWnJ1OEJOdWJwcmxKTnRVdVBfdXF3dUdaeXdJeGhHMDJfU045RUE?oc=5",
+      "pub_date": "11/16 17:00",
+      "pub_iso": "2026-11-16T17:00:00+09:00",
+      "pub_ts": 1794816000,
       "is_new": false,
-      "source": "ニコニコニュース",
+      "source": "PR TIMES",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
-      "score": 17.0,
+      "score": 8.0,
       "headline": "小3〜5年生保護者必見！志望校選びと模試活用を学ぶ無料セミナー",
       "points": [
         "東京個別指導学院主催のもと、中学受験の志望校選びの基準と模試データの効果的な活用法が専門家により解説される。",
@@ -2663,96 +2755,6 @@
         "受験生に日常の移動時間を利用した実践的な問題演習の機会を提供し、学習意欲を高める狙いがある。"
       ],
       "takeaway": "毎日の通学電車などの隙間時間を活用し、他校の良問にも触れることで実戦力を効率的に高めましょう。",
-      "is_ai_summary": true
-    },
-    "2fdf353127": {
-      "id": "2fdf353127",
-      "category_id": "junior",
-      "title": "【中学受験】併願日程を家族で共有…無料ツール「hitomeru」",
-      "raw_title": "【中学受験】併願日程を家族で共有…無料ツール「hitomeru」 - リセマム",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WeF9rZ1ZybmltY3hPUW5zWi1JRkpJRDh1bmN2blM1Q3ZkTWwtRm5LMG8teFo1MFEwc3VFUWFpN0FuMFQ1Tk5BajllZ19zc0FfS0thV3ZIZ3ozRWdS?oc=5",
-      "pub_date": "11/06 11:15",
-      "pub_iso": "2026-11-06T11:15:02+09:00",
-      "pub_ts": 1793931302,
-      "is_new": false,
-      "source": "リセマム",
-      "badge_label": "📝制度・日程",
-      "badge_cls": "badge-system",
-      "headline": "複雑な併願日程を家族で共有できる無料ツール「hitomeru」",
-      "points": [
-        "中学受験の多様化する複雑な併願スケジュールを、家族間で簡単に一元共有できる無料ツールが公開された。",
-        "複数日程の出願締切や受験日、合格発表日の管理ミスを防ぎ、直前期の家族間の連携を円滑にする。"
-      ],
-      "takeaway": "出願日や試験日の見落としを防ぐため、保護者と受験生でデジタルツールを活用しスケジュールを完全共有しましょう。",
-      "is_ai_summary": true
-    },
-    "17d2948ef5": {
-      "id": "17d2948ef5",
-      "category_id": "junior",
-      "title": "【中村太地八段対談③】将棋と中学受験は“相性がいい” 考える力と待つ力を培い、優しい心を育てる",
-      "raw_title": "【中村太地八段対談③】将棋と中学受験は“相性がいい” 考える力と待つ力を培い、優しい心を育てる - 朝日新聞",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tWG8zVy00ZEtackNxOUFBTFhVa2RFQkxHQ2ljWGVkdXVqRVotNUtRMTZpX2N4U0Y0Q0FrSlRoTU1qUThmUHNETzUxTXY0NGQyTlU0SkVB?oc=5",
-      "pub_date": "11/06 07:33",
-      "pub_iso": "2026-11-06T07:33:21+09:00",
-      "pub_ts": 1793918001,
-      "is_new": false,
-      "source": "朝日新聞",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 3.0,
-      "headline": "将棋と中学受験の共通点、考える力と待つ力を育む指導法",
-      "points": [
-        "中村太地八段の対談により、将棋の思考プロセスと中学受験の学習が相性抜群であることが解説された。",
-        "試行錯誤を重ねて深く考える力や、粘り強く耐える忍耐力を培うことで子どもの優しい心も育まれる。"
-      ],
-      "takeaway": "日々の学習ではすぐに答えを出させず、粘り強く自力で思考するプロセスを家庭でも意識的に見守りましょう。",
-      "is_ai_summary": true
-    },
-    "846c918627": {
-      "id": "846c918627",
-      "category_id": "junior",
-      "title": "東大・京大・東京科学大・一橋大の合格率が高い「首都圏中高一貫校」ランキング トップ常連・筑駒に肉薄した男子校はどこ？【2026年版】",
-      "raw_title": "東大・京大・東京科学大・一橋大の合格率が高い「首都圏中高一貫校」ランキング トップ常連・筑駒に肉薄した男子校はどこ？【2026年版】 - AERA DIGITAL",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fXzNiVGRmSDZrLTc3NlZyNXRTWGYzVXo1YWN6NmtqeDZjZEc3bDNFZ0dyWFdRd0NpVzZaWFdzZUo2TlRsbHpUSHlxOG01VmxtWVNNaVBJeVpvZEFF?oc=5",
-      "pub_date": "11/06 06:30",
-      "pub_iso": "2026-11-06T06:30:00+09:00",
-      "pub_ts": 1793914200,
-      "is_new": false,
-      "source": "AERA DIGITAL",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 9.5,
-      "headline": "難関国立大に強い首都圏中高一貫校ランキング最新版が発表",
-      "points": [
-        "東大や京大などの合格率が高い首都圏中高一貫校の2026年版ランキングがAERA DIGITALで公開された。",
-        "トップ常連の筑駒に肉薄する男子校の動向など、最難関校を狙う受験生の学校選びの重要指標となる。"
-      ],
-      "takeaway": "単なる偏差値だけでなく、志望校の大学合格実績の伸びや学校の教育方針を照らし合わせて併願校を検討しましょう。",
-      "is_ai_summary": true
-    },
-    "ad7b89e904": {
-      "id": "ad7b89e904",
-      "category_id": "univ",
-      "title": "【大学受験2027】筑波大、医学群医学類の募集人員発表",
-      "raw_title": "【大学受験2027】筑波大、医学群医学類の募集人員発表 - リセマム",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uZ1o0V2tOTzNRd2N5Wk5IcnVjWjhUa0F4bGNiSDg1M2ZJMHFJX3o0MUthZGhWaUs4YU1ZSVBfSkc0M2JQelpqaWEycnhid2l4V1FPUUdodVlTMnpJ?oc=5",
-      "pub_date": "11/05 18:45",
-      "pub_iso": "2026-11-05T18:45:03+09:00",
-      "pub_ts": 1793871903,
-      "is_new": false,
-      "source": "リセマム",
-      "badge_label": "📝制度・日程",
-      "badge_cls": "badge-system",
-      "headline": "筑波大医学群2027年募集人員決定、最新動向に注目",
-      "points": [
-        "筑波大学医学群医学類の2027年度入試における募集人員が正式に発表され、受験生の関心が高まっています。",
-        "国公立医学部を目指す受験生にとって定員枠の変動は出願戦略に直結するため、早めの情報確認が必須です。"
-      ],
-      "takeaway": "志望校の募集定員や配点変更の有無を夏前までに必ず確認し、共通テストと二次試験の目標得点率を再設定しましょう。",
       "is_ai_summary": true
     }
   }
