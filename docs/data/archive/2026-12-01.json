@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-01",
+  "updated_at": "12月01日 17:57",
+  "categories": {
+    "junior": {
+      "report": {
+        "title": "直前期の学校見学と中堅校・併願戦略の総点検",
+        "summary": "1月開催の男女共学校の見学情報が一斉公開され、直前のモチベーション向上に向けた動きが活発化。同時に、塾推奨の満足度が高い学校や偏差値30〜40台の中堅校21選が発表され、併願戦略の再構築が求められている。",
+        "key_trends": "偏差値や大学合格実績だけでなく、入学後の満足度や面倒見の良さを重視する傾向が強まる。また、中堅校の再評価が進み、偏差値帯にとらわれない生徒を伸ばす学校への出願検討が広がっている。",
+        "advice": "学習スケジュールを圧迫しない範囲で1月見学を活用し最終確認を行いつつ、模試データをもとに併願校の幅を広げた現実的な出願プランを早急に確定させましょう。",
+        "analyzed_at": "12/01 17:57"
+      },
+      "news": [
+        {
+          "id": "26bfdbf757",
+          "category_id": "junior",
+          "title": "【中学受験】来月行ける中高一貫「学校見学」1月…豊島岡、頌栄など女子10校",
+          "headline": "1月開催の女子校学校見学情報まとめ",
+          "points": [
+            "豊島岡女子学園や頌栄女子学院など首都圏を代表する女子難関・人気校10校の1月実施見学情報を網羅している。",
+            "直前期や入試本番直前の学校雰囲気や生徒の様子を直接確認できる貴重な機会として受験生必見の内容。"
+          ],
+          "takeaway": "本番直前のモチベーション向上と最終確認のため、直近の空き状況を確認し速やかに申し込みを済ませましょう。",
+          "source": "リセマム",
+          "pub_date": "本日 15:56",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0QVB3VTlGNzFsWE5RVU5oSEZLWWJPeVBLQkQzWjJheEEyQTYyNWJ3cHo3em9fak9MWkpTblhIQjFYeTlLYlhuUnhDX0ZVeDA0enAyam9wck9hQmY2?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "5d7a50eaf5",
+          "category_id": "junior",
+          "title": "【中学受験2027】学習塾が勧める「入学後の満足度が高い中高一貫校」ランキング",
+          "headline": "学習塾が推奨する満足度高し中高一貫校",
+          "points": [
+            "2027年中学受験を見据え、進学実績だけでなく入学後の満足度が高い中高一貫校ランキングを発表。",
+            "現場のプロである学習塾の視点から、生徒の伸び代や学校のサポート体制が手厚い学校を厳選。"
+          ],
+          "takeaway": "偏差値や大学合格実績の数値だけでは見えない学校の面倒見の良さを測る指標として、志望校選びの軸に組み込みましょう。",
+          "source": "リセマム",
+          "pub_date": "本日 12:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOZmJXS2ZfMENMemRFMFlDRWtwYzJhZi1vb2JITkp3UGpjWHVvSmU2TDBXdTA0amJSd2hHcHdkMEdSTXB2SG5JS0NLbzM1NHJzUDFrU1FfZHY3YnlL?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "fafbbd8df6",
+          "category_id": "junior",
+          "title": "【中学受験】来月行ける中高一貫「学校見学」1月…国学院久我山、都市大等々力など共学10校",
+          "headline": "1月に行ける共学校の見学情報を一斉公開",
+          "points": [
+            "国学院久我山や都市大等々力など、人気の共学校10校における1月中の学校見学・説明会情報を掲載。",
+            "直前期のキャンパスの雰囲気や共学ならではの校風を直接肌で感じ取ることができる重要な機会。"
+          ],
+          "takeaway": "直前期の学習スケジュールを圧迫しない範囲で足を運び、共学校特有の活気と指導方針を再確認させましょう。",
+          "source": "リセマム",
+          "pub_date": "本日 11:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NZkp6cUwwVUpBc29aOEx2cVJWdW1MZGNBODM4cDdVTkt0UGVRa2FoSFhYaV9jRXZQcWF3U2NpcUN6VVVOWlRsaDZ0VnpVRlBiSjBocklhMGlVUHRu?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "e9d09064eb",
+          "category_id": "junior",
+          "title": "【中学受験】来月行ける中高一貫「学校見学」1月…世田谷、逗子開成など男子10校（リセマム）",
+          "headline": "1月開催の男子校学校見学10校を特集",
+          "points": [
+            "世田谷学園や逗子開成など、首都圏の有力男子校10校における1月実施の学校見学情報をピックアップ。",
+            "入試直前時期の生徒の落ち着いた様子や校風を再確認し、受験生の直前メンタルケアに活用できる。"
+          ],
+          "takeaway": "男子校特有の自由度や自立を促す指導環境を直前に確認し、本番に向けたラストスパートの精神的支えとします。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "本日 09:45",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81MmQ1MVkxNEY1UjVTdThjTHJ4RXFBT0JoR0V3NE5qZGhqN0NIYWpJR1RFa3dDWFhMd2RxNGZYb2w1SkFpb0ZJWDZfVFI5a2EwUWs4Yk92ZDdTb2xFeV9FNEVrQno1WXRGdHJiX2NVQjY4TTVFTFp6TVl3OWpFZFk?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "621196d8c1",
+          "category_id": "junior",
+          "title": "【中学受験】偏差値30～40台から狙える「おすすめ中堅校21」プロ5人が厳選！文教大学付属、横浜女学院、日大豊山、聖学院、大妻中野、成蹊、関東学院…",
+          "headline": "偏差値30から40台の中堅校21選をプロが厳選",
+          "points": [
+            "文教大学付属や横浜女学院など、プロ5人が偏差値30～40台から狙えて伸びる中堅校21校を厳選して紹介。",
+            "出口の大学合格実績や独自の教育プログラムに定評がある学校の具体的な特徴と魅力を詳しく解説。"
+          ],
+          "takeaway": "併願校戦略の幅を広げるため、偏差値帯にとらわれず生徒を伸ばす力のある学校をリストアップして検討を始めましょう。",
+          "source": "ダイヤモンド・オンライン",
+          "pub_date": "本日 04:30",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wQW15bW53clRRcXp5UUVVOGtDVzhGRElaZkFYMjB6ZXBHdTdwRk5DcjdfcUQzR1FtRGx2aUNiUzA0MmRfaHlVVHpDV04?oc=5",
+          "is_new": true,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "51f5140477",
+          "category_id": "junior",
+          "title": "【中学受験2027】関西私立中学の入試日程・定員・偏差値まとめ（女子）",
+          "headline": "関西私立中学女子の入試日程・定員・偏差値",
+          "points": [
+            "2027年中学受験に向けた関西エリアの私立女子中学の入試日程、募集定員、最新偏差値を総まとめ。",
+            "関西圏の難関・中堅女子校における入試動向の全体像と各校の変動ポイントを正確に把握可能。"
+          ],
+          "takeaway": "首都圏とは異なる関西圏の併願パターンや入試日程の組み方を研究し、広域受験や情報分析の引き出しを増やしましょう。",
+          "source": "リセマム",
+          "pub_date": "昨日 16:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55N214YzhVejE1cENJRmpmMTlTemltZVNDVk92VWNnTkd3bFNJNl92QS1qUnA3bWRzeUR3S3BmLVlmbmp3Mm1DZWZJd0JNMFN0VUJFVC1wOVM0d21k?oc=5",
+          "is_new": true,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        }
+      ]
+    },
+    "high": {
+      "report": {
+        "title": "首都圏高校入試の最新動向：探究力重視と多様な受検支援の加速",
+        "summary": "今週は都立高校の魅力向上に向けた中間報告や教員向けミネルバ大学WSの実施が発表され、思考力を問う記述対策の重要性が高まっています。また、TIPSフォーラムの開催や、チャレンジスクール等の不登校支援校に関する情報発信が活発化し、多様な受検選択肢への注目が集まっています。",
+        "key_trends": "都立高ではミネルバ大学のWS実施など、従来の暗記中心から思考力・表現力を求める学習・評価へのシフトが鮮明です。さらに、デジタル人材育成や探究活動の成果発信が活発化しており、学校選びでは偏差値だけでなく各校の教育特色を見極めることが不可欠となっています。",
+        "advice": "都立上位校志望者は記述や探究的アプローチを意識した学習へ早めに切り替えましょう。不登校や内申点に不安がある場合は、チャレンジスクール等の作文・面接重視の入試制度を早めに把握し、個別相談会を活用して具体的な対策を進めてください。",
+        "analyzed_at": "12/01 17:57"
+      },
+      "news": [
+        {
+          "id": "b5101199a7",
+          "category_id": "high",
+          "title": "都立高校等の教員を対象に、「令和８年度 ミネルバ大学によるワークショップ」を行いました|イベント案内・その他お知らせ",
+          "headline": "都立高教員向けミネルバ大学WS実施",
+          "points": [
+            "東京都教育委員会が令和8年度へ向け都立高校の教員を対象にミネルバ大学の手法を導入したワークショップを開催。",
+            "探究型学習やアクティブラーニングを牽引する教員の指導力向上を図り、グローバルな思考力を養う授業改革を推進。"
+          ],
+          "takeaway": "都立上位校を目指す生徒は、暗記中心の学習から思考力・表現力を問う記述対策へ早めにシフトさせましょう。",
+          "source": "東京都教育委員会",
+          "pub_date": "昨日 19:47",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2E5UEFxd3RTVWhMN1owdm5FNmFDN3JVNEd5LTZ5U016NnpjZkRnanAtSDhqanpBNnZJZGV2dzNEOEtEWDYyUldpY3dlampOMHRpMDA5OWpSVlA4YVEzeUU2b2trdmlXNGc1eWFxSVcyc1hqQnk3UDdJQTRjRlQ0QkoySnVuYTFkZmVGVG92Yi02dw?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "ed0eb6d759",
+          "category_id": "high",
+          "title": "都立高校の魅力向上へ、デジタル人材育成や多様な生徒支援…都の中間報告",
+          "headline": "都立高校の魅力向上へ向けた中間報告",
+          "points": [
+            "東京都が都立高校の魅力向上策として、デジタル人材の育成強化や多様な背景を持つ生徒への支援策を取りまとめ。",
+            "予測困難な時代に対応するため、各校の特色化と教育環境の抜本的なアップデートを中長期で進める方針を明示。"
+          ],
+          "takeaway": "受験校選びでは偏差値だけでなく、各校が注力するデジタル教育や個別のサポート体制の有無を必ず確認しましょう。",
+          "source": "リセマム",
+          "pub_date": "昨日 12:15",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hZjY3aS1oeWlRZXRxMzZ3VkNIWFZHUl85QlY5RjRyM3I1bEJWc0RTdS1vUzI3am5zWG5rci16YjBsTnk5S2FpUElwa2JZRHNUS1BEYkhZN3N4TjFhTk1KUm5OLVZrQQ?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "755b5ab8ee",
+          "category_id": "high",
+          "title": "都立高校生による探究活動の成果発表イベント「都立高校TIPSフォーラム2026」12/19に開催",
+          "headline": "都立高探究成果TIPSフォーラム開催",
+          "points": [
+            "12月19日に都立高校生による探究活動の成果発表イベントである都立高校TIPSフォーラム2026が開催決定",
+            "近年の都立高校入試や大学入試で重視される探究的な学びやプレゼン力の具体的な成果を発信する場となる"
+          ],
+          "takeaway": "推薦入試や総合型選抜を視野に入れる受験生は、先輩たちの優れた探究テーマの傾向を情報収集し対策に活かしましょう。",
+          "source": "教育家庭新聞",
+          "pub_date": "11/29 10:07",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SOUZuQks1Ulh1YjItWDVpdXBjVVFudlJqTy1fbXdIN1BmT01iRE5YR3FwUVdhTm5vWWJmUGRhNXNoLXJlRFd6VG9aLURheWppalRZ?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "d689490972",
+          "category_id": "high",
+          "title": "「都立高校TIPSフォーラム2026」12月19日（土）、有明GYM-EXで開催",
+          "headline": "都立高校入試の最新動向を網羅！有明GYM-EXでTIPSフォーラム開催",
+          "points": [
+            "都立高校受験の必須情報や攻略法が集結する大規模な「都立高校TIPSフォーラム2026」が12月19日に有明GYM-EXで開催。",
+            "最新の入試傾向や対策のノウハウを直接収集できるため、受験生・保護者にとって見逃せない重要なイベント。"
+          ],
+          "takeaway": "都立志望者は早めに日程を押さえ、最新の出題傾向や対策情報を収集して直前期の学習戦略に役立てましょう。",
+          "source": "PR TIMES",
+          "pub_date": "11/27 11:18",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBseHJfeUxNSUplWEpQMzB2M0hjay1yUUQwbmZSZGNlS2dESE1TVFVaN0xFN25ZM0dqdDU4bEJOS090RXlKTE1QWm5Fb2lnbVpnbFRBVnZaQ3FDQlM1b1VuaWYtTXBfNnJoQnc?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "08cacd2fa7",
+          "category_id": "high",
+          "title": "【11/26無料オンライン開催】不登校から東京都立高校へ！内申点に頼らない高校受験、チャレンジスクール・エンカレッジスクールを徹底解説 | 株式会社キズキのプレスリリース",
+          "headline": "都立不登校支援校の受検戦略と内申対策",
+          "points": [
+            "キズキが11月26日に不登校生向けの都立チャレンジスクール・エンカレッジスクール解説セミナーをオンライン開催する。",
+            "内申点に過度に頼らない特別選抜の仕組みや、学習遅れをカバーしながら合格を目指す具体的な受検対策が学べる。"
+          ],
+          "takeaway": "不登校や欠席日数に不安を持つ中3生は、作文や面接重視の入試制度を早めに把握し、個別相談会へ参加を。",
+          "source": "PR TIMES",
+          "pub_date": "11/24 11:30",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wQzcwNm1ycEE4b08zYkViSkZZQkh0NHlGVzQ0VXBPNU4yMTlrbXZLLTQtdjlrbTd6cWpSVmc1dGVVLXFoMDF3aGRVQkV0VFpwS2ZkNXQ2dVZqeG5WaVZZTndtUTNwT2swZmc?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "3952206c1b",
+          "category_id": "high",
+          "title": "神奈川の公立高校入試（定時制） ２０２６年度の平均点と得点分布 データで見る高校入試",
+          "headline": "神奈川公立定時制入試の平均点・分布公開",
+          "points": [
+            "神奈川県教育委員会等より2026年度の公立高校定時制入試における平均点と詳細な得点分布データが発表された",
+            "多様な学びの受け皿となる定時制の難易度や学力層の傾向を正確に把握し、適切な志望校選定を行うための必須データとなる"
+          ],
+          "takeaway": "定時制を視野に入れる受験生は、公開された平均点と自身の模試の得点を比較し、基礎学力の定着度を確認して対策を練りましょう。",
+          "source": "カナロコ",
+          "pub_date": "11/24 05:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00bjYxTi1sOWo3VzJweVNubTRHMTBxbUhYXzMtTW55b1JGYjlyZUdXbG9DWVZRMF85dFBZZF9WeWVXTnF6b3lSdGp4TVFNbFNIRkcyVzRiNzN4UFlJOU84MU0xY2F4a3hhV19mXw?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        }
+      ]
+    },
+    "univ": {
+      "report": {
+        "title": "読解力重視と総合型選抜拡大が進む首都圏大学入試の最新動向",
+        "summary": "直近1週間は、リーディングスキルテスト導入による客観的読解力の重視や、総合型選抜の割合が21.0%に上昇して選抜の主役になるなど、入試の多様化と本質的な学力測定への移行が鮮明となっている。",
+        "key_trends": "ネットの過小評価とは裏腹にMARCH・日東駒専の難易度は依然として高く現実的な志望校設定が不可欠である。また、共通テスト英語の図表問題対策など効率的な情報処理能力が合否を分ける鍵となる。",
+        "advice": "共通テスト英語は過去問演習で設問と選択肢を先に確認する逆算思考を徹底し、現代文や英語長文では表面的な暗記から脱却して論理構造を正確につかむ訓練を早めに行うこと。",
+        "analyzed_at": "12/01 17:57"
+      },
+      "news": [
+        {
+          "id": "b74274d512",
+          "category_id": "univ",
+          "title": "「リーディングスキルテスト」で読解力を証明、大学入試や就職活動に活用想定 教育のための科学研究所",
+          "headline": "リーディングスキルテスト導入拡大、客観的読解力が合否や就活を左右",
+          "points": [
+            "教育のための科学研究所が提供するテストが、大学入試や就職活動での活用を想定して注目を集めている。",
+            "AI時代において文脈を正確に読み解く基礎的思考力が厳しく問われる傾向が一段と強まっている。"
+          ],
+          "takeaway": "表面的な暗記学習から脱却し、現代文や英語長文で論理構造を正確につかむ訓練を早めに行う必要がある。",
+          "source": "日本経済新聞",
+          "pub_date": "昨日 14:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RNnlURUxfeGhjSTlJVWNIMDM5NVc0ZnJVcExISktPbngzYklGc0R3eE83anlIeTAyTFp3QzVOdmJFUW82TmhCZEg1bUdfWGMzNDZnRWFka1VTYThwejZ4Y0FLWXZuVHRMYm1uUw?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "6a8bc2b3ee",
+          "category_id": "univ",
+          "title": "【共通テスト英語】資料・図表問題を上から読むな！読む量を半分にする逆算思考 #Shorts #大学受験 #共通テスト #英語 #勉強法 - YouTube",
+          "headline": "共通テスト英語の図表問題は逆算思考で情報量を半減させ時間内に解く",
+          "points": [
+            "共通テスト英語の資料・図表問題に対し、上から漫然と読む従来の方法が時間不足を招いている。",
+            "設問側から必要な情報を探す逆算思考の徹底により、無駄な英文を読む量を劇的に削減できる。"
+          ],
+          "takeaway": "過去問演習では本文を最初から読まず、設問と選択肢を先に確認してターゲットを絞る解法を徹底しよう。",
+          "source": "Howl.Link",
+          "pub_date": "11/29 13:36",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5rLU5DaGp2am4wZWlZZzdSN21yQmVWOGVSOG1EMmc0c1FrQnNQWDZfbmdNbWZMZFYzUlRB?oc=5",
+          "is_new": false,
+          "badge_label": "🏅英語・検定",
+          "badge_cls": "badge-cert"
+        },
+        {
+          "id": "9ba5b79c62",
+          "category_id": "univ",
+          "title": "MARCH・日東駒専。偏差値50の大学に入ることすら実際は簡単ではない。現実離れしたネットの学歴論を考え直す",
+          "headline": "MARCH・日東駒専の偏差値50突破は困難、ネットの過小評価に要注意",
+          "points": [
+            "ネット上では中堅私大が過小評価されがちだが、実際には基礎学力がないと合格できない厳しい現実がある。",
+            "少子化や定員厳格化の影響もあり、偏差値50以上の大学に現役で入ること自体の難易度が上昇している。"
+          ],
+          "takeaway": "ネットの無責任な学歴論に惑わされず、模試の判定や基礎固めを重視した現実的な志望校設定を行おう。",
+          "source": "ダイヤモンド・オンライン",
+          "pub_date": "11/29 07:30",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xRUxmZmVlZkJXNEVIV0RhWWJZQlpGcDNaVG5KNkNrZ0xsV1hiTEU3NWlTTUtUMG4xTlNPajd4d25WQ2hfcHZXZWIzYlc?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        }
+      ]
+    }
+  }
+}
