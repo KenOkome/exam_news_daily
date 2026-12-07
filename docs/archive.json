@@ -1,7 +1,99 @@
 {
-  "updated_at": "2026-12-06T09:57:13.719896+09:00",
+  "updated_at": "2026-12-07T10:11:44.507620+09:00",
   "count": 120,
   "articles": {
+    "53595cab19": {
+      "id": "53595cab19",
+      "category_id": "high",
+      "title": "関東高校選抜大会 ホッケー 弓道 ライフル射撃 結果",
+      "raw_title": "関東高校選抜大会 ホッケー 弓道 ライフル射撃 結果 - 埼玉新聞社 高校受験ナビ",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNRHRRbENrMHlxbERxbHE0SzZyTGNkNDY5THh2eE41T3VvTG15NEJ3Q3cxLXlIazBmYW5HM0ZDSkstVXhkUE9yc2FlbFZGT2xkVGJheWVJOFJRX2x2WWs2V3diSG93MkJhMUJidEIzSTF3NHlfOTdmdlo4U0xoQURfUXc0dUJTWURYaUJXdUpmX3dBZDJPelRWcjAtUGR5SHJMZW1SVWcwQlM2OFpNZ0lwQXNVaklvVTVCQmZGa0diYVd5UU5LUE1XN3VSSlZuMmVpb29FZ3ZlTm9pMHpNQUFDQldjNGlEYkZRdmd0RUZ2WDRGVEdSMzBGTlY0LVpNX1BEU3VRWEhjVG5vWXZodW9EWE5WZy1weEFocGdOX29xTE5fNHd1VzkxMjU5eXA4cmlhVWRXOUFrdVM1SVlzZjVhVEFfMXRpRHpVdVBNQ1dFeENqZUo0OWdIOWVfcWduM29fZEE?oc=5",
+      "pub_date": "本日 10:08",
+      "pub_iso": "2026-12-07T10:08:21+09:00",
+      "pub_ts": 1796605701,
+      "is_new": true,
+      "source": "埼玉新聞社 高校受験ナビ",
+      "badge_label": "📝制度・日程",
+      "badge_cls": "badge-system",
+      "score": 16.5,
+      "headline": "関東高校選抜大会：ホッケー・弓道・ライフル射撃の熱戦結果",
+      "points": [
+        "関東地区の有力校が集結し、ホッケー、弓道、ライフル射撃の3競技でハイレベルな選抜大会が実施されました。",
+        "スポーツ推薦や単願・併願優遇を検討する際、部活動の実績がどのように評価されるかを確認する材料となります。"
+      ],
+      "takeaway": "スポーツ推薦を視野に入れる生徒は、目標とする高校の部活動実績や大会戦績を日頃からチェックしておきましょう。",
+      "is_ai_summary": true
+    },
+    "fec7e056d1": {
+      "id": "fec7e056d1",
+      "category_id": "junior",
+      "title": "【中学受験】今週末行ける中高一貫「説明会」12/12…広尾・鴎友など10校",
+      "raw_title": "【中学受験】今週末行ける中高一貫「説明会」12/12…広尾・鴎友など10校 - リセマム",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RWjRnaFZ6Sk8way01b0U1Q2c2MGN6NDYwZnppSUxwMTBGc1hhbnloRlZfTU9Sd013Yzh0SUo0RDlRMDVHNmlyVTZtcDBSbk5nZm82VUZIQTA5dExp?oc=5",
+      "pub_date": "本日 09:45",
+      "pub_iso": "2026-12-07T09:45:02+09:00",
+      "pub_ts": 1796604302,
+      "is_new": true,
+      "source": "リセマム",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 18.0,
+      "headline": "今週末12/12開催の注目学校説明会10校",
+      "points": [
+        "広尾学園や鴎友学園など、首都圏の人気中高一貫校10校が今週末12月12日に説明会を実施する。",
+        "出願直前のこの時期は、最新の入試傾向や校風を再確認し直願の判断材料とする重要な機会。"
+      ],
+      "takeaway": "気になる併願校の最終確認として直前説明会を活用し、過去問対策の軌道修正に役立ててください。",
+      "is_ai_summary": true
+    },
+    "a6a811ff84": {
+      "id": "a6a811ff84",
+      "category_id": "high",
+      "title": "【高校授業料は年45.7万円まで支援】高校無償化で所得制限撤廃も…私立高校の初年度納付金は東京都100万7549円（LIMO）",
+      "raw_title": "【高校授業料は年45.7万円まで支援】高校無償化で所得制限撤廃も…私立高校の初年度納付金は東京都100万7549円（LIMO） - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xcGlGb0R5U0ZPQkg3alI5OS1TTXhzb053b0h1TWg5UUprM043X24xY1FZb2RRSjktc1ctUTJraVItOHBXeW80Z1JrcHBuX05DLU9KZjhVbUhXTXRHRmJqRnNPSHk3R0dPRUhBSy1wWFhpRDRUV1RYam9PVnpFbzQ?oc=5",
+      "pub_date": "昨日 14:05",
+      "pub_iso": "2026-12-06T14:05:00+09:00",
+      "pub_ts": 1796533500,
+      "is_new": true,
+      "source": "Yahoo!ニュース",
+      "badge_label": "📝制度・日程",
+      "badge_cls": "badge-system",
+      "score": 18.5,
+      "headline": "東京都の私立高校初年度納付金は平均100万円超、無償化支援の行方",
+      "points": [
+        "高校無償化の所得制限撤廃や年45.7万円までの支援が議論される一方、東京都の私立初年度納付金は平均100万7549円に達しています。",
+        "授業料以外の施設費や修学旅行積立金などの諸経費がかかるため、実質的な家庭の経済負担を正確に見積もる必要があります。"
+      ],
+      "takeaway": "保護者面談では授業料以外の納付金や自治体の独自補助金制度を考慮し、3年間の総額で資金計画を立ててください。",
+      "is_ai_summary": true
+    },
+    "e886291613": {
+      "id": "e886291613",
+      "category_id": "high",
+      "title": "保護者おすすめ、首都圏の高校受験塾&個別指導塾とは？（画像はイメージ)",
+      "raw_title": "保護者おすすめ、首都圏の高校受験塾&個別指導塾とは？（画像はイメージ) - 産経ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdG51N2VEUldDYnF0NFNDa2d2am1PR2pqX04zdjdKdTNVQWNIZ3pId2NLSllRWFpfT0tMTDJsZDhSc1h6WjV3QkV0bUxtckZPX18tdy04QWNqUkxkS0RBa05ybnFsVXM5WDVINmNrMUY0dkxGZHA2OWhVeUxGM1NyYnNUcEFDd2pVNFJQc1ROZXFGZURlRHBBSWl6QUhvdDBpaGc?oc=5",
+      "pub_date": "昨日 11:01",
+      "pub_iso": "2026-12-06T11:01:13+09:00",
+      "pub_ts": 1796522473,
+      "is_new": true,
+      "source": "産経ニュース",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 14.0,
+      "headline": "首都圏の高校受験塾と個別指導塾：保護者おすすめの選び方",
+      "points": [
+        "首都圏の多様な受験ニーズに応える集団指導塾や個別指導塾の中から、保護者の支持を集める指導形態が特集されました。",
+        "内申点対策に強い地域密着型と、難関校の筆記試験対策に特化した進学実績重視型の見極めが合格の鍵を握ります。"
+      ],
+      "takeaway": "塾選びの際は合格実績の数字だけでなく、お子様の性格や自立度に合わせて集団と個別のどちらが最適か判断しましょう。",
+      "is_ai_summary": true
+    },
     "6bbf8b180a": {
       "id": "6bbf8b180a",
       "category_id": "high",
@@ -9,14 +101,14 @@
       "raw_title": "【2026年最新】北関東の高校受験塾＆個別指導塾ランキング、保護者が選んだ1位は？ - 産経ニュース",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWM3el9Ibl9vT01jVnlQWmJsM0xPNWtDaUw1eHlpZUtaRGYyc2gzeHFXUF9mN0tra08tRlNnWDZKaThtUVFzLUJGOGNXZy05NEVWU254NFNsVnpzb2kwc3JGOTBhNmpKamozUy1nSGZwTjdIRUNBUlNfa2ZoWGdORjlhemhGTHRCeEg3ZFZGbXF3d1UzUElobzBZMA?oc=5",
-      "pub_date": "昨日 11:01",
+      "pub_date": "12/05 11:01",
       "pub_iso": "2026-12-05T11:01:11+09:00",
       "pub_ts": 1796436071,
-      "is_new": true,
+      "is_new": false,
       "source": "産経ニュース",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 16.0,
+      "score": 12.0,
       "headline": "2026年北関東の塾ランキング発表、保護者が選んだ個別指導1位",
       "points": [
         "北関東エリアの高校受験・個別指導塾で保護者評価が最も高かった1位の塾が決定。",
@@ -62,7 +154,7 @@
       "source": "千葉日報オンライン",
       "badge_label": "📍千葉注目",
       "badge_cls": "badge-chiba",
-      "score": 19.5,
+      "score": 15.5,
       "headline": "2027年首都圏中学入試の動向と千葉県日程",
       "points": [
         "市進受験ナビが2027年度首都圏中学入試における受験者数の増減トレンドを詳細に分析している。",
@@ -108,7 +200,7 @@
       "source": "リセマム",
       "badge_label": "📍千葉注目",
       "badge_cls": "badge-chiba",
-      "score": 19.0,
+      "score": 15.0,
       "headline": "進研模試11月版偏差値公開、志望校決定の基準に活用",
       "points": [
         "高2秋から高3へ向かう重要な時期の学力を正確に測定するため進研模試の合格可能性偏差値11月版がリリースされた。",
@@ -140,6 +232,29 @@
       "takeaway": "直近の偏差値変動に一喜一憂せず、志望校の合格可能性を客観的に見極めるために最新の判定結果を模試ごとに丁寧に分析・比較してください。",
       "is_ai_summary": true
     },
+    "697261a526": {
+      "id": "697261a526",
+      "category_id": "junior",
+      "title": "【中学受験2027】予想偏差値12月版…ONETES（旧 首都圏模試センター）（リセマム）",
+      "raw_title": "【中学受験2027】予想偏差値12月版…ONETES（旧 首都圏模試センター）（リセマム） - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNWtOLTNIWjd6TlB6SlhiZ2lLb3VRT014bGRBcGhia2NaYlFfTFo4eFFqVWtxcnZlMld1TG5uUng5aFZpQjUzR1NPRUNMdF9WRHRLa29PbnJIVzBPeHcyMzlOY1RPYm8tVWc1ZXJWNURBcEt4VERrZGF1QnZlR0p2eDZtWm9aZ3lW?oc=5",
+      "pub_date": "12/04 13:45",
+      "pub_iso": "2026-12-04T13:45:03+09:00",
+      "pub_ts": 1796359503,
+      "is_new": false,
+      "source": "Yahoo!ニュース",
+      "badge_label": "📊模試・倍率",
+      "badge_cls": "badge-exam",
+      "score": 10.5,
+      "headline": "ONETES発表2027年中学受験12月版予想偏差値",
+      "points": [
+        "旧首都圏模試センターであるONETESから、2027年中学受験に向けた12月最新の予想偏差値が発表された。",
+        "新6年生への切り替わりを控えた冬期講習前に、現在の学力に応じた志望校の妥当性を再検証できる。"
+      ],
+      "takeaway": "最新の偏差値データを基に冬期講習での重点科目を見直し、2027年入試に向けた安全・挑戦校のバランスを再設計しましょう。",
+      "is_ai_summary": true
+    },
     "1cf41b0b27": {
       "id": "1cf41b0b27",
       "category_id": "junior",
@@ -147,14 +262,14 @@
       "raw_title": "【中学受験】神奈川私立5校合同相談会12/13…合格ONEテスト同日開催 - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vNFVxdU9Uc0V2TkhjTzhHZlJ3SDB4cjJ2RXFUZFp6MkVITzh2NFh3ejdUOWxKYk0zNkJselpMYlpYZzl1UjZSbFNjUHFtQ2Z0T2RqUHBYWVFabnFm?oc=5",
-      "pub_date": "昨日 12:15",
+      "pub_date": "12/04 12:15",
       "pub_iso": "2026-12-04T12:15:03+09:00",
       "pub_ts": 1796354103,
-      "is_new": true,
+      "is_new": false,
       "source": "リセマム",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 21.0,
+      "score": 13.0,
       "headline": "神奈川私立5校合同相談会と合格ONEテスト",
       "points": [
         "12月13日に神奈川の私立中5校による合同相談会が開催され、学校担当者から直接情報を得られる。",
@@ -339,7 +454,7 @@
       "source": "朝日新聞",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
-      "score": 17.5,
+      "score": 14.5,
       "headline": "2027年度入試は難関大に志願者集中、安全より慎重志向",
       "points": [
         "河合塾の分析によると、国公立・私立ともに難関大学への志願者集中と「慎重志向」の傾向がより鮮明になっている。",
@@ -363,7 +478,7 @@
       "source": "朝日新聞",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
-      "score": 15.0,
+      "score": 12.0,
       "headline": "共通テスト難化を想定、行きたい大学へ積極的挑戦を",
       "points": [
         "駿台の解説では、共通テストの難易度は今後も「高い」と見て早い段階からの徹底的な準備が強調されている。",
@@ -411,7 +526,7 @@
       "source": "朝日新聞",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 15.0,
+      "score": 12.0,
       "headline": "共通テスト3年目を迎える教科「情報の指導対策」",
       "points": [
         "大学入学共通テストで導入3年目となる「情報」の出題傾向や受験生の得点状況から今後の展望を分析する。",
@@ -457,7 +572,7 @@
       "source": "Yahoo!ニュース",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 15.0,
+      "score": 12.0,
       "headline": "開智日本橋学園と都立国際のIB学費比較",
       "points": [
         "私立の開智日本橋学園高校と都立国際高校について、就学支援金等の無償化を差し引いた3年間の学費を比較している。",
@@ -572,7 +687,7 @@
       "source": "Yahoo!ニュース",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 18.0,
+      "score": 15.0,
       "headline": "2027年度都立高入試ネット出願開始日",
       "points": [
         "2027年度の都立高校入試におけるネット出願は12月18日から開始されることが決定した。",
@@ -2649,121 +2764,6 @@
         "算数と国語の基礎固めから応用への橋渡しとなる、低・中学年期からの具体的な学習アプローチが学べる。"
       ],
       "takeaway": "低学年のうちから正しい学習習慣と模試の復習サイクルを確立するため、保護者は最新の受験情報を積極的に取りに行こう。",
-      "is_ai_summary": true
-    },
-    "2342728d59": {
-      "id": "2342728d59",
-      "category_id": "junior",
-      "title": "【中学受験】「1月入試を模試代わりに受験」は本当にタイパがいい？ ベテラン講師が明かすデメリット",
-      "raw_title": "【中学受験】「1月入試を模試代わりに受験」は本当にタイパがいい？ ベテラン講師が明かすデメリット - au Webポータル",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90Z3doaEZXcHpjNkNWTUdzNU5FcC1qcURVTmkyMUdQQVB4a1BlZGZtSTFLYXZCQ181UXdQN2hWaXFvWXdUcjNaQkJEVVJ5eWxBQTY1VU95TkFGbjZ3SWZMWDNyZU1wNEhXY1BtR2Jn?oc=5",
-      "pub_date": "11/16 17:00",
-      "pub_iso": "2026-11-16T17:00:00+09:00",
-      "pub_ts": 1794816000,
-      "is_new": false,
-      "source": "au Webポータル",
-      "badge_label": "📊模試・倍率",
-      "badge_cls": "badge-exam",
-      "score": 10.0,
-      "headline": "1月入試の模試代わり受験に潜む致命的リスク",
-      "points": [
-        "埼玉・千葉などの1月入試を単なる模試感覚で安易に受験することには、不合格によるメンタル崩壊などの大きなデメリットが存在する。",
-        "本番特有の緊張感や合格実績づくりとしての有効性がある一方で、過度な併願校設定が生徒の自信を削ぐ原因になり得る。"
-      ],
-      "takeaway": "1月校は腕試しではなく必ず進学意志のある学校のみを選定し、直前のモチベーション管理を最優先にした出願戦略を構築しましょう。",
-      "is_ai_summary": true
-    },
-    "2baf636668": {
-      "id": "2baf636668",
-      "category_id": "junior",
-      "title": "オリコンニュース：保護者がおすすめする首都圏の中学受験塾（集団・個別・公立中高一貫校対策）、2026年の最新総合1位は？",
-      "raw_title": "オリコンニュース：保護者がおすすめする首都圏の中学受験塾（集団・個別・公立中高一貫校対策）、2026年の最新総合1位は？ - 毎日新聞",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5NVNJR0NORTRyQVpXdmN6M0FqLTh3Y2k4dWwyaWRsTE5veGVSMTZtQWZrUHdOX1pOY1R6TzI3S3BDalZpTGhHekRxdGZfZTlUSnl1MDcwWU0xeDZnUUFnR3JETmdlOGZ0?oc=5",
-      "pub_date": "昨日 12:00",
-      "pub_iso": "2026-11-16T12:00:00+09:00",
-      "pub_ts": 1794798000,
-      "is_new": true,
-      "source": "毎日新聞",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 18.5,
-      "headline": "2026年最新！保護者が選ぶ首都圏の中学受験塾ランキング1位は",
-      "points": [
-        "集団・個別・公立中高一貫校対策の各部門において、保護者の満足度を反映した最新の塾評価が発表された。",
-        "合格実績だけでなく、講師の指導力や面倒見の良さ、志望校別サポート体制がランキング選定の大きな鍵。"
-      ],
-      "takeaway": "他家の評価に惑わされず、お子様の性格や学力特性に最も合致する指導スタイルの塾を体験授業等でしっかり見極めましょう。",
-      "is_ai_summary": true
-    },
-    "12a6665c39": {
-      "id": "12a6665c39",
-      "category_id": "junior",
-      "title": "保護者がおすすめする首都圏の中学受験塾（集団・個別・公立中高一貫校対策）、2026年の最新総合1位は？",
-      "raw_title": "保護者がおすすめする首都圏の中学受験塾（集団・個別・公立中高一貫校対策）、2026年の最新総合1位は？ - Infoseek",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xekhmNVl0UlRidVZQWWF0cWNEbV9KVUNDb2NKV0I2ZFRoTnZyV0M2cTk4VVRDMHdmdU44RXFZbkk4RG1TN3A0YTZnbmwySjJwMjRLUllNeG5jSnd0djlpRg?oc=5",
-      "pub_date": "11/16 12:00",
-      "pub_iso": "2026-11-16T12:00:00+09:00",
-      "pub_ts": 1794798000,
-      "is_new": false,
-      "source": "Infoseek",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 10.5,
-      "headline": "首都圏の中学受験塾ランキング2026総合1位判明",
-      "points": [
-        "首都圏における集団・個別・公立中高一貫校対策の各部門を含めた、2026年最新の保護者推奨中学受験塾が発表された。",
-        "大規模塾の合格力と中小・個別指導塾のきめ細やかなサポート力に対する保護者のリアルな評価が反映されている。"
-      ],
-      "takeaway": "塾の合格実績だけでなく、我が子の自学自習の定着度や志望校の出題傾向に特化した対策ができるかを基準に転塾や併用を検討しましょう。",
-      "is_ai_summary": true
-    },
-    "62a54578cb": {
-      "id": "62a54578cb",
-      "category_id": "junior",
-      "title": "【中学受験】今週末行ける中高一貫「学校見学」11/21-23…渋渋、都市大等々力など10校",
-      "raw_title": "【中学受験】今週末行ける中高一貫「学校見学」11/21-23…渋渋、都市大等々力など10校 - リセマム",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWRjZubjVuRWtCWW1hNV8zN3QyYjV4NVFWZWtlY0cwYVlfNDlxLWsyd0VkWERnc2IxTVctWV9lTEpOdGFHUmpjNFd0eEhtUTI2R2o4N2hfYlhuS3ZF?oc=5",
-      "pub_date": "昨日 10:15",
-      "pub_iso": "2026-11-16T10:15:03+09:00",
-      "pub_ts": 1794791703,
-      "is_new": true,
-      "source": "リセマム",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 14.0,
-      "headline": "今週末11月21〜23日開催！渋渋・都市大等々力の学校見学",
-      "points": [
-        "渋渋や都市大等々力など人気校を含む計10校で、今週末にキャンパスの雰囲気や生徒の様子を直接確認できる。",
-        "秋以降の学校見学は、パンフレットではわからないリアルな校風や通学動線の最終確認として極めて重要。"
-      ],
-      "takeaway": "志望校の文化祭や説明会に足を運び、モチベーションを高めると同時に、子ども自身が通いたくなる環境かを確かめましょう。",
-      "is_ai_summary": true
-    },
-    "2946f03fd2": {
-      "id": "2946f03fd2",
-      "category_id": "high",
-      "title": "【都立高校入試 数学】そっくり十番勝負 第2回 大問2「文字式と説明」田中メソッド解説",
-      "raw_title": "【都立高校入試 数学】そっくり十番勝負 第2回 大問2「文字式と説明」田中メソッド解説 - YouTube",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XbHpUMVlhbmJkTmxsZmF5c19vR3hyZ3d6RlZsZ0pHVWtNNDlEaUg3STZBdmlXd3gxd2RoRHdRWHBwUQ?oc=5",
-      "pub_date": "11/15 17:00",
-      "pub_iso": "2026-11-15T17:00:00+09:00",
-      "pub_ts": 1794729600,
-      "is_new": false,
-      "source": "YouTube",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 10.0,
-      "headline": "都立高入試数学大問2田中メソッド解説",
-      "points": [
-        "都立高校入試の数学で頻出する大問2「文字式と説明」の解法について田中メソッドに基づく動画解説が配信された。",
-        "記述式問題で確実に満点を取るための論理的な思考プロセスや、減点されない答案の書き方が詳しく解説されている。"
-      ],
-      "takeaway": "過去問演習では答えを出すだけでなく、記述式の大問2で論理的に説明しきれているかを自己採点し、部分点を確実に獲得する練習を徹底しましょう。",
       "is_ai_summary": true
     }
   }
