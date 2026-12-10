@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-10",
+  "updated_at": "12月10日 17:16",
+  "categories": {
+    "junior": {
+      "report": {
+        "title": "2027年中学受験：過去最高見通しと東京共学校・付属校の激化",
+        "summary": "27年度受験は過去最高の見通しとなり、中堅校や東京の付属校・改革校へ人気が集中しています。四谷大塚合不合判定テストの結果も発表され、千葉県や埼玉県の1月入試も高倍率が予想されるなど、緊迫した動向が続いています。",
+        "key_trends": "三田国際や順天などの付属化・改革校が人気を集め、倍率変動が激化しています。また、千葉県立中や東邦大東邦など千葉・埼玉の主要入試でも高い倍率が予想され、従来の傾向に頼らない最新の志望者動向把握が不可欠です。",
+        "advice": "模試の判定に一喜一憂せず、冬期講習までの総復習と失点分析を徹底してください。倍率上昇を想定した複数パターンの併願作戦を早めに組み立て、英語資格や学校説明会を活用して実戦的な準備を進めましょう。",
+        "analyzed_at": "12/10 17:16"
+      },
+      "news": [
+        {
+          "id": "7489311332",
+          "category_id": "junior",
+          "title": "中学受験に「英検」は必要？英語資格入試、専門家3人のアドバイス",
+          "headline": "中学受験の英語資格入試、専門家3人が語る活用法",
+          "points": [
+            "英語資格入試を導入する首都圏の中高一貫校が増えており、早い段階からの対策が合否を左右します。",
+            "専門家による英検の活用法や、一般入試との併願戦略についての具体的なアドバイスが注目を集めています。"
+          ],
+          "takeaway": "志望校の出題形式に英検がどう影響するか確認し、合格基準を満たす級の早期取得を目指しましょう。",
+          "source": "リセマム",
+          "pub_date": "本日 16:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFQ1dMblZvSDBVYko5aXlvWHpDSXlycGNic2FxdTdtOFlaY2NoaW13YVV0MFZPWG1uVG83TWQ3a1Utc2ZWd1JkNFRoYnZENnZKTnNkNWh5UFEybXAy?oc=5",
+          "is_new": true,
+          "badge_label": "🏅英語・検定",
+          "badge_cls": "badge-cert"
+        },
+        {
+          "id": "874ad85639",
+          "category_id": "junior",
+          "title": "絶好調「三田国際」「目白研心」急増した「文教大付属」「品川翔英」付属校化で伸びた「順天」東京共学校2【首都圏中学入試2027】（ダイヤモンド・オンライン）",
+          "headline": "首都圏東京共学校で付属校化や改革校が人気急増",
+          "points": [
+            "三田国際や目白研心が好調を維持し、文教大付属や品川翔英は志願者が急増している。",
+            "大学付属化や共学化といった学校改革を遂げた順天などの学校が人気を集める構造となっている。"
+          ],
+          "takeaway": "付属化や共学化による人気集中校は倍率変動が激しいため、併願パターン作成時は過去の動向に頼らず最新の模試の志望者動向を確認してください。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "本日 11:09",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ0V1QnphSGtGRTZFZXdQSmZvZTN6cWNSXzhabTJaTWo4X2ZJOWZoRi1TcFRyMEcxcHBLUEFKMDdKaVhnN3B0SjAxWjItNFZJVnZ1RHhjQVZodTE1TllZbE9WbU9GQjVlWWlIcDFYTjhITkpWOEpQWkN5NXhmTmJTV004SGh3dzdH?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "ca50004e13",
+          "category_id": "junior",
+          "title": "【中学受験2027】グローバル教育に力を入れている中高一貫校…学習塾が勧める30校",
+          "headline": "2027年中学受験、学習塾が勧めるグローバル30校",
+          "points": [
+            "グローバル教育に特化した中高一貫校の人気が高まっており、塾が推奨する30校のリストが公開されました。",
+            "英語教育や留学制度の充実に加え、大学合格実績との両立を図る学校選びが首都圏で重要視されています。"
+          ],
+          "takeaway": "学校説明会や文化祭に足を運び、パンフレットだけでは分からない実際の授業の雰囲気を確かめましょう。",
+          "source": "リセマム",
+          "pub_date": "本日 10:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhSFpkQXo0VFJWTGhmMXhnN0xIQWZqQ282NFRQWHo5al81c0lSYzlCamRibXlIRTFoMl9NYlhDYmM2a0Zfc25OZHc4V1hnWnFLWlJVZ3JJYW1ySlND?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "b6ad171209",
+          "category_id": "junior",
+          "title": "【ONETESに聞く・前編】 27年度中学入試 受験者数は過去最高の見通し 増えているのは中堅校",
+          "headline": "27年度中学入試は過去最高見通し、中堅校が増加",
+          "points": [
+            "ONETESの分析によると2027年度の受験者数は過去最高となり、特に中堅校の人気が過熱しています。",
+            "上位校だけでなく、中堅校の合格難易度の上昇を見据えた安全校の再選定が急務となっています。"
+          ],
+          "takeaway": "模試の判定に一喜一憂せず、倍率上昇を想定して複数パターン併願作戦を早めに組み立てましょう。",
+          "source": "朝日新聞",
+          "pub_date": "本日 07:33",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jbklhY2ZJeWdZZnFfaGgwcExUTUpsR3pSX3k2NEVXc2cwVXdVQ2ZBUkpLa0gxQjhfZDhiWHdsbTJBU3JTLXp0Y3BpejY0T1NuZG12bTdR?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "2de0d92636",
+          "category_id": "junior",
+          "title": "【中学受験2027】四谷大塚、第6回合不合判定テスト（12/6実施）偏差値…筑駒74・桜蔭70 (リセマム)",
+          "headline": "四谷大塚合不合判定、筑駒74・桜蔭70の難易度",
+          "points": [
+            "12月実施の第6回合不合判定テストにおける首都圏難関校の偏差値が発表され、筑駒74・桜蔭70となりました。",
+            "入試直前期の志望校判定として、現在の立ち位置と弱点を正確に把握するための重要な指標となります。"
+          ],
+          "takeaway": "テスト結果の失点分析を徹底し、冬期講習までに総復習を行って過去問演習へスムーズにつなげましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "昨日 18:15",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXFQQ0YtTlRxUUhCeDZqd21aRkZseDFwVGlZbzJMT1JTU2gtdk9hU3RlVEk0bzVqeC1zVUpxc09XN1ZrSlVxZjhzazA3SXF1akYya3dfc2gzdG1zcnBjcWMtQnRnNGVmdzBfdEN5R3kxR1luOVNpa283YWQyRjhwTlV6Q2ZUS09XVlFoYXVR?oc=5",
+          "is_new": true,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "af2abaa9b5",
+          "category_id": "junior",
+          "title": "渋幕出身・皆藤愛子が語る中学受験「受験は楽しかった。でも、合格後に燃え尽きて成績“低空飛行期”に突入しました」〈今年読まれた記事〉",
+          "headline": "渋幕出身・皆藤愛子「合格後の燃え尽き期に注意」",
+          "points": [
+            "渋谷教育学園幕張中学・高校出身の皆藤愛子さんが、自身の楽しかった中学受験と合格後の低空飛行期を回想しました。",
+            "難関校に合格した後に目標を見失い、成績が急降下する「燃え尽き症候群」のリアルな体験談が話題です。"
+          ],
+          "takeaway": "合格はゴールではなく通過点です。入学後の長期的な目標や学習習慣を親子で共有しておきましょう。",
+          "source": "AERA DIGITAL",
+          "pub_date": "昨日 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tRU40VjYtQ1pkb1RLMzdPclZjcFg5ZTJIdEJuakEzcVk4RHZCTFVjMURiWXpvNEtLWGUwWm9fZ2NQT2tHNGVDUVBzT0ZJLUVlZ2w5SlYtTXhwcW1S?oc=5",
+          "is_new": true,
+          "badge_label": "📍千葉注目",
+          "badge_cls": "badge-chiba"
+        }
+      ]
+    },
+    "high": {
+      "report": {
+        "title": "都立高の防犯カメラ導入と2027年度ネット出願の動向",
+        "summary": "直近1週間は、都立高校および特別支援学校における防犯カメラの試験的設置方針に関するニュースが相次ぎました。また、2027年度入試に向けたインターネット出願の導入スケジュールや関連する制度面の情報公開が進んでいます。",
+        "key_trends": "教員による性犯罪の防止等を目的とし、都立高校の主に廊下へ1校あたり10〜15台の防犯カメラを設置する方針が示されました。セキュリティ体制の充実は、今後の学校選びにおいて保護者が注目する重要な判断材料となります。",
+        "advice": "ハード面の対策が進む志望校については、相談窓口やサポート体制も併せて確認しましょう。また、制度変更が予定される入試では、最新の出願手順やシステム要件を早めに把握し、準備を進めることが重要です。",
+        "analyzed_at": "12/10 17:16"
+      },
+      "news": [
+        {
+          "id": "735080d9aa",
+          "category_id": "high",
+          "title": "都立高校 試験的に防犯カメラ設置へ (2026年12月8日掲載)",
+          "headline": "2026年12月都立高防犯カメラ導入方針",
+          "points": [
+            "2026年12月の報道で、都立高校における防犯カメラの試験設置方針が明らかにされた。",
+            "生徒が安心して学校生活を送れる環境整備の一環として、具体的な設置が進められている。"
+          ],
+          "takeaway": "受験校選定の際、セキュリティ体制の充実は学校の管理体制を見極める重要な判断材料になります。",
+          "source": "ライブドアニュース",
+          "pub_date": "12/08 20:06",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OdS1KZnFFUTMzV2ZfSHhQMDRYeklobWZZaldSWllGTkFQTGNfOXk4RG9LcGxtdklkblBBNlRqSmF5NldGV09vbE5WempRMXFFaHBTNVk4N1hla1dfREE?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "000f294620",
+          "category_id": "high",
+          "title": "都立高校に試験的に防犯カメラ設置へ 1校につき10台から15台程 2026年度内に",
+          "headline": "都立高校に1校あたり10〜15台設置へ",
+          "points": [
+            "2026年度内に、1校あたり10台から15台程度の防犯カメラが試験的に設置される見通し。",
+            "具体的な台数が示されたことで、都立高全体でのセキュリティ強化が現実味を帯びてきた。"
+          ],
+          "takeaway": "今後のインフラ整備の状況を踏まえ、実際の校内環境の変化について最新の情報を収集しておきましょう。",
+          "source": "テレ朝NEWS",
+          "pub_date": "12/08 19:52",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GdmU4Sm1tRGI3ZnRHeGwyd05tR05fTnJLQW9tVjMtWjJja3ZacTdOZEVsdWVYNzF4MUtVT0dfdnE3UlpOT0VVcml6cG9kd3BhVDZ4TkpZQWVJODRrSjA4N0h5cFRTcllXUkdobU8zbFZqQQ?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "279b64da5d",
+          "category_id": "high",
+          "title": "東京都が「校舎内に防犯カメラ」モデル設置へ 都立高校や特別支援学校 教員による性犯罪の続発踏まえ",
+          "headline": "教員性犯罪を受け都立高等でカメラ設置",
+          "points": [
+            "教員による性犯罪の続発を最大の踏み込み理由とし、都立高校や特別支援学校が対象となる。",
+            "東京都の強い危機感のもと、学校内のガバナンス改革と安全対策が急ピッチで進められている。"
+          ],
+          "takeaway": "ハード面の対策だけでなく、志望校の相談窓口やトラブル時のサポート体制も事前に確認しましょう。",
+          "source": "東京新聞",
+          "pub_date": "12/08 19:19",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZRzZDOERXZEhtQ0FSVnMxR2xkZmtXNWpCaWZGTHpBT3lrV3Awd3poU0RpcFhXbFpJOXBIQ18yM0FPajVSVkdwWFZ3OUtMajc3cGFz?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "d3f4a1eb23",
+          "category_id": "high",
+          "title": "学校での性犯罪防止へ 都立高校などで試験的に防犯カメラ設置の方針「プライバシーには十分配慮」主に廊下へ",
+          "headline": "主に廊下へ設置しプライバシーにも配慮",
+          "points": [
+            "生徒のプライバシーに十分配慮しつつ、主に廊下を中心に防犯カメラを設置する方針が示された。",
+            "監視の目を増やすことで不正行為や犯罪を抑止し、生徒を守る環境づくりを徹底する。"
+          ],
+          "takeaway": "カメラ設置が学校生活や生徒の心理面に与える影響についても、オープンに話し合える家庭環境を作りましょう。",
+          "source": "TBS NEWS DIG",
+          "pub_date": "12/08 19:07",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MUllZTUdkTDc3SzZ5UmhNUzJYZkNseU9WRjQzdEJidWhNSjRMNnRLRzNzRWVyQ0tOaWdfd0NwTXFYMTBKQjZHTVdfUURHT01BaDRxR0FsNA?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "8c969a61b1",
+          "category_id": "high",
+          "title": "【高校受験2027】都立高入試、ネット出願12/18開始…日程と手順（リセマム）",
+          "headline": "2027年度都立高入試ネット出願開始日",
+          "points": [
+            "2027年度の都立高校入試におけるネット出願は12月18日から開始されることが決定した。",
+            "出願手続きのデジタル化に伴い、事前のID登録や入力ミスの防止などスケジュール管理が合格を左右する重要ポイントとなる。"
+          ],
+          "takeaway": "出願直前に慌てないよう、秋以降に発表される最新の出願手順やシステム要件を早めに確認し、必要書類の準備を進めておきましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 14:30",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04TjhCS3V3d1hBODhJcy1HSVVhbFVxaUpiWm8wcTZmNElZT2lVeTRDMlVTUk5fUWpCZUpETmJnaExueTVUZVNjWTN1LTN4WU1Vck5LWEhzZDJqX094blNNLUVncnRaaVpiMVN0MkgyMXZMdy12RVBNZDgtMWJJVFE?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "3791e86473",
+          "category_id": "high",
+          "title": "令和９年度東京都立高等学校入学者選抜におけるインターネットを活用した出願について|入試案内等",
+          "headline": "令和9年度都立高校入試のネット出願導入",
+          "points": [
+            "東京都教育委員会が令和9年度（2027年度）の都立高校入学者選抜におけるインターネット出願の導入方針を発表した。",
+            "受検生や保護者の利便性向上と事務手続きの効率化を図るため、出願プロセスのデジタル化が本格化する。"
+          ],
+          "takeaway": "制度変更の初年度はシステム操作のトラブルが懸念されるため、中学3年次の夏以降は最新の出願マニュアルを早めに確認しましょう。",
+          "source": "東京都教育委員会",
+          "pub_date": "12/01 17:00",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTBLelRRdkRHYkZBcXhnaUJzZ3ZqSDU3a2pDcVpUT3BKNkQ5UzNjVmxuNjQ0S1dCQ0ZxYkhnQ3NuazZjc0cxNG1OQzhOVmVCYkJFU0prVURwYmZ4UXVMdk50VUgwSUlVbVNmZ19udWI4WktfR3pLbEJCV3E2M25ZcWR3Z0xuOVRsQW9IY0htX3hvNW0xMm5xQ2o5eE5ZRTQ?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    },
+    "univ": {
+      "report": {
+        "title": "【大学受験】模試データと新動向から読み解く最新出願戦略",
+        "summary": "直近1週間では、全統模試や進研模試11月版のデータが相次ぎ公開され、志望校決定に向けた基準が明確化しました。また、共通テストでのAI不正に対する厳罰化や、首都圏外の難関国立大による女子向け説明会の開催など、入試環境の変化が続いています。",
+        "key_trends": "私立大で志願者増の動きが見られる一方、2027年度入試では難関大を中心に安全・慎重志向が高まっています。さらに、総合型選抜における不透明な基準や塾依存の課題が指摘されており、従来型の一般選抜と併せた多角的な併願設計が不可欠となっています。",
+        "advice": "直近の模試結果を鵜呑みにせず、弱点分野の早期発見と克服に努めましょう。また、安全校と挑戦校のバランスを再確認し、最新の模試データを基にした出願シミュレーションを早めに行い、具体的な個別学習計画の修正を直ちに実行してください。",
+        "analyzed_at": "12/10 17:16"
+      },
+      "news": [
+        {
+          "id": "ba92239369",
+          "category_id": "univ",
+          "title": "【大学受験】京大、女子高生のための理学部案内…東京で2/21初開催（リセマム）",
+          "headline": "京大理学部が初の東京女子向けイベント",
+          "points": [
+            "2月21日に東京で初開催される女子高校生向けの京大理学部案内イベントで進路選択の幅を広げる。",
+            "理系分野を目指す首都圏の女子生徒と保護者に対し、大学での学びや研究の魅力を直接伝える貴重な機会。"
+          ],
+          "takeaway": "首都圏の理系志望女子は首都圏外の国立難関大も視野に入れ、早期から進路情報を収集してモチベーション向上に活かしましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "本日 14:15",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zNXItbGsyRHhIQ1lkdlNmMDJwbVJoRF9iZnU1dmVJQm5lbjR1TGxGTzl2WVZreUsxSXdlaFBwM3ZBcGNqcTh6dmdCVmR5ZmlVOGZ6eG83cTFvYXB0NXRiRHVsLWtnOWdYTFNNV0ZyelMtd2tsa3ZtRGx1ZEtOYVU?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "6f1bb95fb6",
+          "category_id": "univ",
+          "title": "【大学受験】全統模試データで難関大出願戦略を解説12/13東京",
+          "headline": "全統模試データで難関大出願戦略を徹底解説",
+          "points": [
+            "12月13日に東京で開催される河合塾の全統模試データを用いた難関大出願戦略の解説イベント。",
+            "直前期の模試成績の読み解き方と、合否を分ける出願校選定の具体的なポイントをプロが読み解く。"
+          ],
+          "takeaway": "直近の模試結果を基に安全校と挑戦校のバランスを再確認し、面談や過去問演習の計画にすぐ反映させましょう。",
+          "source": "リセマム",
+          "pub_date": "昨日 13:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZkZ6ZG9QZ2RORUQtbzdjR2NDREdTN1BydHVzdUxrMXkzYWF6NU9rczJJUFJTQXF0UkdTUlZvbzFxMk96M3JOZjdDRWZhbHl1WE5ReU9jRExCUHFK?oc=5",
+          "is_new": true,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "4dd477018b",
+          "category_id": "univ",
+          "title": "大学入試センター試験におけるAI不正行為、10年間の受験資格停止へ",
+          "headline": "大学共通テストでのAI不正、10年間の受験資格停止へ",
+          "points": [
+            "最新テクノロジーを用いた不正行為に対する厳罰化が正式に決定された",
+            "今後の大学入試全体における公平性担保とセキュリティ強化の重要な指標となる"
+          ],
+          "takeaway": "ルール遵守の徹底はもちろん、不正の疑いを持たれるような行為や携帯機器の持ち込みには厳重に注意するよう生徒に指導してください。",
+          "source": "亜州日報",
+          "pub_date": "12/08 17:52",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HT3hOeFhUemtIdFdWc2lBc0IzSDRiaE9Id1VnYVJlRk15RC0yaGlMa3lVOFZQejZXWmx1TG9PclJMM0E3MERRTUNNZlZELTdRVjJTRjF3NXhWWHM2?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "0dedeb4ad3",
+          "category_id": "univ",
+          "title": "【大学受験2026】志願者数の伸び率、私立は京産大28％増・国公立は？",
+          "headline": "2026年大学受験：私立は京産大28％増、国公立の動向は",
+          "points": [
+            "京都産業大学が志願者数28パーセント増と驚異的な伸びを記録し注目を集めている",
+            "私立大の安全志向や人気集中が加速する中、国公立大も含めた最新の動向分析が不可欠"
+          ],
+          "takeaway": "志願者数の大幅な増減は倍率や合格難易度に直結するため、最新の模試データと併せて併願校選定のシミュレーションを早めに行いましょう。",
+          "source": "リセマム",
+          "pub_date": "12/07 19:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rOWprWnFfeHdTRnBGd2Y0dXVkV2xIcl8xWnBwanJuWG9VM2hxN3B4XzQ2c1hwRjNLdmxUWEhUeTZkZjhBcVNiYzBtZ3FETWVjWDlyXy1YLTNTckVs?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "9b8cfaac80",
+          "category_id": "univ",
+          "title": "【大学受験2027】進研模試「合格可能性偏差値」11月版（リセマム）",
+          "headline": "2027年受験向け進研模試「合格可能性偏差値」11月版公開",
+          "points": [
+            "新課程入試に対応した2027年受験生向けの最新合格可能性偏差値が発表された",
+            "現時点での立ち位置を正確に把握し、志望校選定の基準として活用できる"
+          ],
+          "takeaway": "今回の模試結果を鵜呑みにせず、弱点分野の早期発見と克服に向けた具体的な個別学習計画の修正に今すぐ活用してください。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/05 13:21",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhM2dYengyTWhpN1d2c0JObjF2dGpYWWJJSTdkNDctRldwNkx3OURmQW1LOHctZnVsWExqTlhySFRSWURObWJ2bFBuRGNNUU1BQ2FIVFZNOEw1MnF2dFRwUkpJUEZHSTRTN0FKYng0WGJONkc1VFM1ZDk2UVpUbFk?oc=5",
+          "is_new": false,
+          "badge_label": "📍千葉注目",
+          "badge_cls": "badge-chiba"
+        },
+        {
+          "id": "bb57038af5",
+          "category_id": "univ",
+          "title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは",
+          "headline": "総合型選抜の歪み、不透明な基準と塾依存・経済格差の壁",
+          "points": [
+            "高額な塾費用や体験格差が影響し、総合型選抜の合否基準の不透明さに批判が集まっている",
+            "専門家からは高校側の情報不足も指摘されるなど、制度利用には多角的な視点が必要"
+          ],
+          "takeaway": "外部の塾や高額な対策に過度に依存せず、学校側のサポートや実績を活用しながら、費用対効果を見据えた出願戦略を慎重に検討しましょう。",
+          "source": "ABEMA TIMES",
+          "pub_date": "11/21 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wSS1WN09XZGxrekJaVVZzRWpuY1IyNnRtcjVQYW5Pc1BkZW1YU0hDdHBWMVp6S0xEdXh6Ti1iU0J3WGEtVlNUd3ZuNGZibndpaVcyaw?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    }
+  }
+}
