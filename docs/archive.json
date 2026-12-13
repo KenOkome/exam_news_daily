@@ -1,7 +1,53 @@
 {
-  "updated_at": "2026-12-12T19:06:16.880665+09:00",
+  "updated_at": "2026-12-13T16:57:46.201911+09:00",
   "count": 120,
   "articles": {
+    "70e04c8ad2": {
+      "id": "70e04c8ad2",
+      "category_id": "high",
+      "title": "神奈川の県立高校全１３３校の進路 ２０２６年春卒業生、学校別一覧 データで見る高校入試",
+      "raw_title": "神奈川の県立高校全１３３校の進路 ２０２６年春卒業生、学校別一覧 データで見る高校入試 - カナロコ",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zaUxEZGw0SFVEYWFYd3l0YUtEVlRRMUVCYXJiVmF3dlFwcHFlLXU4b2VEVTR1ZEcwbV9qUW51VmdLbWhQMHc0WmxlT1Q1NzVBOWFLUnFMRFFIbFJFdnc2ZlJyeWRncjNCMVNjOA?oc=5",
+      "pub_date": "本日 15:00",
+      "pub_iso": "2026-12-13T15:00:00+09:00",
+      "pub_ts": 1797141600,
+      "is_new": true,
+      "source": "カナロコ",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 21.0,
+      "headline": "神奈川県立高校全133校の進路データ公開",
+      "points": [
+        "全133校の2026年春卒業生に向けた学校別の進路指導実績や選択肢の全体像が一覧化された。",
+        "神奈川県の公立高校受験生および保護者が志望校の出口戦略を数値で比較検討できる資料となる。"
+      ],
+      "takeaway": "志望校選びでは過去の進路実績の傾向を確認し、自身の将来の進路希望と合致するかをデータ面から慎重に検証しましょう。",
+      "is_ai_summary": true
+    },
+    "f7a5349328": {
+      "id": "f7a5349328",
+      "category_id": "junior",
+      "title": "中学受験の国語力はテレビで伸びる…筑駒･開成･渋幕に教え子を送り出す塾代表が勧める｢2つの国民的アニメ｣",
+      "raw_title": "中学受験の国語力はテレビで伸びる…筑駒･開成･渋幕に教え子を送り出す塾代表が勧める｢2つの国民的アニメ｣ - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpNkZBNGx6X3RMdHFZR3FCNVUtQ1VfLTltS0FNNmNWU01OcEwxdi1aMThzQlNFMHJrbjNIN2Fja2VZV3VMZkhKd1BIWWRsbGFNN25LNFZXdFRSUGZKSXh5T3FBZGJWU1hEcGM5ckF0ZW1OcDNhLW1vaTFJdk1UYnc?oc=5",
+      "pub_date": "本日 10:15",
+      "pub_iso": "2026-12-13T10:15:44+09:00",
+      "pub_ts": 1797124544,
+      "is_new": true,
+      "source": "Yahoo!ニュース",
+      "badge_label": "📍千葉注目",
+      "badge_cls": "badge-chiba",
+      "score": 16.0,
+      "headline": "筑駒･開成合格者が観るアニメと国語力",
+      "points": [
+        "筑駒や開成など最難関校に多数の合格者を送り出す有名塾の代表が、国語力を伸ばす手法として国民的アニメの活用を推奨している。",
+        "映像やストーリーの読解を通じて、思考力や心情理解のベースとなる国語的素養を自然に養う学習アプローチが注目されている。"
+      ],
+      "takeaway": "低学年のうちは机上の問題集だけでなく、アニメ等の共通体験を対話の材料にし、登場人物の心情変化を言語化する会話を取り入れましょう。",
+      "is_ai_summary": true
+    },
     "9e7654062b": {
       "id": "9e7654062b",
       "category_id": "univ",
@@ -9,7 +55,7 @@
       "raw_title": "大学入試の教科「情報」はどうなる？ 1月に無料解説セミナー開催 [大学入学共通テスト] - 朝日新聞",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEQlRGMVVUalRjMEtsZnIydFBlcE9vdGsxWUhJYkd0c3luZ21qUE1mSFVwZjVzWGZVSTdNRF9lcjhWU1BOUGJKUlZKRWtzXzZTc25xSWxBMXNoa2pBQ2dDd0tFU05JS00?oc=5",
-      "pub_date": "本日 17:00",
+      "pub_date": "昨日 17:00",
       "pub_iso": "2026-12-12T17:00:00+09:00",
       "pub_ts": 1797062400,
       "is_new": true,
@@ -32,14 +78,14 @@
       "raw_title": "【中学受験2027】人気校の併願先は…四谷大塚「第6回合不合判定テスト」結果 - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEWXpzcTVqb0pzcm9rSzllMWJXMjNpY29mWkZrV05Zd3Nub1RUOHVUWEUwdGJSaUF1VWN5U3VtcGZGTGstY1NvelNNaDdydkloWmNLd3QyeHY2aDh1?oc=5",
-      "pub_date": "本日 10:15",
+      "pub_date": "昨日 10:15",
       "pub_iso": "2026-12-12T10:15:02+09:00",
       "pub_ts": 1797038102,
       "is_new": true,
       "source": "リセマム",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
-      "score": 18.0,
+      "score": 14.0,
       "headline": "四谷大塚合不合判定で人気校の併願動向が判明",
       "points": [
         "第6回合不合判定テストの結果から最新の人気校および併願パターンのトレンドが明確化された。",
@@ -78,21 +124,21 @@
       "raw_title": "都立高校 TIPS フォーラム 2026 - ｄメニューニュース",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHFZdk13Um15dU5xRDFrYUdpQkxjWERtM0RFdkpTWFBoYnM5bGVMdjEtMnVYZm1qb3FOY09FdUxDYkxGWE82VTRlc1pTRTRSb2toTkRUNWFHdnpkUzA3ZVhzSTYxMWVZMmllQ2Q3d3ZiSHR6WVY1VFowV3pXaHd5TtIBhgFBVV95cUxOVi0wbUZIZWw0V3M3c28yNDJJYXk4aDBfN1JxYTZ4X2NYdXlwS0tDek5VV0l5ME1nY2FWNU03ZF9MZEh4b0ZmbC12bF96dnFBc2QtUjRzSDV3d0xEdG15U0VMcmFhbFRSekFMdnFfWWR5TlMxa291THhLMmRlNFVjU0ZwNk5fZw?oc=5",
-      "pub_date": "本日 10:00",
+      "pub_date": "昨日 10:00",
       "pub_iso": "2026-12-12T10:00:00+09:00",
       "pub_ts": 1797037200,
       "is_new": true,
       "source": "ｄメニューニュース",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 18.5,
-      "headline": "都立高校 TIPS フォーラム 2026",
+      "score": 14.5,
+      "headline": "都立高校入試の最新動向を網羅するTIPS開催",
       "points": [
-        "ｄメニューニュースによる「都立高校 TIPS フォーラム 2026」の最新レポートです。",
-        "高校受験における志望校選びや直前期の学習戦略に関わる重要トピックが取り上げられています。"
+        "2026年入試を見据えた都立高校受験の対策や学校選びのノウハウを提供するフォーラムが開催された。",
+        "首都圏の受験生や保護者に向けて、最新の入試傾向や効果的な学習戦略に関する情報が発信されている。"
       ],
-      "takeaway": "最新の入試トレンドを踏まえつつ、志望校の過去問分析と日々の基礎定着をぶれずに継続していきましょう。",
-      "is_ai_summary": false
+      "takeaway": "最新の制度変更や出題傾向の変化に対応するため、フォーラム等の信頼性の高い情報を活用して早期に対策を始めましょう。",
+      "is_ai_summary": true
     },
     "9b967e5d40": {
       "id": "9b967e5d40",
@@ -101,10 +147,10 @@
       "raw_title": "【大学受験2027】国公立大2段階選抜、実施予定倍率を発表…文科省 - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03UmdpWGpMR0NNcE92NjdudnpBZlR4WkZWMWtTWVZFOU1NSGxuSUtfX1F2QWh6dHVuSlBBN3JpTlZRZDRCQVpicUN3LTR6UTZKRTVNN3N3MEVhM2JL?oc=5",
-      "pub_date": "昨日 18:34",
+      "pub_date": "12/11 18:34",
       "pub_iso": "2026-12-11T18:34:51+09:00",
       "pub_ts": 1796981691,
-      "is_new": true,
+      "is_new": false,
       "source": "リセマム",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
@@ -124,14 +170,14 @@
       "raw_title": "【共通テスト2027】受験票、12/7以前の取得者は再確認を - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YWC1BYzJrMHRoS1JabmVXbTEzLUVBUzBEaGFCeFlWRWR4amNyMzlITFdTNU1lcVZjYjJoVTlvNVhqSUNBd0lZUjNJcFF2U3NHM2xVOVNrWFg5R2Za?oc=5",
-      "pub_date": "昨日 10:45",
+      "pub_date": "12/11 10:45",
       "pub_iso": "2026-12-11T10:45:02+09:00",
       "pub_ts": 1796953502,
-      "is_new": true,
+      "is_new": false,
       "source": "リセマム",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
-      "score": 14.5,
+      "score": 10.5,
       "headline": "共通テスト2027受験票早め取得者の注意",
       "points": [
         "2027年度大学入学共通テストにおいて、12月7日以前に受験票を取得した受験生に対し再確認が呼びかけられている。",
@@ -147,14 +193,14 @@
       "raw_title": "【ONETESに聞く・後編】 27年度中学入試 「前倒し」がカギ 話題校への集中を避け、早めの合格確保を - 朝日新聞",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TVm9Xc0E3OTFYXzdmalFPVGplQ0c3N2lLWDQ1VUN2aFpGWVR5aDlYOEtxTHVaOHNkYjZ2bFNHU0E3MEhXeDRaSjRoRVNDbW9pRWxJMWxR?oc=5",
-      "pub_date": "昨日 07:38",
+      "pub_date": "12/11 07:38",
       "pub_iso": "2026-12-11T07:38:03+09:00",
       "pub_ts": 1796942283,
-      "is_new": true,
+      "is_new": false,
       "source": "朝日新聞",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 19.0,
+      "score": 15.0,
       "headline": "27年度中学入試は前倒し戦略がカギ",
       "points": [
         "ONETESの分析によると2027年度入試では話題校への集中を回避することが重要となる",
@@ -331,14 +377,14 @@
       "raw_title": "渋幕出身・皆藤愛子が語る中学受験「受験は楽しかった。でも、合格後に燃え尽きて成績“低空飛行期”に突入しました」〈今年読まれた記事〉 - AERA DIGITAL",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tRU40VjYtQ1pkb1RLMzdPclZjcFg5ZTJIdEJuakEzcVk4RHZCTFVjMURiWXpvNEtLWGUwWm9fZ2NQT2tHNGVDUVBzT0ZJLUVlZ2w5SlYtTXhwcW1S?oc=5",
-      "pub_date": "昨日 17:00",
-      "pub_iso": "2026-12-09T17:00:52+09:00",
-      "pub_ts": 1796803252,
-      "is_new": true,
+      "pub_date": "12/09 17:00",
+      "pub_iso": "2026-12-09T17:00:00+09:00",
+      "pub_ts": 1796803200,
+      "is_new": false,
       "source": "AERA DIGITAL",
       "badge_label": "📍千葉注目",
       "badge_cls": "badge-chiba",
-      "score": 14.5,
+      "score": 10.5,
       "headline": "渋幕出身・皆藤愛子「合格後の燃え尽き期に注意」",
       "points": [
         "渋谷教育学園幕張中学・高校出身の皆藤愛子さんが、自身の楽しかった中学受験と合格後の低空飛行期を回想しました。",
@@ -361,7 +407,7 @@
       "source": "リセマム",
       "badge_label": "📊模試・倍率",
       "badge_cls": "badge-exam",
-      "score": 13.0,
+      "score": 10.0,
       "headline": "全統模試データで難関大出願戦略を徹底解説",
       "points": [
         "12月13日に東京で開催される河合塾の全統模試データを用いた難関大出願戦略の解説イベント。",
@@ -500,13 +546,36 @@
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
       "score": 12.5,
-      "headline": "【横浜国立大学】神奈川の公立高校、現役合格は何人？ 学校別一…",
+      "headline": "横浜国大の現役合格者数を高校別に詳細分析",
       "points": [
-        "カナロコによる「【横浜国立大学】神奈川の公立高校、現役合格は何人？ 学校別一覧２０２６ データで見る高校入試」の最新レポートです。",
-        "高校受験における志望校選びや直前期の学習戦略に関わる重要トピックが取り上げられています。"
+        "神奈川県内の公立高校における横浜国立大学の現役合格者数が学校別一覧データとして公開された。",
+        "地元難関国立大である横浜国大への進学実績において、どの公立高校が強いのかが客観的に把握できる。"
       ],
-      "takeaway": "最新の入試トレンドを踏まえつつ、志望校の過去問分析と日々の基礎定着をぶれずに継続していきましょう。",
-      "is_ai_summary": false
+      "takeaway": "横浜国大を第一志望とする生徒は、各公立高校の合格者数推移を確認し、進度やサポート体制の優れた学校を見極めましょう。",
+      "is_ai_summary": true
+    },
+    "6cf5003471": {
+      "id": "6cf5003471",
+      "category_id": "high",
+      "title": "東大、京大、一橋、東京科学、横浜国立…神奈川の公立高、現役合格は何人？ データで見る高校入試",
+      "raw_title": "東大、京大、一橋、東京科学、横浜国立…神奈川の公立高、現役合格は何人？ データで見る高校入試 - カナロコ",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00eGlPMy14X2g1YUtueHpPbGFpRjIybk1mOHdyRVl1Qjk5amxNem5sandBT2p0MWdZX2RGNG5wcEF3N1hTa05Bb2VVOGQxVmdudkEtUzhWdVotczJlRURDRWZOcGZxekdfNnpWeg?oc=5",
+      "pub_date": "12/08 19:00",
+      "pub_iso": "2026-12-08T19:00:00+09:00",
+      "pub_ts": 1796724000,
+      "is_new": false,
+      "source": "カナロコ",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 10.5,
+      "headline": "神奈川公立高の難関国公立大現役合格力判明",
+      "points": [
+        "東大や京大、一橋大などの最難関国公立大学における神奈川県内公立高校の現役合格者データが発表された。",
+        "トップ校を中心とした難関大への合格実績の具体的な数値から、各校の進学指導の成果が鮮明になった。"
+      ],
+      "takeaway": "難関国立大を目指す受験生は、単なる偏差値だけでなく、上位校における現役合格率の高低にも注目して高校選択を行いましょう。",
+      "is_ai_summary": true
     },
     "4dd477018b": {
       "id": "4dd477018b",
@@ -913,7 +982,7 @@
       "source": "Yahoo!ニュース",
       "badge_label": "📍千葉注目",
       "badge_cls": "badge-chiba",
-      "score": 12.0,
+      "score": 10.0,
       "headline": "2027年受験向け進研模試「合格可能性偏差値」11月版公開",
       "points": [
         "新課程入試に対応した2027年受験生向けの最新合格可能性偏差値が発表された",
@@ -1386,29 +1455,6 @@
       "takeaway": "志望校選びでは授業料だけでなく入学金や施設費を含めた3年間の総額費用を算出し、経済的負担を考慮して私立と公立を比較検討しましょう。",
       "is_ai_summary": true
     },
-    "bcf9148319": {
-      "id": "bcf9148319",
-      "category_id": "high",
-      "title": "【国際バカロレア】私立「開智日本橋学園」と都立「国際高校」、無償化を差し引いた3年間の学費を比較【IB認定校学費比較】",
-      "raw_title": "【国際バカロレア】私立「開智日本橋学園」と都立「国際高校」、無償化を差し引いた3年間の学費を比較【IB認定校学費比較】 - Yahoo!ニュース",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0JQbUFpQWlfRjdwQmpjbjA0LXFtTF9vTzBRQ0hfcW5UUFc5aktWd0JjZ2R2YWk0NTZZMlNBdmdsVjZkRG8tYzIwTzBqTUViZTlSWHl6MjNyODlKclJsOFg4dUozMjRycTQzV2dkQU8zZkdQZXdoZE5zbXBvMGVaUVlnWU5CY3RPRVo5LS1B?oc=5",
-      "pub_date": "12/02 19:23",
-      "pub_iso": "2026-12-02T19:23:00+09:00",
-      "pub_ts": 1796206980,
-      "is_new": false,
-      "source": "Yahoo!ニュース",
-      "badge_label": "📝制度・日程",
-      "badge_cls": "badge-system",
-      "score": 12.0,
-      "headline": "開智日本橋学園と都立国際のIB学費比較",
-      "points": [
-        "私立の開智日本橋学園高校と都立国際高校について、就学支援金等の無償化を差し引いた3年間の学費を比較している。",
-        "国際バカロレア（IB）認定校を目指す家庭にとって、経済負担と教育内容のバランスを検討する好個の材料となる。"
-      ],
-      "takeaway": "IB教育を希望する場合は、授業料以外の寄付金や留学費用も含めた総額で私立と都立のマネープランをシミュレーションしておきましょう。",
-      "is_ai_summary": true
-    },
     "86d57c4099": {
       "id": "86d57c4099",
       "category_id": "univ",
@@ -1430,6 +1476,29 @@
         "グローバル化対応や優秀な海外人材の確保を急ぐ地方自治体立・国公立大学の先進的なロールモデルとなる。"
       ],
       "takeaway": "海外の教育カリキュラム修了者や帰国生を持つ家庭は、4月入学以外の選択肢として2027年以降の進路設計に組み込みましょう。",
+      "is_ai_summary": true
+    },
+    "bcf9148319": {
+      "id": "bcf9148319",
+      "category_id": "high",
+      "title": "【国際バカロレア】私立「開智日本橋学園」と都立「国際高校」、無償化を差し引いた3年間の学費を比較【IB認定校学費比較】",
+      "raw_title": "【国際バカロレア】私立「開智日本橋学園」と都立「国際高校」、無償化を差し引いた3年間の学費を比較【IB認定校学費比較】 - Yahoo!ニュース",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0JQbUFpQWlfRjdwQmpjbjA0LXFtTF9vTzBRQ0hfcW5UUFc5aktWd0JjZ2R2YWk0NTZZMlNBdmdsVjZkRG8tYzIwTzBqTUViZTlSWHl6MjNyODlKclJsOFg4dUozMjRycTQzV2dkQU8zZkdQZXdoZE5zbXBvMGVaUVlnWU5CY3RPRVo5LS1B?oc=5",
+      "pub_date": "12/02 17:00",
+      "pub_iso": "2026-12-02T17:00:00+09:00",
+      "pub_ts": 1796198400,
+      "is_new": false,
+      "source": "Yahoo!ニュース",
+      "badge_label": "📝制度・日程",
+      "badge_cls": "badge-system",
+      "score": 10.0,
+      "headline": "開智日本橋学園と都立国際のIB学費比較",
+      "points": [
+        "私立の開智日本橋学園高校と都立国際高校について、就学支援金等の無償化を差し引いた3年間の学費を比較している。",
+        "国際バカロレア（IB）認定校を目指す家庭にとって、経済負担と教育内容のバランスを検討する好個の材料となる。"
+      ],
+      "takeaway": "IB教育を希望する場合は、授業料以外の寄付金や留学費用も含めた総額で私立と都立のマネープランをシミュレーションしておきましょう。",
       "is_ai_summary": true
     },
     "cc4011a327": {
@@ -2695,75 +2764,6 @@
         "佐藤ママと安浪京子氏という著名な専門家が、直前期の親子関係のあり方やメンタルケアの極意を伝授しています。"
       ],
       "takeaway": "完全に手を離すのではなく、毎日の声かけや体調管理など短時間でも愛情が伝わるサポートを継続しましょう。",
-      "is_ai_summary": true
-    },
-    "ca48a04b5e": {
-      "id": "ca48a04b5e",
-      "category_id": "univ",
-      "title": "首都圏の大学受験塾＆個別指導塾2026年最新版、現役高校生、大学生のおすすめは？",
-      "raw_title": "首都圏の大学受験塾＆個別指導塾2026年最新版、現役高校生、大学生のおすすめは？ - 産経ニュース",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczBvc1ZkOUJPWDlWSmNfb1Q3UU1kRDVXdmVvSEJ0Sml5TnVnV2NjTnFNOThDbTJ1Q2oyak53N1V6eFA1TGZCLUdBSE1qaVdMS0RScFlOakotam5QeGIwUFRMdjBsZ0ZFcW16NDVhUlp5MjRza1NNblc4UGxhSDBKTEVGcmRNU1BhUjJ2SUZHTk1WUDNTbW1lUTB5SQ?oc=5",
-      "pub_date": "11/23 11:01",
-      "pub_iso": "2026-11-23T11:01:09+09:00",
-      "pub_ts": 1795399269,
-      "is_new": false,
-      "source": "産経ニュース",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 8.0,
-      "headline": "首都圏の2026年大学受験塾選び、集団と個別の最新動向",
-      "points": [
-        "2026年入試を見据え、首都圏では現役高校生向けの集団授業塾と個別指導塾のニーズが二極化している。",
-        "新課程への対応や志望校別の対策スピードが合否を分けるため、生徒の学力特性に合わせた塾選びが不可欠。"
-      ],
-      "takeaway": "高1・高2生は春の段階で学習進度と弱点を見極め、集団の演習力か個別の記述対策かを選択することが重要です。",
-      "is_ai_summary": true
-    },
-    "561a8dfcd9": {
-      "id": "561a8dfcd9",
-      "category_id": "univ",
-      "title": "オリコンニュース：首都圏の大学受験塾＆個別指導塾2026年最新版、現役高校生、大学生のおすすめは？",
-      "raw_title": "オリコンニュース：首都圏の大学受験塾＆個別指導塾2026年最新版、現役高校生、大学生のおすすめは？ - 毎日新聞",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SdVplTEVWX2p3WHNTUmptSGxYOWFXRjJXZDFqY29Cb0hZLU4wQVhGZEgwS3VGNkpzeVhocTVKYWZLdGgxRWNndG0wMlZIU0JtTTFIMFNvcGFMaGQ2WmdHT2g3QmdNeTZM?oc=5",
-      "pub_date": "11/23 10:00",
-      "pub_iso": "2026-11-23T10:00:00+09:00",
-      "pub_ts": 1795395600,
-      "is_new": false,
-      "source": "毎日新聞",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 5.0,
-      "headline": "首都圏受験塾ランキング2026最新版発表",
-      "points": [
-        "現役高校生と大学生を対象とした首都圏の大学受験塾および個別指導塾の最新おすすめランキングが公開された。",
-        "多様化する大学入試や新課程への対応力を背景に、指導スタイル別の満足度や評判が詳細に比較されている。"
-      ],
-      "takeaway": "塾選びの際はランキングの総合点だけでなく、子どもの性格や志望校のレベル、集団・個別の適性に合致するかを体験授業で必ず確認してください。",
-      "is_ai_summary": true
-    },
-    "0d8dd083b9": {
-      "id": "0d8dd083b9",
-      "category_id": "high",
-      "title": "神奈川の中学生の進路先、注目点は？２０２６年春の公立中卒業生まとめ データで見る高校入試",
-      "raw_title": "神奈川の中学生の進路先、注目点は？２０２６年春の公立中卒業生まとめ データで見る高校入試 - カナロコ",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWHdXS3dNMFFQeDZOVXVnRE5pNk1yeVlOcWIxMWNTRTMxRDJDd2RHVVdpSlV3dEdlMWpuN29WcXNSQ1A5aEFMaXhBYVRJcm1ERjdWbjIwZEtmQ0UyWkxzbmxwUkJEbHZFYk1ZXw?oc=5",
-      "pub_date": "11/23 05:00",
-      "pub_iso": "2026-11-23T05:00:00+09:00",
-      "pub_ts": 1795377600,
-      "is_new": false,
-      "source": "カナロコ",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 10.0,
-      "headline": "神奈川公立中卒業生の進路データ解読",
-      "points": [
-        "2026年春の公立中学校卒業生の進路動向に関する最新データが公開された。",
-        "私立高の授業料無償化や共通選抜の制度変更を見据えた受験生の動きが注目される。"
-      ],
-      "takeaway": "志望校選びの基準が変わるため、最新の私立動向と公立倍率の変化を早めに比較検討しましょう。",
       "is_ai_summary": true
     }
   }
