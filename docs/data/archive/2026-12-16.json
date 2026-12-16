@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "12月16日 17:55",
+  "categories": {
+    "junior": {
+      "report": {
+        "title": "千葉公立一貫の躍進と埼玉1月出願から読み解く最新の中学受験動向",
+        "summary": "直近1週間では、千葉の稲毛国際で推薦・公立1次結果が2.3倍となり、埼玉1月入試の出願も本格化。また、公立一貫校の大学合格実績における躍進が注目され、志望校選択の視野が広がっています。",
+        "key_trends": "稲毛国際など千葉の公立一貫校で高い倍率が維持され、適性検査型の記述対策が重要です。さらに、早稲田大などの合格率ランキングで公立一貫校が上位に食い込み、費用対効果を含めた学校選びが加速しています。",
+        "advice": "1月入試の前哨戦はあくまで経験の場と捉え、万が一の不合格時を見据えた保護者の声かけシナリオを準備しましょう。直前期は他地域の特殊な傾向に惑わされず、首都圏の志望校の過去問分析に集中してください。",
+        "analyzed_at": "12/16 17:55"
+      },
+      "news": [
+        {
+          "id": "e88d53dc97",
+          "category_id": "junior",
+          "title": "教員・塾講師ら対象「第6回中学受験研究会」2/21",
+          "headline": "第6回中学受験研究会が2月21日に開催",
+          "points": [
+            "教員や塾講師を対象とした最新の中学受験動向を分析する研究会の開催が告知された。",
+            "首都圏の入試結果や指導法に関する重要データが共有されるため、関係者の注目度が高い。"
+          ],
+          "takeaway": "指導者は最新の出題傾向や現場の動向をアップデートし、新学年の生徒指導や保護者面談に役立てましょう。",
+          "source": "リセマム",
+          "pub_date": "本日 17:45",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3X2s1NUk5RWVsVElBZ2FrY2hDQVZBczM5X01fTEdlejlWVEVLRmpiSk1sUlBQMl9ONVRhb0czRERkZkZ5dXV0aXdGZ1ZXd3R0b1cyREI4VGs3ZGh6Z2xiXzlqY01iQQ?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "ec0b4a5a09",
+          "category_id": "junior",
+          "title": "【中学受験2027】千葉推薦・公立1次結果、稲毛国際2.3倍",
+          "headline": "千葉推薦・公立一貫で稲毛国際が2.3倍",
+          "points": [
+            "【中学受験2027】千葉県の推薦入試および公立中高一貫校の1次結果が判明した。",
+            "千葉市立稲毛国際中等教育学校の倍率は2.3倍を記録し、受検生の関心の高さを証明している。"
+          ],
+          "takeaway": "公立一貫校受検では適性検査型の特殊な記述対策が合否を分けるため、過去問分析を徹底して進めましょう。",
+          "source": "リセマム",
+          "pub_date": "本日 12:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nMzh0N1Z3Q3NNcTJIWndrVHJ2bFVQMFEzS0o2UjFaNm15Z25pY3pGZEl0SUhrUlluM1JVSlBqYldMcTJlbmd2dnp6ajNBMGpqbkotOFNLazA2eTl3?oc=5",
+          "is_new": true,
+          "badge_label": "📍千葉注目",
+          "badge_cls": "badge-chiba"
+        },
+        {
+          "id": "028f152feb",
+          "category_id": "junior",
+          "title": "早稲田大への「合格率」が高い首都圏中高一貫校ランキング 「御三家」を抑えて3位に躍進した公立一貫校は？【2026年版】〈中学受験〉",
+          "headline": "早大合格率ランキングで公立一貫校が躍進",
+          "points": [
+            "首都圏中高一貫校の早稲田大学合格率ランキングで、御三家を抑えた公立一貫校が3位にランクイン。",
+            "私立の難関校だけでなく、中高一貫化を進める公立校の進学実績が大きな注目を集めている。"
+          ],
+          "takeaway": "大学進学実績における費用対効果や独自のカリキュラムを評価し、志望校選択の視野を公立一貫校へ広げましょう。",
+          "source": "AERA DIGITAL",
+          "pub_date": "本日 12:00",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKQ3RfVmMyUDFIdVBHbGQ4bHhHLWJDTWdmR1BjWVMyaUYwTDdfTnc5S3VyeFRuZ0dtY1pFU2hOTThkTV9CakkzVHE1dnB3RUl0TUVpY3BlVVFjSV84?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "40ae788271",
+          "category_id": "junior",
+          "title": "「関西は算数が異次元に難しい」は本当なの？ 【関西中受】は受験率10％超 関東と違う真実とは - コクリコ｜講談社",
+          "headline": "関西と関東の中学受験における傾向の差",
+          "points": [
+            "受験率が10%を超える関西の中学受験と、首都圏（関東）の入試環境の違いについて解説されている。",
+            "関西算数の難度の高さの真相や、地域ごとの入試慣習・受験者層の背景が比較されている。"
+          ],
+          "takeaway": "他地域の特殊な出題傾向に惑わされず、まずは首都圏の志望校群における過去問の傾向に集中して対策を講じましょう。",
+          "source": "講談社コクリコ",
+          "pub_date": "本日 08:30",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjkxTkE4UUktTFIyRzNiN3NMUmY0MDBSNWdJRjFmYzN0MU1TTnM2bk9HYTBPMFZuU0FSdlQ3N2M5STgzamNjbEJxaGRQaU5vZkN0aGY3SzVBRksxNDBCT0tWdUpMSGZwN3dfdy1tNzdSUExzNVY2dUdlc3cyTTAtOXFQZ1k?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "8ead6aa0e7",
+          "category_id": "junior",
+          "title": "【中学受験2027】埼玉県1月入試の出願状況（12/15時点）栄東・開智など",
+          "headline": "【2027】埼玉県1月入試の出願状況が公開",
+          "points": [
+            "12月15日時点における埼玉県の主要私立中（栄東・開智など）の1月入試出願状況が判明した。",
+            "首都圏受験の前哨戦となる12月・1月入試の動向から、全体的な出願トレンドや志願者数の増減を把握できる。"
+          ],
+          "takeaway": "前哨戦の出願倍率の変動に動揺せず、直前期は過去問演習による苦手分野の克服と得点力強化に注力しましょう。",
+          "source": "リセマム",
+          "pub_date": "昨日 15:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RLVZUWUFWdjFUSVN4N0Jxb3FaVWUzb2pkdVFfbkphREplX0VnX2lYVDRDYXZRYTJsdXpjVU5EdndSWjRIbzlZOXJlZUtBdGhMVHRjX28wbVlqY0Zo?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "4d4f69a965",
+          "category_id": "junior",
+          "title": "｢本番じゃなくてよかったね｣と言いたくなるけれど…中学受験の1月入試､不合格に備え親が事前にやるべきこと",
+          "headline": "1月入試の不合格に備えて親がすべき準備",
+          "points": [
+            "本格的な2月本番を前に、1月入試での不合格という現実的なリスクに対して保護者が取るべき行動を解説。",
+            "子供のメンタルケアや、結果を受けた場合のスケジュール・出願校の再調整に関する具体的な心構えが示されている。"
+          ],
+          "takeaway": "1月はあくまで経験の場と捉え、万が一不合格でも本命へ向けた声かけができるよう事前のシナリオを準備しておきましょう。",
+          "source": "PRESIDENT Online（プレジデントオンライン）",
+          "pub_date": "12/14 18:00",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KMG01cmwzZS1mT2kxMGhTVlJhdjBBaEVRdGI4V0U2UDVzanNWUlZoZXNLR2V2Nl92eV9ydFM2U1lFc05XWDBKZEtHcmgwU1k?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        }
+      ]
+    },
+    "high": {
+      "report": {
+        "title": "首都圏高校入試の最新動向：ESAT-J追試からネット出願導入まで",
+        "summary": "直近1週間は、東京都のESAT-J追再試験実施や令和9年度からのネット出願導入決定が注目を集めました。また、神奈川県における難関国公立大の合格実績や、私立と都立の国際バカロレア教育の学費比較など、実用的な進路情報が公開されています。",
+        "key_trends": "都立高校入試では令和9年度からのネット出願導入など手続きのデジタル化が進んでいます。さらに、横浜国大などの国公立大現役合格者数の詳細データが発表され、中高一貫校や公立高校の進路指導体制を見極める重要な指標となっています。",
+        "advice": "ESAT-J追再試験の解答例を活用し、自身の発音や文法ミスが減点対象になっていないか直近の模試と照らし合わせましょう。また、過去問演習では数学大問5の空間図形など、配点が高い重要単元の解法プロセスを徹底的に再確認してください。",
+        "analyzed_at": "12/16 17:55"
+      },
+      "news": [
+        {
+          "id": "62964d7b8c",
+          "category_id": "high",
+          "title": "【高校受験2027】東京都「ESAT-J」追再試験に約900人…解答例公開 (リセマム)",
+          "headline": "東京都ESAT-J追再試験に約900人が受検",
+          "points": [
+            "2027年度入試に向けた東京都の英語スピーキングテスト追再試験が実施され、約900人が対象となりました。",
+            "公式の解答例が公開されており、本番の出題傾向や採点基準を把握するための貴重な資料となります。"
+          ],
+          "takeaway": "公開された解答例を分析し、自分の発音や文法ミスが減点対象になっていないか直近の模試と照らし合わせましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/14 18:05",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ000aEQ4V3lfMjFrbXFydVY1enAzTXlZTWcxSU4zQzU0dndJenNlZ00xaHdLY0Z4ejdMeFdYYkg5RUNHOEtjR0J2Tnl3WnMwT0x4OHB6TmlKMzZSaGlCSGh2cThVUEQzekVQeDNzT3dsRFFYODBseTVXbk9HR2tMaWMweUNpRHpSajc4Vktn?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "b44881b2cb",
+          "category_id": "high",
+          "title": "迷子の子供を助けた都立高校生に感謝状 警視庁綾瀬警察署（テレビ朝日系（ANN））",
+          "headline": "迷子を救助した都立高校生へ警察署長より感謝状",
+          "points": [
+            "警視庁綾瀬警察署より、迷子の子供を迅速かつ適切に助けた都立高校生に対して正式に感謝状が贈呈されました。",
+            "地域社会への貢献や高い規範意識を示す好事例として、生徒の人間性やボランティア精神が高く評価されています。"
+          ],
+          "takeaway": "推薦入試や自己PR文において、学校生活以外での社会貢献やボランティア経験は説得力を持つ大きな強みになります。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/13 23:18",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2WVFKU3pYR2Utcms5amt6ejNNWEw3VG1aV1VBa2h6LXJSYl85Ny11SzE1ZEV4S09oLXZDclZKbDR1T1V4aVdDWDRRMnFFRzExdVBDZFlYdzhxcXRyNEtNdGJIMmxvMkNCTGtnQ01ETHZQNzFQdGZFVHRxOHB5Mkk?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "4f6dd7e1ef",
+          "category_id": "high",
+          "title": "【横浜国立大学】神奈川の公立高校、現役合格は何人？ 学校別一覧２０２６ データで見る高校入試",
+          "headline": "横浜国大の現役合格者数を高校別に詳細分析",
+          "points": [
+            "神奈川県内の公立高校における横浜国立大学の現役合格者数が学校別一覧データとして公開された。",
+            "地元難関国立大である横浜国大への進学実績において、どの公立高校が強いのかが客観的に把握できる。"
+          ],
+          "takeaway": "横浜国大を第一志望とする生徒は、各公立高校の合格者数推移を確認し、進度やサポート体制の優れた学校を見極めましょう。",
+          "source": "カナロコ",
+          "pub_date": "12/08 19:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uc0ZyakpYbnd4YWxNSVZVZy1Sa2NfOHdhX1ZUQjkwdmJhQkZkbHNZOUxkQ2hqZXJ3OXhJMWpoWW9fWDJNc1Jvd2Z0ZzFEVzZRU0pMOGsxWWNlV1JmeDdGNHhoU3kzcUZVZ2VIdA?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "bcf9148319",
+          "category_id": "high",
+          "title": "【国際バカロレア】私立「開智日本橋学園」と都立「国際高校」、無償化を差し引いた3年間の学費を比較【IB認定校学費比較】",
+          "headline": "開智日本橋学園と都立国際のIB学費比較",
+          "points": [
+            "私立の開智日本橋学園高校と都立国際高校について、就学支援金等の無償化を差し引いた3年間の学費を比較している。",
+            "国際バカロレア（IB）認定校を目指す家庭にとって、経済負担と教育内容のバランスを検討する好個の材料となる。"
+          ],
+          "takeaway": "IB教育を希望する場合は、授業料以外の寄付金や留学費用も含めた総額で私立と都立のマネープランをシミュレーションしておきましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 17:00",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0JQbUFpQWlfRjdwQmpjbjA0LXFtTF9vTzBRQ0hfcW5UUFc5aktWd0JjZ2R2YWk0NTZZMlNBdmdsVjZkRG8tYzIwTzBqTUViZTlSWHl6MjNyODlKclJsOFg4dUozMjRycTQzV2dkQU8zZkdQZXdoZE5zbXBvMGVaUVlnWU5CY3RPRVo5LS1B?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "3791e86473",
+          "category_id": "high",
+          "title": "令和９年度東京都立高等学校入学者選抜におけるインターネットを活用した出願について|入試案内等",
+          "headline": "令和9年度都立高校入試のネット出願導入",
+          "points": [
+            "東京都教育委員会が令和9年度（2027年度）の都立高校入学者選抜におけるインターネット出願の導入方針を発表した。",
+            "受検生や保護者の利便性向上と事務手続きの効率化を図るため、出願プロセスのデジタル化が本格化する。"
+          ],
+          "takeaway": "制度変更の初年度はシステム操作のトラブルが懸念されるため、中学3年次の夏以降は最新の出願マニュアルを早めに確認しましょう。",
+          "source": "東京都教育委員会",
+          "pub_date": "12/01 17:00",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTBLelRRdkRHYkZBcXhnaUJzZ3ZqSDU3a2pDcVpUT3BKNkQ5UzNjVmxuNjQ0S1dCQ0ZxYkhnQ3NuazZjc0cxNG1OQzhOVmVCYkJFU0prVURwYmZ4UXVMdk50VUgwSUlVbVNmZ19udWI4WktfR3pLbEJCV3E2M25ZcWR3Z0xuOVRsQW9IY0htX3hvNW0xMm5xQ2o5eE5ZRTQ?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "6a1952b0f1",
+          "category_id": "high",
+          "title": "【都立高校入試 数学】そっくり十番勝負 第3回 大問5「空間図形」田中メソッド解説",
+          "headline": "都立入試数学・大問5空間図形の攻略法を解説",
+          "points": [
+            "都立高校入試の数学で差がつきやすい大問5の空間図形を対象とした実践的な解法メソッドが公開されました。",
+            "図形の切断や体積・表面積の求め方において、時間内に確実に点数を取るためのアプローチが解説されています。"
+          ],
+          "takeaway": "過去問演習では大問5の空間図形を後回しにせず、田中メソッドを参考に相似比と三平方の定理の利用手順を再確認しましょう。",
+          "source": "YouTube",
+          "pub_date": "11/23 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TWnZ1RU9qQ0prODgyamtXZ2U1NUJqb0VLdVRXdnl4V2tKVFlRb1dMMk9tMG9FMmFBSXYtTVNQQnEzUQ?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        }
+      ]
+    },
+    "univ": {
+      "report": {
+        "title": "2027年度大学入試：難関大志向と新学部への動向分析",
+        "summary": "直近1週間は東大志望者や国公立経済系の人気拡大、新学部への大量出願が顕著です。難関大への慎重かつ積極的な志願集中が進む一方、MARCH等の私立大では理想と現実の学力ギャップへの早期対応が急務となっています。",
+        "key_trends": "東大新学部「UTokyo College of Design」に1600人超が出願するなど新設・難関領域への関心が高いです。また、国公立大の2段階選抜倍率発表や総合型選抜の不透明感を受け、より一般選抜を見据えた実質倍率を意識した出願戦略が求められています。",
+        "advice": "高1・2生は外部記述模試を活用し早期に客観的学力を把握してください。志望校判定に一喜一憂せず、定員厳格化に対応した安全校を含む現実的な併願プランのシミュレーションを今すぐ開始しましょう。",
+        "analyzed_at": "12/16 17:55"
+      },
+      "news": [
+        {
+          "id": "fd4fac1d41",
+          "category_id": "univ",
+          "title": "「MARCHくらいには行けると思っていました」。大学受験を終えた高校生が、自分の学力を初めて正しく知る瞬間",
+          "headline": "MARCHは行けるの錯覚と現実、模試で早期の客観的学力把握が必須",
+          "points": [
+            "高校生が自身の本当の学力を正しく知る瞬間は、模試や過去問演習で残酷な現実表出として訪れる傾向が強い",
+            "「何とかなる」という根拠のない期待は、受験学年初期の甘い自己評価から生じるため早期の客観視が重要"
+          ],
+          "takeaway": "高1・高2の段階から外部記述模試を受験させ、志望校との学力ギャップを数字で直視させる面談を実施してください。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "本日 07:48",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0VlQzJ0UzZsUG9kRHRBbjNjY0xNNTduWEF5MEJoOHpPR2hvakRnUWdyT3lNdk9hUzFpeFRYRlZJN2dzUEh2elJlS1lraWVxLUFBU0RnOUFqX2ZfWi1vQmZMd1lpRXBPX0g0Rk03cDF2VDZ0N0thUlhDemVZUWNxRXJmMnZtNVRKWlp2cW1R?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "80571a32d7",
+          "category_id": "univ",
+          "title": "【大学受験2027】東大志望15％増、国公立の経済系も増加",
+          "headline": "東大志望者15％増・国公立経済系も人気拡大",
+          "points": [
+            "2027年入試に向け東大志望者が15％増加し難化傾向が確実視",
+            "国公立大の経済系学部も志願者が増えており文理問わず狭き門に"
+          ],
+          "takeaway": "高2の段階から基礎固めを徹底し、模試の志望校判定に一喜一憂せず早期の対策を。",
+          "source": "リセマム",
+          "pub_date": "昨日 17:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZbXlIZ1d4OGtIYmVVOW9VVW1CTUlGUmhjd2J4ZF9rdHlJT0tybDdHYkxGRjQ0eGVKLVB4YVdiVVZOV0ZFUkdJOHVpQ1lBclRzSjB0QkE5SUZkc052?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "aa5823c489",
+          "category_id": "univ",
+          "title": "【大学受験2027】東大新学部「UTokyo College of Design」出願1,614人",
+          "headline": "東大新学部「Design」に1600人超が出願",
+          "points": [
+            "2027年新設の「UTokyo College of Design」に出願1,614人",
+            "新学部や新設学科への注目度が極めて高く初年度から激戦が予想される"
+          ],
+          "takeaway": "新設学部は過去問がなく傾向が読めないため、英語・数学の基本学力を確実につけて臨むこと。",
+          "source": "リセマム",
+          "pub_date": "12/14 11:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SazloeHNqek9obk9NVzR6R0gtd2pNd01VNzFlVW5OWmQ1Wi1uNDVnQWQ3Y3VQbFVNVmZxSV85WE9VNDNxRkJoSUZtRGRuM0E5TnBBWllpZlZUeF9q?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "9b967e5d40",
+          "category_id": "univ",
+          "title": "【大学受験2027】国公立大2段階選抜、実施予定倍率を発表…文科省",
+          "headline": "2027年国公立大2段階選抜倍率発表",
+          "points": [
+            "文部科学省が2027年度国公立大学入試における2段階選抜（予告倍率）の実施予定状況を正式に発表した。",
+            "人気学部や難関大における足切りラインの目安となるため、出願校選定の重要な判断材料となる。"
+          ],
+          "takeaway": "志望校の予告倍率と近年の志願者動向を照らし合わせ、安全校を含めた出願戦略のシミュレーションを早めに開始しましょう。",
+          "source": "リセマム",
+          "pub_date": "12/11 18:34",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03UmdpWGpMR0NNcE92NjdudnpBZlR4WkZWMWtTWVZFOU1NSGxuSUtfX1F2QWh6dHVuSlBBN3JpTlZRZDRCQVpicUN3LTR6UTZKRTVNN3N3MEVhM2JL?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "759d28a8a6",
+          "category_id": "univ",
+          "title": "【2027年度大学入試を河合塾担当者が解説（前編）】国公立・私立ともに難関大に志願者集中 「安全志向」より「慎重志向」が鮮明に",
+          "headline": "2027年度入試は難関大に志願者集中、安全より慎重志向",
+          "points": [
+            "河合塾の分析によると、国公立・私立ともに難関大学への志願者集中と「慎重志向」の傾向がより鮮明になっている。",
+            "合格の確実性を高めるため、模試の判定や過去問の傾向分析に基づいた手堅い出願戦略が求められる状況である。",
+            "安全圏と挑戦圏のバランスを見極め、早い時期から模試の志望校欄を戦略的に活用することが重要です。"
+          ],
+          "takeaway": "模試の判定基準だけに頼らず、定員厳格化を見据えた実質倍率を考慮した併願プランを作成してください。",
+          "source": "朝日新聞",
+          "pub_date": "12/03 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVeGowcmxweWpTVE9SQ2FaRnp2NERpbWdRZG9CVEp4SGFPUnBTZlNtM3FES2xQbXhnLUZneGVWeE42ZDlMcm1ZVU9ORUVBOEVtM1NwSHBn?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "bb57038af5",
+          "category_id": "univ",
+          "title": "「200万円払っても落ちた」大学入試“総合型選抜”の合格基準は不透明？ 塾依存や経済・体験格差の壁 専門家は「むしろ高校側の情報不足」指摘も…広がる“歪み”制度の現状とは",
+          "headline": "総合型選抜は不透明感と経済・体験格差が課題",
+          "points": [
+            "高額な塾依存や課外活動の格差から総合型選抜の歪みが問題視",
+            "専門家は制度そのものだけでなく高校側の情報不足も原因と指摘"
+          ],
+          "takeaway": "総合型選抜に依存しすぎず、一般選抜を見据えた学力養成を軸に据えた受験計画を立てよう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/21 18:14",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGJScGJzR1g5Nl9NUFBRTkdSNnVvQUN1d1pVTm83LTc0ODZuTXYxc1ZNQ0NMa29yelVqTDhoT1M1dERHQ013NjVRRy12RTg1aGNzc0VYVGFVT0ZzN21FTERCRjJub29PSWItLTdsVzc2UDZnTFA4bkR3UHhGQTlmMU5tSGFGbldBRkhQYkdB?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    }
+  }
+}
