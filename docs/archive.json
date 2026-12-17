@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-16T17:55:41.237081+09:00",
+  "updated_at": "2026-12-17T09:55:45.629614+09:00",
   "count": 120,
   "articles": {
+    "8e61500941": {
+      "id": "8e61500941",
+      "category_id": "junior",
+      "title": "【中学受験2027】ICT教育に力を入れている中高一貫校…学習塾が勧める31校",
+      "raw_title": "【中学受験2027】ICT教育に力を入れている中高一貫校…学習塾が勧める31校 - リセマム",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44Yjd6dGpUZjQ5MHdzT040YUlKcWpabnBlRS1HZzJkUFRIVFg3bndjSXp6TndVVHlESS1DbWpwOXQteTQ2a0tsTHRSUUxqdUhtWGs5bjNLeW9ITFNE?oc=5",
+      "pub_date": "本日 09:15",
+      "pub_iso": "2026-12-17T09:15:03+09:00",
+      "pub_ts": 1797466503,
+      "is_new": true,
+      "source": "リセマム",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 16.0,
+      "headline": "ICT教育充実の中高一貫校31選",
+      "points": [
+        "学習塾が厳選したICT環境に優れた首都圏の中高一貫校31校が公開された。",
+        "2027年度入試に向け、デバイス活用度やオンライン教育の質が志望校選定の重要指標となっている。"
+      ],
+      "takeaway": "説明会や文化祭で実際の端末活用頻度や生徒の習熟度を確認し、6年間一貫のICT環境を学校選びの軸に据えましょう。",
+      "is_ai_summary": true
+    },
     "e88d53dc97": {
       "id": "e88d53dc97",
       "category_id": "junior",
@@ -9,7 +32,7 @@
       "raw_title": "教員・塾講師ら対象「第6回中学受験研究会」2/21 - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3X2s1NUk5RWVsVElBZ2FrY2hDQVZBczM5X01fTEdlejlWVEVLRmpiSk1sUlBQMl9ONVRhb0czRERkZkZ5dXV0aXdGZ1ZXd3R0b1cyREI4VGs3ZGh6Z2xiXzlqY01iQQ?oc=5",
-      "pub_date": "本日 17:45",
+      "pub_date": "昨日 17:45",
       "pub_iso": "2026-12-16T17:45:03+09:00",
       "pub_ts": 1797410703,
       "is_new": true,
@@ -25,6 +48,29 @@
       "takeaway": "指導者は最新の出題傾向や現場の動向をアップデートし、新学年の生徒指導や保護者面談に役立てましょう。",
       "is_ai_summary": true
     },
+    "bb71b35581": {
+      "id": "bb71b35581",
+      "category_id": "univ",
+      "title": "東大・京大・医学部を目指す新受験生へ。最難関大学受験専門塾「厚胤塾」が「新受験生向け 数学Ⅲ直前補講講座」を2027年1月9日（土）・10日（日）に開講",
+      "raw_title": "東大・京大・医学部を目指す新受験生へ。最難関大学受験専門塾「厚胤塾」が「新受験生向け 数学Ⅲ直前補講講座」を2027年1月9日（土）・10日（日）に開講 - PR TIMES",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rdzBrRzVYcF9EWTM3dmFnZlB0bnNKdWQ2bmtKYnJpV3dzR0YtUmRkcmFoOU9sMXNJVzlQeDVCQW1BMFVCRl82WTJKMmtZUHYwcFBmeVdHb1hUQzNoc2xzLVcySFkxanJRQXc?oc=5",
+      "pub_date": "昨日 15:00",
+      "pub_iso": "2026-12-16T15:00:02+09:00",
+      "pub_ts": 1797400802,
+      "is_new": true,
+      "source": "PR TIMES",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 18.0,
+      "headline": "厚胤塾が新受験生向け数学Ⅲ直前補講を開講",
+      "points": [
+        "東大・京大・医学部を目指す新受験生を対象に、2027年1月9日と10日に数学Ⅲ直前補講講座を開講する。",
+        "最難関大合格の鍵を握る数学Ⅲの得点力を直前期に集中強化し、ライバルに差をつけるための実践的な内容となる。"
+      ],
+      "takeaway": "新高3生は冬期から数学Ⅲの総復習を徹底し、最難関大合格に必要な記述力と計算スピードを早期に確立しましょう。",
+      "is_ai_summary": true
+    },
     "ec0b4a5a09": {
       "id": "ec0b4a5a09",
       "category_id": "junior",
@@ -32,7 +78,7 @@
       "raw_title": "【中学受験2027】千葉推薦・公立1次結果、稲毛国際2.3倍 - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nMzh0N1Z3Q3NNcTJIWndrVHJ2bFVQMFEzS0o2UjFaNm15Z25pY3pGZEl0SUhrUlluM1JVSlBqYldMcTJlbmd2dnp6ajNBMGpqbkotOFNLazA2eTl3?oc=5",
-      "pub_date": "本日 12:15",
+      "pub_date": "昨日 12:15",
       "pub_iso": "2026-12-16T12:15:03+09:00",
       "pub_ts": 1797390903,
       "is_new": true,
@@ -55,7 +101,7 @@
       "raw_title": "早稲田大への「合格率」が高い首都圏中高一貫校ランキング 「御三家」を抑えて3位に躍進した公立一貫校は？【2026年版】〈中学受験〉 - AERA DIGITAL",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKQ3RfVmMyUDFIdVBHbGQ4bHhHLWJDTWdmR1BjWVMyaUYwTDdfTnc5S3VyeFRuZ0dtY1pFU2hOTThkTV9CakkzVHE1dnB3RUl0TUVpY3BlVVFjSV84?oc=5",
-      "pub_date": "本日 12:00",
+      "pub_date": "昨日 12:00",
       "pub_iso": "2026-12-16T12:00:00+09:00",
       "pub_ts": 1797390000,
       "is_new": true,
@@ -147,10 +193,10 @@
       "raw_title": "【大学受験2027】東大志望15％増、国公立の経済系も増加 - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZbXlIZ1d4OGtIYmVVOW9VVW1CTUlGUmhjd2J4ZF9rdHlJT0tybDdHYkxGRjQ0eGVKLVB4YVdiVVZOV0ZFUkdJOHVpQ1lBclRzSjB0QkE5SUZkc052?oc=5",
-      "pub_date": "昨日 17:15",
+      "pub_date": "12/15 17:15",
       "pub_iso": "2026-12-15T17:15:03+09:00",
       "pub_ts": 1797322503,
-      "is_new": true,
+      "is_new": false,
       "source": "リセマム",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
@@ -170,10 +216,10 @@
       "raw_title": "【中学受験2027】埼玉県1月入試の出願状況（12/15時点）栄東・開智など - リセマム",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RLVZUWUFWdjFUSVN4N0Jxb3FaVWUzb2pkdVFfbkphREplX0VnX2lYVDRDYXZRYTJsdXpjVU5EdndSWjRIbzlZOXJlZUtBdGhMVHRjX28wbVlqY0Zo?oc=5",
-      "pub_date": "昨日 15:45",
+      "pub_date": "12/15 15:45",
       "pub_iso": "2026-12-15T15:45:02+09:00",
       "pub_ts": 1797317102,
-      "is_new": true,
+      "is_new": false,
       "source": "リセマム",
       "badge_label": "📝制度・日程",
       "badge_cls": "badge-system",
@@ -216,21 +262,21 @@
       "raw_title": "慶應義塾大への「合格率」が高い首都圏中高一貫校ランキング 開成を抑えて1位になった男子校は？【2026年版】〈中学受験〉 - AERA DIGITAL",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBISXFNdXVsUlY4QlVDQUtXV3dLM3poS1NCWGY1NE5ObVJnak4wdkFpTXpUMGlQLVM4TjMxZXhNMVp5UzdheWs0MGFQSjVPQW8ydzJ4YzdNTHAyNE4t?oc=5",
-      "pub_date": "本日 12:00",
+      "pub_date": "12/15 12:00",
       "pub_iso": "2026-12-15T12:00:00+09:00",
       "pub_ts": 1797303600,
-      "is_new": true,
+      "is_new": false,
       "source": "AERA DIGITAL",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 20.5,
-      "headline": "慶應義塾大への「合格率」が高い首都圏中高一貫校ランキング 開…",
+      "score": 16.5,
+      "headline": "慶應大合格率ランキングで開成超え",
       "points": [
-        "AERA DIGITALによる「慶應義塾大への「合格率」が高い首都圏中高一貫校ランキング 開成を抑えて1位になった男子校は？【2026年版】〈中学受験〉」の最新レポートです。",
-        "中学受験における志望校選びや直前期の学習戦略に関わる重要トピックが取り上げられています。"
+        "首都圏中高一貫校の慶應義塾大学への合格率ランキングで開成高校を抑えた男子校が1位を獲得した。",
+        "付属校や難関進学校における内部進学および一般受験の合格実績構造の変化を示している。"
       ],
-      "takeaway": "最新の入試トレンドを踏まえつつ、志望校の過去問分析と日々の基礎定着をぶれずに継続していきましょう。",
-      "is_ai_summary": false
+      "takeaway": "伝統的な東大・国立志向だけでなく、高大接続改革を見据えた難関私大への合格力・進学ルートも考慮して学校を比較検討してください。",
+      "is_ai_summary": true
     },
     "eb0deb964f": {
       "id": "eb0deb964f",
@@ -292,7 +338,7 @@
       "source": "Yahoo!ニュース",
       "badge_label": "💡学習・戦略",
       "badge_cls": "badge-strategy",
-      "score": 14.0,
+      "score": 10.0,
       "headline": "東京都ESAT-J追再試験に約900人が受検",
       "points": [
         "2027年度入試に向けた東京都の英語スピーキングテスト追再試験が実施され、約900人が対象となりました。",
@@ -1060,29 +1106,6 @@
       "takeaway": "カメラ設置が学校生活や生徒の心理面に与える影響についても、オープンに話し合える家庭環境を作りましょう。",
       "is_ai_summary": true
     },
-    "4f6dd7e1ef": {
-      "id": "4f6dd7e1ef",
-      "category_id": "high",
-      "title": "【横浜国立大学】神奈川の公立高校、現役合格は何人？ 学校別一覧２０２６ データで見る高校入試",
-      "raw_title": "【横浜国立大学】神奈川の公立高校、現役合格は何人？ 学校別一覧２０２６ データで見る高校入試 - カナロコ",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uc0ZyakpYbnd4YWxNSVZVZy1Sa2NfOHdhX1ZUQjkwdmJhQkZkbHNZOUxkQ2hqZXJ3OXhJMWpoWW9fWDJNc1Jvd2Z0ZzFEVzZRU0pMOGsxWWNlV1JmeDdGNHhoU3kzcUZVZ2VIdA?oc=5",
-      "pub_date": "12/08 19:00",
-      "pub_iso": "2026-12-08T19:00:00+09:00",
-      "pub_ts": 1796724000,
-      "is_new": false,
-      "source": "カナロコ",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 10.5,
-      "headline": "横浜国大の現役合格者数を高校別に詳細分析",
-      "points": [
-        "神奈川県内の公立高校における横浜国立大学の現役合格者数が学校別一覧データとして公開された。",
-        "地元難関国立大である横浜国大への進学実績において、どの公立高校が強いのかが客観的に把握できる。"
-      ],
-      "takeaway": "横浜国大を第一志望とする生徒は、各公立高校の合格者数推移を確認し、進度やサポート体制の優れた学校を見極めましょう。",
-      "is_ai_summary": true
-    },
     "6cf5003471": {
       "id": "6cf5003471",
       "category_id": "high",
@@ -1150,6 +1173,29 @@
         "今後の大学入試全体における公平性担保とセキュリティ強化の重要な指標となる"
       ],
       "takeaway": "ルール遵守の徹底はもちろん、不正の疑いを持たれるような行為や携帯機器の持ち込みには厳重に注意するよう生徒に指導してください。",
+      "is_ai_summary": true
+    },
+    "4f6dd7e1ef": {
+      "id": "4f6dd7e1ef",
+      "category_id": "high",
+      "title": "【横浜国立大学】神奈川の公立高校、現役合格は何人？ 学校別一覧２０２６ データで見る高校入試",
+      "raw_title": "【横浜国立大学】神奈川の公立高校、現役合格は何人？ 学校別一覧２０２６ データで見る高校入試 - カナロコ",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uc0ZyakpYbnd4YWxNSVZVZy1Sa2NfOHdhX1ZUQjkwdmJhQkZkbHNZOUxkQ2hqZXJ3OXhJMWpoWW9fWDJNc1Jvd2Z0ZzFEVzZRU0pMOGsxWWNlV1JmeDdGNHhoU3kzcUZVZ2VIdA?oc=5",
+      "pub_date": "12/08 17:00",
+      "pub_iso": "2026-12-08T17:00:00+09:00",
+      "pub_ts": 1796716800,
+      "is_new": false,
+      "source": "カナロコ",
+      "badge_label": "💡学習・戦略",
+      "badge_cls": "badge-strategy",
+      "score": 10.5,
+      "headline": "横浜国大の現役合格者数を高校別に詳細分析",
+      "points": [
+        "神奈川県内の公立高校における横浜国立大学の現役合格者数が学校別一覧データとして公開された。",
+        "地元難関国立大である横浜国大への進学実績において、どの公立高校が強いのかが客観的に把握できる。"
+      ],
+      "takeaway": "横浜国大を第一志望とする生徒は、各公立高校の合格者数推移を確認し、進度やサポート体制の優れた学校を見極めましょう。",
       "is_ai_summary": true
     },
     "2933c2383c": {
@@ -2718,52 +2764,6 @@
         "最新の入試傾向や対策のノウハウを直接収集できるため、受験生・保護者にとって見逃せない重要なイベント。"
       ],
       "takeaway": "都立志望者は早めに日程を押さえ、最新の出題傾向や対策情報を収集して直前期の学習戦略に役立てましょう。",
-      "is_ai_summary": true
-    },
-    "5a6c6acd8c": {
-      "id": "5a6c6acd8c",
-      "category_id": "junior",
-      "title": "難関中学校で類題の実績！─2027年度中学入試に向けて、2026年重大ニュースを“得点源”にするTOMAS「コレ時事オンライン講座」配信中",
-      "raw_title": "難関中学校で類題の実績！─2027年度中学入試に向けて、2026年重大ニュースを“得点源”にするTOMAS「コレ時事オンライン講座」配信中 - PR TIMES",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14bERMc2lZSFVGTjYyNndnMVlwa3kySHhBRXh0QW5fMXo0WGNwWXB5TG0tdGYyVHpad1F2Yk9LRXlBcWFtTHFmeENxTXRNeFhhM1I5U1UwVUhLRzVfU1VxblhNLTI4MFZRUnc?oc=5",
-      "pub_date": "11/26 18:30",
-      "pub_iso": "2026-11-26T18:30:01+09:00",
-      "pub_ts": 1795685401,
-      "is_new": false,
-      "source": "PR TIMES",
-      "badge_label": "💡学習・戦略",
-      "badge_cls": "badge-strategy",
-      "score": 12.5,
-      "headline": "TOMAS、2026年時事を的中へ導くオンライン講座配信",
-      "points": [
-        "2027年度中学入試を見据え、2026年の重大ニュースを難関校の合格点へと直結させる特化型講座。",
-        "過去の難関中での高い類題的中実績を背景に、効率的な時事問題対策として直前期の得点源を確立。"
-      ],
-      "takeaway": "時事問題の対策を後回しにせず、今のうちから重要ニュースの背景まで深く理解する学習を取り入れましょう。",
-      "is_ai_summary": true
-    },
-    "1fba16c5f6": {
-      "id": "1fba16c5f6",
-      "category_id": "junior",
-      "title": "【2027年中学受験】何が変わる？ 午後入試・英語・併願校選び…SAPIX本部長が最新動向を解説（リセマム）",
-      "raw_title": "【2027年中学受験】何が変わる？ 午後入試・英語・併願校選び…SAPIX本部長が最新動向を解説（リセマム） - Yahoo!ニュース",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9manVEQmR1ekNUQVJoUXQ1Vi1mOUdfcWpJOE1fcHhqUUtCUjZqMWltZnh0dTlfYjM0bzlpSlRHWV9yMGw0U0lDTWZ1c0VaQUpJSU9LTGg1MDNGSmJxZ2VqWGZEa0RFUklYM1kyNk82YXhNUFFPbXEwZ2VHOXpvN0k?oc=5",
-      "pub_date": "昨日 14:45",
-      "pub_iso": "2026-11-26T14:45:02+09:00",
-      "pub_ts": 1795671902,
-      "is_new": true,
-      "source": "Yahoo!ニュース",
-      "badge_label": "📊模試・倍率",
-      "badge_cls": "badge-exam",
-      "score": 18.5,
-      "headline": "SAPIX本部長が読み解く2027年中学受験の最新動向",
-      "points": [
-        "2027年入試における午後入試の拡大、英語導入校の増加、併願校選びの劇的な変化を詳細に解説。",
-        "首都圏の上位校・難関校を目指す受験生に向け、多様化する入試制度への戦略的な適応法を提示。"
-      ],
-      "takeaway": "最新の入試トレンドを踏まえ、併願パターンの早期見直しと英語型入試・午後枠の活用可能性を検討してください。",
       "is_ai_summary": true
     }
   }
