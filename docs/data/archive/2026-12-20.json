@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "12月20日 07:05",
+  "categories": {
+    "junior": {
+      "report": {
+        "title": "首都圏中学受験の直近動向と出願・併願戦略のポイント",
+        "summary": "過去問出庫率に基づくねらい目校選定や佐久長聖の東京入試出願が本格化。早大合格率における公立一貫校の躍進や首都圏中学の生成AI・ICT活用急増など、多様な選択肢と戦略が求められる時期に推移しています。",
+        "key_trends": "佐久長聖の東京入試など遠隔・地方会場の出願受付が進行中。また、MARCHや早稲田大の合格率ランキングで女子校や公立一貫校が注目を集め、大学実績を重視した併願先の再検討が進んでいます。",
+        "advice": "過去問の取り組み状況に合わせて直前の出願校を柔軟に再調整し、無駄のない併願スケジュールを確定させましょう。また、強制的な学習による親子関係の破綻を防ぐため、計画の決定権を子どもに一部委譲してください。",
+        "analyzed_at": "12/20 07:05"
+      },
+      "news": [
+        {
+          "id": "0f72b90c0e",
+          "category_id": "junior",
+          "title": "【中学受験2027】中学過去問出庫率上位校・ねらい目校ランキング12月版",
+          "headline": "出庫率ランキングで読み解く12月版ねらい目校選定の極意",
+          "points": [
+            "過去問の需要動向を示す出庫率上位校から直前期の志望動向の急変動を正確にキャッチする",
+            "模試の偏差値だけでは見えない隠れた人気校や併願戦略の変更リスクをあらかじめ洗い出す"
+          ],
+          "takeaway": "過去問の取り組み状況に合わせて直前の出願校を柔軟に再調整し、無駄のない併願スケジュールを確定させましょう。",
+          "source": "リセマム",
+          "pub_date": "昨日 18:29",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iazNwcHRYZGxQRnRKUmtzdWw1c3JzYm5vbFJPUHZEYmJ5UGRRWmp2QnRpX3BCUFAtYkVKQ04yRkN1a0lSSU1QcTVDZUlQOHlIX1Nab2tfOVlNQm1V?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "7ee0020dd7",
+          "category_id": "junior",
+          "title": "嫌がる子に勉強させて「親子関係は最悪」 中学受験に親の本音は [東京都] [大学入学共通テスト]",
+          "headline": "強制的な学習が招く親子関係の破綻と正しい距離感の保ち方",
+          "points": [
+            "子どもが勉強を拒絶する背景にある過度なプレッシャーと親の期待のズレを客観的に検証する",
+            "感情的な衝突がもたらす直前期の学習効率低下や受験そのものへの悪影響を防ぐ必要がある"
+          ],
+          "takeaway": "学習計画の決定権を子どもに一部委譲し、親は伴走者としてメンタルケアに徹する体制へ今すぐ切り替えましょう。",
+          "source": "朝日新聞",
+          "pub_date": "昨日 09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44bHJ1RDdDVWVNcHE1aTQ4RnE4eHNWVzBScjd3d3lSbWNjVHUzNTluZXA2dTZpaTh2d2FOb0NmSGg5RVRTeDhTVnJMOVZ0TWQ4VUItQndGTFRrTmtFMWR2ZWlFb0o3M28?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "7d96fe1257",
+          "category_id": "junior",
+          "title": "中学入試出願は専用サイトで受け付け中、東京入試は１月４日まで…佐久長聖",
+          "headline": "佐久長聖の東京入試出願受付中",
+          "points": [
+            "佐久長聖中学校の中学入試出願が専用サイトで受け付けられており、東京入試は1月4日までの締切となる。",
+            "首都圏受験生にとって重要な前哨戦や併願校の選択肢として、出願手続きの期日管理に厳重な注意が必要。"
+          ],
+          "takeaway": "出願締め切り直前はアクセス集中や入力ミスが起きやすいため、専用サイトでの手続きは余裕を持って速やかに完了させましょう。",
+          "source": "読売新聞",
+          "pub_date": "12/18 14:00",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0Q2aWtzeXZlNldEYlpTelY4Vmp5WFZqUjBDVFVHWFRHNm10R2NSa0ZNdk96X28wc3UxOXctOXc3eXB2cUYtaG43bWVlVXpTdjJZaURsMnlwOGNzRnNZaXVhTzlscm0xUmtoSDg0M0xTZFZscU1YbUh0MGxsaGROQ1pXa09SZUxocVE?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "c5556ff3ff",
+          "category_id": "junior",
+          "title": "プレスリリース：首都圏の中学入試実施校に4年連続で聞いた生成AI活用 授業で活用した教員がいるとの回答、21.5%から72.0%に（PR TIMES）",
+          "headline": "首都圏中学の生成AI活用が急増",
+          "points": [
+            "首都圏の中学入試実施校を対象とした調査で、授業で生成AIを活用した教員がいる割合が21.5%から72.0%に急増した。",
+            "学校選びにおいて、ICT教育の導入スピードや新しい学習環境への適応力が各校の大きな差別化要因となっている。"
+          ],
+          "takeaway": "学校説明会やパンフレットでは、単なる端末配布にとどまらない具体的なAIやICTの授業活用実績を確認しておきましょう。",
+          "source": "毎日新聞",
+          "pub_date": "12/18 10:53",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BN1ZIOXRnT2ZSNHdqajNnbEg1VFNkM0tPdzRnVDQyZ3JTQzFCMzNISWhjREQ5UjhKcmM3ejZNLVhkS1R3U3RGSW9ONFVZanpRMGt4ZFhxbjNReE5ZZ3d5aHNscnJuaEFy?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "4fe8ea5da0",
+          "category_id": "junior",
+          "title": "MARCH合格率が高い「首都圏中高一貫校」ランキング 1位は英語に強い女子校【2026年版】 | AERA with Kids＋",
+          "headline": "MARCH合格率上位校分析と首都圏中高一貫校の大学実績",
+          "points": [
+            "英語教育に強みを持つ女子校が上位を占めるなど大学付属・系属化を視野に入れた学校選びが有効",
+            "単なる進学実績の高さだけでなく各校のカリキュラム特性が内部進学や一般選抜に与える影響を分析"
+          ],
+          "takeaway": "大学合格実績の数値だけでなく、各校の英語教育や補習体制が生徒の学習スタイルに適合するか慎重に確認しましょう。",
+          "source": "AERA DIGITAL",
+          "pub_date": "12/18 06:30",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XY1ZHeFRNVWYzOG9kcl9CTHRyYzg4NkdPRlFhTi1sSDlISUM5ZnJFVXFIdHdfMGhRMjQ5U3FTUVFHbGxLZDR5dUZ4emR2V3JGYldzcGRSQXhvOUcw?oc=5",
+          "is_new": false,
+          "badge_label": "🏅英語・検定",
+          "badge_cls": "badge-cert"
+        },
+        {
+          "id": "028f152feb",
+          "category_id": "junior",
+          "title": "早稲田大への「合格率」が高い首都圏中高一貫校ランキング 「御三家」を抑えて3位に躍進した公立一貫校は？【2026年版】〈中学受験〉",
+          "headline": "早大合格率ランキングで公立一貫校が躍進",
+          "points": [
+            "首都圏中高一貫校の早稲田大学合格率ランキングで、御三家を抑えた公立一貫校が3位にランクイン。",
+            "私立の難関校だけでなく、中高一貫化を進める公立校の進学実績が大きな注目を集めている。"
+          ],
+          "takeaway": "大学進学実績における費用対効果や独自のカリキュラムを評価し、志望校選択の視野を公立一貫校へ広げましょう。",
+          "source": "AERA DIGITAL",
+          "pub_date": "12/16 12:00",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKQ3RfVmMyUDFIdVBHbGQ4bHhHLWJDTWdmR1BjWVMyaUYwTDdfTnc5S3VyeFRuZ0dtY1pFU2hOTThkTV9CakkzVHE1dnB3RUl0TUVpY3BlVVFjSV84?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        }
+      ]
+    },
+    "high": {
+      "report": {
+        "title": "首都圏高校受験：都立改革と私立無償化の最新動向分析",
+        "summary": "直近1週間は都立高校改革構想の新展開や「未来型進学重点校」の指定、令和9年度のネット出願導入が注目された。また、神奈川から東京への私立通学時の無償化ルールなど、制度面の確認も不可欠である。",
+        "key_trends": "国際金融や探究を核とする未来型進学重点校の誕生など、都立高校の教育スタイルに大きな変化が見られる。さらに地域連携や防災力の強化など、進学実績以外の学校の魅力や特色も志望校選びの重要軸となっている。",
+        "advice": "志望校が他県にまたがる場合は各自治体の無償化上限額や支給要件を早めに確認しよう。また、新設される重点校の特色あるカリキュラムやイベント情報を収集し、従来の進学校とは異なる視点も含めて志望校選定を進めよう。",
+        "analyzed_at": "12/20 07:05"
+      },
+      "news": [
+        {
+          "id": "3262252b41",
+          "category_id": "high",
+          "title": "【2027年度入試】私立高校無償化、神奈川県から東京都に通うと学費はいくら？入学金も解説",
+          "headline": "神奈川から東京の私立高校に通う場合の無償化と学費負担",
+          "points": [
+            "神奈川県から東京都の私立高校へ通学する際の学費や入学金の実質負担額を詳細に検証する。",
+            "自治体間の制度差異や対象基準を確認し、家庭の経済的負担を正確に見積もることが重要。"
+          ],
+          "takeaway": "志望校が他県にまたがる場合は、各自治体の最新の無償化上限額と支給要件を早めに確認しておきましょう。",
+          "source": "選挙ドットコム",
+          "pub_date": "昨日 13:15",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zX2lZaWVoaG9jZ2dGMXRBUHp0QU8wVmR2bnNQOWhEbF9mOU9NM3J4SWxjNl9sbXR4OVlUNElfb1pCODZfTFEzdTh6OFpKclZhbG4zcTc2NjdZSWJnVmVF?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "65fe1ed8a8",
+          "category_id": "high",
+          "title": "選挙大好き井上咲楽「今日も午後に宮崎へ」 司会びっくり「都立高校TIPSフォーラム」 （スポニチアネックス）",
+          "headline": "井上咲楽氏が司会の都立高校TIPSフォーラム開催",
+          "points": [
+            "選挙好きで知られるタレントの井上咲楽氏が司会を務め、都立高校の魅力を発信するフォーラムが実施された。",
+            "都立高校の最新情報や独自の取り組みを広くアピールし、受験生の関心を高める狙いがある。"
+          ],
+          "takeaway": "イベント等の発信情報を活用し、学校見学や説明会だけでは見えにくい都立高校の最新トレンドを掴みましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "昨日 12:35",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhTDF1ZmNUSzJRMUlKdmg4SmJOcXhDVmJzUjl2cHQ4bno5OFVTVldsRTE2cnc4Z1N0cE8wWU84dkpTVzJkWDBLUkpINWtQaER4d1BxZUd2RVAzUzh1OHpIMWQySnlINWd4UG9WX3dqcGZ2R1hwUUxaZlFVTFBnOTQ?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "98a5119521",
+          "category_id": "high",
+          "title": "都立高校で行われた避難所運営訓練に近隣町会の皆様と参加しました🧯 : ブログ : 足立区議会 長井まさのりホームページ",
+          "headline": "都立高校の防災訓練に地域連携の動き",
+          "points": [
+            "足立区内の都立高校で近隣町会と合同の避難所運営訓練が実施された。",
+            "地域防災の拠点としての都立高校の役割と地域住民との連携が強化されている。"
+          ],
+          "takeaway": "志望校選びの際は、部活動や進学実績だけでなく災害時の地域貢献や防災体制への取り組みも確認しておきましょう。",
+          "source": "公明党",
+          "pub_date": "12/18 21:09",
+          "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPdW1HVEI2M0RGbWdCSFlQWG1SVDNQaS11SDBtNTAzcFpvcUVpQzNiUEpnbjVCd0xKOXNNZFN1S1RHa2tZQ2VYNmVqZHppU3ExMElUaWl1RFE1bFdwT3lTRUlHeUUwWlRCWGZMcEgtMThsSU1WMnBVRXBBTXVOUnk1MHVVMVp4aDVUTnByN3BaQWRiZjhzVHlpSDFUZzl0TldudWpLY29ibzE1dEFWWS1yRXRMWTQybDJneE9zYWJINVB5Y1ViR2k1V0RfY1FaLXRrU3ZzOHJzS1dlWjlHYWJ4WDhfVGdOVGdxenJKeWUyVV9lSDB1bjViY3ZzS29lc1ZFY3lJanl3UmFyakVDODQ5NUhsZlYyQ1Iya0g5VE02bEtMR1A5Y2U4S2tiZDc2NzQteWJXY252MUk4U1NTSnUyU2JkLVhXTEx4VHdCaVI2X0JITXpiY18tVWoxR3FUbldwTHMzY0pmel9pSXBacFBhUzdjd2NHUQ?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "db6bf42096",
+          "category_id": "high",
+          "title": "都立高校で新たに「未来型進学重点校」指定 国際金融や探究を核に",
+          "headline": "都立高校に国際金融や探究を核とする未来型進学重点校が誕生",
+          "points": [
+            "国際金融や探究学習を教育の核に据えた新しい未来型進学重点校が都立高校で新たに指定された。",
+            "これまでの進学実績重視から、グローバル社会や専門領域に対応する先進的なカリキュラムへの転換を図る。"
+          ],
+          "takeaway": "新設される重点校の教育内容をチェックし、従来の進学校とは異なる特色あるカリキュラムを見据えて志望校を選定しましょう。",
+          "source": "教育新聞",
+          "pub_date": "12/18 20:55",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mZ1dXaFhzQ2hhUEJ5RzY4aEF2ZXltVl8ySnc4QUFvWUdGTHcyYnVKalFlT1V0NWhBMDZ3Umsza2NXYnRxZlRiTEhETGwteUpUSmNxZVV3?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "a5077e6fa1",
+          "category_id": "high",
+          "title": "都立高校改革構想中間まとめ、新たな教育スタイルや学校づくり",
+          "headline": "都立高校改革構想の新展開と教育スタイル",
+          "points": [
+            "都立高校改革構想の中間まとめが公表され新たな教育スタイルが提示された。",
+            "時代ニーズに対応した柔軟な学校づくりや学習環境の刷新が進められている。"
+          ],
+          "takeaway": "今後の学校説明会では新改革構想によるカリキュラム変更や独自の教育プログラムに注目して情報を集めましょう。",
+          "source": "リセマム",
+          "pub_date": "12/18 11:00",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sbVFtN0k3N0JXZ25rN0tWSmk2b2J4VFA1dVZUZ3VsZTdMVXhyWlc1dmU1TnZndVBZRHpUOW1ocDdzZjlKMWdxTUx2T0ZBOHAzTFd5a2ZxazFiQlNoVzhySi1feHJodw?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "3791e86473",
+          "category_id": "high",
+          "title": "令和９年度東京都立高等学校入学者選抜におけるインターネットを活用した出願について|入試案内等",
+          "headline": "令和9年度都立高校入試のネット出願導入",
+          "points": [
+            "東京都教育委員会が令和9年度（2027年度）の都立高校入学者選抜におけるインターネット出願の導入方針を発表した。",
+            "受検生や保護者の利便性向上と事務手続きの効率化を図るため、出願プロセスのデジタル化が本格化する。"
+          ],
+          "takeaway": "制度変更の初年度はシステム操作のトラブルが懸念されるため、中学3年次の夏以降は最新の出願マニュアルを早めに確認しましょう。",
+          "source": "東京都教育委員会",
+          "pub_date": "12/01 17:00",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTBLelRRdkRHYkZBcXhnaUJzZ3ZqSDU3a2pDcVpUT3BKNkQ5UzNjVmxuNjQ0S1dCQ0ZxYkhnQ3NuazZjc0cxNG1OQzhOVmVCYkJFU0prVURwYmZ4UXVMdk50VUgwSUlVbVNmZ19udWI4WktfR3pLbEJCV3E2M25ZcWR3Z0xuOVRsQW9IY0htX3hvNW0xMm5xQ2o5eE5ZRTQ?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    },
+    "univ": {
+      "report": {
+        "title": "共通テスト直前対策と新傾向への対応、受験費用への備え",
+        "summary": "直近1週間は、共通テストの持ち込み機器厳格化や新科目情報1の解説公開、直前模試の実施が相次ぎました。また2027年共通テスト検定料値上げなど、入試コストへの関心も高まっています。",
+        "key_trends": "スマートウォッチ等の持ち込み禁止など試験運用が厳格化しています。さらに得意科目を活かせる一般選抜や新科目情報1対策など、多様化・早期化する試験制度への適応が急務となっています。",
+        "advice": "会場には電子機能のない純粋な腕時計を必ず持たせてください。高1・2生は共通テスト値上げを見据えた早期のマネープラン共有と模試を活用した弱点補強を進めましょう。",
+        "analyzed_at": "12/20 07:05"
+      },
+      "news": [
+        {
+          "id": "16b2547f6a",
+          "category_id": "univ",
+          "title": "大学入試センターが1月16日からの共通テストでスマートウォッチを時計に使わないよう注意 かばんの外なら電源オフでも不正行為",
+          "headline": "共通テストの時計使用に厳格化、スマートウォッチは不正行為に",
+          "points": [
+            "1月16日開始の共通テストより、スマートウォッチ等のかばん外での所持は電源オフでも即時不正行為となる。",
+            "電子機器の誤持込を防ぐため、受験生は当日必ず従来型のアナログ腕時計を用意し対策を徹底する必要がある。"
+          ],
+          "takeaway": "会場への持ち込み機器の規定を再確認し、電子機能のない純粋な腕時計を必ず持たせましょう。",
+          "source": "スマートウォッチライフ",
+          "pub_date": "昨日 18:06",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hZ2w1RkV2RGtYMG5MVWxDSmh6U2N2N3FaOFpYUHloRFdyRHJfdjI1OGVIOFFQZUlVWkhYU1FPRjdRbm80Z09QNVg3Tk5JUQ?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "4ebff01200",
+          "category_id": "univ",
+          "title": "大学入試＃共通テスト＃情報１ 2026年第2問A（15点）問題・解答・解説 - 朝倉みきはる（アサクラミキハル）",
+          "headline": "新科目「情報1」2026年共通テスト第2問Aの解説が公開",
+          "points": [
+            "新課程で導入された共通テスト「情報1」の第2問A（配点15点）について、専門家による詳細な解説が公開された。",
+            "思考力やプログラミング的思考が問われる新試験の傾向を掴み、直前期の得点力底上げに活用できる。"
+          ],
+          "takeaway": "新傾向の「情報1」は過去問や公開解説を活用し、失点しやすい思考問題の解法パターンを再確認させましょう。",
+          "source": "選挙ドットコム",
+          "pub_date": "昨日 09:25",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsY1BXQ3lvSmx1QzlhVTZ5ZmxmYlJUNkhPQ2Q5OExQUFowLUc3TkEtTzNabEI1a2Zvd1k4eVlob0F3djlfc244OF9TTVhKV0pfdU9sNGhnaGVzRm9SQ2c?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "4c8b04dc18",
+          "category_id": "univ",
+          "title": "【大学受験】京進7校舎「共通テストリアル」1/17-18…無料",
+          "headline": "京進が京都・滋賀の7校舎で共通テストリアル無料模試を1月実施",
+          "points": [
+            "入試の早期化・多様化に対応するため、京進の大学受験TOPΣが本番さながらの「共通テストリアル」を1月17・18日に無料開催。",
+            "京都・滋賀の主要7校舎で実施され、直前期の受験生に本番形式のシミュレーションと実践的な演習機会を提供する。"
+          ],
+          "takeaway": "直前期の得点力向上と本番の緊張感に慣れるため、近隣の受験生は積極的に無料模試を活用して弱点を補強しよう。",
+          "source": "リセマム",
+          "pub_date": "12/18 11:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44Y0VYaXNtSzM3Vmgwbzl6RjBuWXc0LXYwQXNsMXEtOVNrR05vT3FkYXUzUEVvQndBQTdkanJEdkdwbTZfeGZEam9POXNuRGY5dDlIMXhqaUNLTWNT?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "6716657ba3",
+          "category_id": "univ",
+          "title": "【叡啓大学】国公立大学、もう1校受験できる！大学入試共通テストの得意科目を活かせる一般選抜｜1月21日オンライン入試説明会開催",
+          "headline": "叡啓大学が共通テストの得意科目を活かせる一般選抜説明会を開催",
+          "points": [
+            "国公立大学でありながら共通テストの得意科目を有効に活かせる一般選抜の仕組みを解説するオンライン説明会を1月21日に実施。",
+            "国公立大の併願パターンを増やしたい受験生にとって、出願戦略の幅を大きく広げる貴重な情報源となる。"
+          ],
+          "takeaway": "併願校の選択肢を広げるため、共通テストの高得点科目を活かせる入試方式を検討中の受験生は説明会に参加を。",
+          "source": "山陽新聞",
+          "pub_date": "12/18 11:11",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5NV80Q19XNFNNUUFZbmhDSW9OWTc1c0xmNV9mV0hqV29DaTJQMFQ0dVN1dWVjRHl1R3dGRzdVTmdaYnlBSWpqRzkxamh2TkdGSnc?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "6ba9729da8",
+          "category_id": "univ",
+          "title": "「大学受験～入学まで」いくらかかる？2027年1月の共通テストは検定料1万8000円「私立の初年度の金額」を学部系統別に見る",
+          "headline": "2027年共通テスト検定料値上げと私立大学の学部別学費負担",
+          "points": [
+            "2027年1月実施の共通テスト検定料が1万8000円へ引き上げられ受験生の金銭的負担が増加する。",
+            "私立大学の初年度納付金は学部系統によって大きな差があり、事前の綿密な資金計画が不可欠である。"
+          ],
+          "takeaway": "高1・高2段階から志望学部の初年度納付金を調査し、共通テストの値上げも加味したリアルな受験予算を家庭で早めに共有しましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/17 20:19",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MdnBJMW5GNG1lSGVTb09feU9VdVJXR3gyQ184X2VfeDltR0VYZ256NW44S0QwV3ZxNVhkUzAxbndhMHJ0bDY3VlhfcFpwU2kydGtrUUhBM3NhZGxFOWN0bnF4TDg2aUNlWlozV1JiUXNETG54c3pVMk9mdzFzYkU?oc=5",
+          "is_new": false,
+          "badge_label": "🏅英語・検定",
+          "badge_cls": "badge-cert"
+        },
+        {
+          "id": "cb8f8af400",
+          "category_id": "univ",
+          "title": "入試の早期化・多様化に対応！京都・滋賀の主要7校舎で本番さながらの無料模試を開催 京進の大学受験TOPΣ『大学入学共通テストリアル 2027』1月17・18日実施",
+          "headline": "京進が早期化・多様化する大学入試に対応する無料の直前模試を実施",
+          "points": [
+            "変化する入試制度や早期化のトレンドに対応するため、京進が『大学入学共通テストリアル 2027』の実施を決定。",
+            "高まる共通テストの重要性に対し、最新の出題傾向に合わせた正確な学力測定と直前対策を無料で受講できる。"
+          ],
+          "takeaway": "新課程入試を見据える高1・高2生も、早期からの共通テスト対策として模試の活用法を講師と相談しておこう。",
+          "source": "Digital PR Platform",
+          "pub_date": "12/17 13:05",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9MQ1FfOF9NTkt2WUlmT3BOdllzR01CczlKdmpmUEF0bWktaVhkU1VxOVJjWXBSNzV5cUtSRW1iaWlwUXc?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        }
+      ]
+    }
+  }
+}
