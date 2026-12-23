@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "12月24日 08:43",
+  "categories": {
+    "junior": {
+      "report": {
+        "title": "【中学受験】生成AI活用急増と地方校・中堅校の動向分析",
+        "summary": "直近1週間は首都圏中学における生成AI活用の急増（72%）や、埼玉入試初戦・栄東の算数重視型増加が話題となりました。さらに偏差値40〜50台校の難化傾向や、探究学習を重視する学校選択の動きが加速しています。",
+        "key_trends": "逗子開成の水族館作りに代表される体験型・探究プログラムが志望校選びの新たな判断基準となっています。また、首都圏中学の生成AI導入拡大に伴い、デジタル学習への適応力が求められるなど、学校の教育内容が多様化しています。",
+        "advice": "新小5以下は難関校合格者の学習ルーティンを参考に早期の情報収集を行いましょう。直近で佐久長聖などの東京会場を受験する場合は1月4日までの出願締切を厳守し、スケジュール管理を徹底してください。",
+        "analyzed_at": "12/24 08:43"
+      },
+      "news": [
+        {
+          "id": "1d2d11bd05",
+          "category_id": "junior",
+          "title": "【逗子開成】中３生が水族館作りに挑戦「考えるだけでなく、本当に作ってみたい」＝中学受験特集",
+          "headline": "逗子開成の中3生が校内で水族館作りに挑戦",
+          "points": [
+            "逗子開成の中3生が自ら計画して水族館をゼロから作るプロジェクトに挑戦し話題となっている。",
+            "単なる机上の学習にとどまらず、思考力と実践力を養うアクティブな探究学習の好事例である。"
+          ],
+          "takeaway": "志望校選びでは、体験型学習や探究プログラムがどれだけ充実しているかも重要な判断基準に加えましょう。",
+          "source": "読売新聞",
+          "pub_date": "本日 05:01",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUW5CWDBNOVhLQkNuWmlqLUtzMzZUTUtyMXJpX0phWEotUFJudHYxMUF2amVwbzBESUFYWlUyMUVZRHNxZ01OdFpqdHp6ZDROZDdGN0t3VGh6QXlEWkpCMG9GLWM0NWNlUEI3NG53dTEyVE5FNk0wWk5YUmxLaDhNZFUyTWpxY0ZOa1E?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "8be6760da4",
+          "category_id": "junior",
+          "title": "【中学受験生・保護者／参加無料】2027年度最新入試分析と難関中合格親子の本音を一挙公開",
+          "headline": "2027年度最新入試分析と難関中合格親子の本音",
+          "points": [
+            "2027年度の中学入試に向けた最新動向の分析と、難関校に合格した家庭のリアルな体験談が公開される。",
+            "参加費無料でオンライン等でもアクセスしやすく、最新の受験トレンドを把握する絶好の機会となる。"
+          ],
+          "takeaway": "新小5以下の保護者は、早期から難関校合格者の家庭学習のルーティンやモチベーション管理法を情報収集しましょう。",
+          "source": "ニコニコニュース",
+          "pub_date": "本日 04:45",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PTHJXVVExMEFFWEJLc25XakZaRUVMRDFKcE85WExKUWp5MDhHNjlRdThFeGpUMDJxdHlZWGVpTlJpWlV5TWtHUzNiWDNTS25saGU2dkp2cWxpUkxMTEc3VFdyQlQ3eXlUV2Q4YUgySEJaVFpTaEd1cXZ1cw?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "cf883eaef4",
+          "category_id": "junior",
+          "title": "【中学受験】新小5-6対象「難関実力判定テスト」栄光1/16-17",
+          "headline": "栄光ゼミナールが新小5・6対象の難関実力判定テスト",
+          "points": [
+            "栄光ゼミナールが新小5と新小6を対象とした「難関実力判定テスト」を1月16日から17日に実施する。",
+            "難関校を目指す受験生集団の中で現在の実力を正確に測り、今後の学習課題を明確にする模試である。"
+          ],
+          "takeaway": "新学年を控えたこの時期の模試結果を分析し、苦手分野を冬休みや春期講習までに必ず克服させましょう。",
+          "source": "リセマム",
+          "pub_date": "昨日 17:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IQnpyRHVFUDVIRGMyeWNSLU54REZTMWN3aXhEM3ZHaXltQzhWbE9vbHZlMVdCakhHcXRsWGtBSGlPSGpHUFRDc2NSYmlkUjNYNTdCa1NSRmRQcU5i?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "44341a1496",
+          "category_id": "junior",
+          "title": "2026年EduA読まれた記事ランキング【受験編】 中学受験は名門校と志望動向、大学受験は合格者数に注目",
+          "headline": "朝日新聞EduAが2026年受験記事ランキングを発表",
+          "points": [
+            "朝日新聞EduAの2026年受験編ランキングで、中学受験は名門校や志望動向に関する記事が特に注目を集めた。",
+            "保護者の関心が、個別校の特色だけでなく全体の最新トレンドや変化する志望動向に向いていることが示された。"
+          ],
+          "takeaway": "世間の注目動向を参考にしつつ、模試の偏差値だけで学校を選ばず、各校の教育理念や最新の動向を丁寧に確認しましょう。",
+          "source": "朝日新聞",
+          "pub_date": "昨日 15:03",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQ0Jmd0ZEcllacEp4M2lYWG8zaFBpSHhDOHRDTGZCdkVXSmMzMzNVTFdPamJod3psNEdLcFp2TktfM1BKQVcteEl4aU9Kbng2OXR3Z3l3?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "8aabe63f23",
+          "category_id": "junior",
+          "title": "首都圏の中学入試実施校、授業での生成AI活用が72％に 4年間で3倍超、校務活用は86.7％〜ONETES調査から",
+          "headline": "首都圏中学の生成AI活用が急増",
+          "points": [
+            "授業での生成AI活用校が72%に達し、4年間で3倍超へと急拡大しています。",
+            "校務での活用も86.7%に達し、学校現場のデジタル化と教育環境が大きく変化しています。"
+          ],
+          "takeaway": "ICT教育に積極的な学校の増加を意識し、デジタル端末を活用した学習への適応力を家庭でも育みましょう。",
+          "source": "教育家庭新聞社",
+          "pub_date": "昨日 09:21",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfb0c3NG5pbnhTVXkyWHdJYnFIRzMtUEtmOFI5WG5QUmd1SWFxYXZ4REdZZXhNUHA3RUhVakdER3U5MDJ3MUFFY2dNa3VzME95LS1Z?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "49b3654756",
+          "category_id": "junior",
+          "title": "中学入試の出願「東京会場」は１月４日まで、試験日１１・１２日…佐久長聖",
+          "headline": "佐久長聖の東京会場出願は1月4日まで",
+          "points": [
+            "佐久長聖の中学入試・東京会場の出願受付が1月4日までと迫っています。",
+            "試験日は1月11日・12日に設定されており、地方校の首都圏会場受験の重要日程となっています。"
+          ],
+          "takeaway": "地方校の東京会場試験を活用する場合は、出願締切日を今すぐ確認し、スケジュールミスを防ぎましょう。",
+          "source": "読売新聞",
+          "pub_date": "12/22 12:00",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaEI2ZEM4VWc3Ml90eXFNb2lFWU9EbmR1VlZDa0NYLUdSZE5WbF9YeXAzdVh2MjM3YUhFMEtERnM4SEg3LWJNdzRaMl9kcFAyaFFHRUhlNzhiSHB6YkRfSkN3a0xtdktiSGtZakhPZUVnOGVUNi1oZzhFdWkzRzM5aEp6eEtnZlB0dVE?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    },
+    "high": {
+      "report": {
+        "title": "千葉県ネット出願マニュアル公開と首都圏の探究学習・グローバル化の動向",
+        "summary": "千葉県公立高の2027年入試に向けたネット出願マニュアルが公開され直前確認が進む中、都立高校では探究学習やグローバルな視野を養うフォーラムや特別授業が相次ぎ、首都圏全体の入試で思考力や自己表現力の重要性が高まっています。",
+        "key_trends": "千葉県では出願手続きのデジタル化に向けた準備が本格化しています。また、都立高校改革やTIPSフォーラムを通じて、単なるペーパーテストの点数だけでなく、自ら問いを立て深掘りしたプロセスや国際的な視野が推薦・総合型選抜で重視される傾向が強まっています。",
+        "advice": "千葉県の受験生・保護者はネット出願マニュアルを一読し、推奨端末や必要書類を早めに準備して操作ミスのリスクを防ぎましょう。推薦や自己PRを控える生徒は、自身の関心事を深掘りしたプロセスを言語化する練習を徹底してください。",
+        "analyzed_at": "12/24 08:43"
+      },
+      "news": [
+        {
+          "id": "cda43a14af",
+          "category_id": "high",
+          "title": "【レポート】「都立高校TIPSフォーラム2026」の探究学習発表に感じた人間の考える力",
+          "headline": "都立TIPSフォーラム2026：AI時代の探究学習が示す人間の思考力の本質",
+          "points": [
+            "都立高校TIPSフォーラム2026が開催され、生徒たちによる高度な探究学習の成果発表が行われた。",
+            "知識の暗記偏重から脱却し、AIには代替できない人間の深い思考力や表現力を問う活動が注目されている。"
+          ],
+          "takeaway": "推薦入試や自己PR文対策では、単なる活動実績の列挙ではなく、自ら問いを立て深掘りしたプロセスを言語化する練習が不可欠です。",
+          "source": "千葉テレビ放送株式会社",
+          "pub_date": "昨日 16:56",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITFVlRFJFN3RhcTc5YnVWa1ZnMkZzb2xvWnUwa2NjSy1QVHZURXNsODUzOFJXOFBCSnlDcGJqOUJNUjRPUGhpTExlZ0w4SXlxbzlvNXhOMVpDdHVkMVlz?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "8719c11bfb",
+          "category_id": "high",
+          "title": "ニューヨーク大学卒業生と都立高校生との交流イベント|12月",
+          "headline": "都立高校生とNY大卒業生が交流：12月開催イベントで視野を広げる",
+          "points": [
+            "東京都は12月に、都立高校生とニューヨーク大学卒業生との国際交流イベントを実施する予定である。",
+            "グローバルな進路意識の醸成や、海外大学進学も含めた多様なキャリアパスを描く契機となる取り組みである。"
+          ],
+          "takeaway": "英語の外部検定試験の活用や留学経験は総合型選抜や推薦入試の強力な武器になります。早めに最新の国際交流プログラム情報を確認しましょう。",
+          "source": "都庁総合ホームページ",
+          "pub_date": "昨日 16:08",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2TThVb0pNUnRGQ3k1ZDhyUm1BMGJZZ05MaXJpUVZicDgtbkRfaURFUlkyZDJ2SXZqbDR0X0p3RUxtbHdvOC0tMV9GLW1iT0VyU3BpTWZ5SjJUUWM4MUstZXNkMXJ5S1lhcEdyZWVtTW9qekNR?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "06f79ac385",
+          "category_id": "high",
+          "title": "【高校受験2027】千葉県公立高入試、ネット出願マニュアル公開（リセマム）",
+          "headline": "千葉県公立高ネット出願マニュアル公開、2027年入試に向け直前確認を",
+          "points": [
+            "千葉県公立高校入試におけるネット出願の具体的な手順を解説した公式マニュアルが公開された。",
+            "2027年度入試の受検生や保護者がシステムトラブルを防ぎ、事前準備を万全にするために不可欠な情報となる。"
+          ],
+          "takeaway": "操作ミスによる出願漏れを防ぐため、今のうちにマニュアルを一読し、推奨端末や必要書類の準備を進めましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/21 17:15",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15WG5scUR4SWk4eHlUS0plUU8zbDd6VkJhaV8tWVE4ZjFENHNvZDlMU2lGYlRoZ3JNbWFKQmlaNVZmQkpTR0dpMnE5VVIxSXM0bXVMRk9FblotNjVyUjFiOEtkLWw0dzUzTnRWdVV0RWJfX1ptYXJvZV90WTRRbGc?oc=5",
+          "is_new": false,
+          "badge_label": "📍千葉注目",
+          "badge_cls": "badge-chiba"
+        },
+        {
+          "id": "f9a2a2896f",
+          "category_id": "high",
+          "title": "「都立高校TIPSフォーラム2026」が開催！ 東大教授が高校生世代に贈る「探求の深め方」に井上咲楽も共感",
+          "headline": "都立高校TIPSフォーラム開催、探求学習の深め方に注目が集まる",
+          "points": [
+            "東大教授による「探求の深め方」をテーマにした講演が行われ、タレントの井上咲楽も共感を示した。",
+            "近年の都立高校入試や学校生活で重視される探求活動の意義と、主体的な学びの重要性が示された。"
+          ],
+          "takeaway": "推薦入試や総合型選抜を視野に入れる生徒は、日頃の学習から自分の関心事を深く掘り下げる姿勢を意識しましょう。",
+          "source": "ｄメニューニュース",
+          "pub_date": "12/21 14:50",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KNlNldk9WMFRLa0I3NldvUFJfRUdRX2t2NFpna1Zfd29vYmxDbFRQMmo2RnlmeG9wdmtTd0FBLUktemJ6RmZjQXJKM2ZvQ3N4OWNYOWJoakhxRkpFSDZvWmxtb0ZJbFR6algtWUVBWTJ4dE05OUp5UENR0gF_QVVfeXFMTlBtUnZHNjlzWUZoNnJjU0tMMjhvY2lEN2NzQi13WlpaLWtyUTFlM1FKX1IybkN6c255cm8wMlB1dlRjUnF1ZjR3OGxvUXRobE9tUV9sR18xckR5T0NMaFFOQWMzYXdKQTBsUlk3dks4ZjVzY1R0NXVoV3hReGU2TQ?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "1959f8c583",
+          "category_id": "high",
+          "title": "こどもスマイルムーブメントの特別授業を都立高校で開催！平井一夫が語る「世界にひらく自分の可能性」とは",
+          "headline": "都立高校で特別授業を開催、平井一夫氏がグローバルな視野を伝授",
+          "points": [
+            "こどもスマイルムーブメントの一環として、平井一夫氏による特別授業が都立高校で開催された。",
+            "「世界にひらく自分の可能性」をテーマに、生徒へ広い視野を持つことの重要性とキャリア教育が提供された。"
+          ],
+          "takeaway": "グローバル化が進む受験・社会を見据え、単にテストの点数だけでなく将来の目標や視野を広げる意識を持ちましょう。",
+          "source": "ｄメニューニュース",
+          "pub_date": "12/21 05:04",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemZ1cVFScWVlSGRKcGxEWC0talVKQjlaNnpRRGhoM0NkUThnOTVjRklJQVBkeTM4dkM3UnYzOEE3Tm1tZXBiZXotUFBHbkhvSjdTUHRfQVhKZzVFRGlINFZOcDJLeUlHWDh4WmtFMW02UHBBOG5nTXdJZGdhN1VyQzVSYW7SAYABQVVfeXFMUEU5RWJSOGhoZlJCckhUdjYyakRscjUzdWlxbWJMYklwV3R2dG1NWTN6UXJKOEEzT3NDY0p1NVRLZkt1Qjhnckg1VGdCSk5LM0pyQWdKWVdQbC11SkFINzFreWJmbFY3Q2NWT29qeTRMV3pEOEYzeTBBa1cteVVqY0c?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "6f06eb0c2f",
+          "category_id": "high",
+          "title": "【藤岡・富岡・安中地区の動くグラフ】富岡1.01倍に回復、8校定員割れ 《群馬県公立高校入試2027 第2回進路希望調査》（7）",
+          "headline": "群馬県公立高第2回進路希望調査、富岡高が1.01倍に回復し8校定員割れ",
+          "points": [
+            "2027年春の群馬県公立高校入試に向けた第2回進路希望調査で、富岡高校の倍率が1.01倍に回復した。",
+            "一方で全体としては8校で定員割れが継続しており、地区ごとの志望動向の二極化が浮き彫りとなっている。"
+          ],
+          "takeaway": "志望校の最新の倍率変動を直近の模試結果と照らし合わせ、出願先決定に向けた安全・挑戦のバランスを再確認しましょう。",
+          "source": "上毛新聞電子版",
+          "pub_date": "12/20 20:30",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HNnBYZVdVaGdoTUItNGVsUHp4OGljRTJwN2ZpZUNIOG95dkRtRkpnM2ZnX1VGbjFxb0lKRzBaakdGSWhCbXdQcHRuaWFnTDQ3eUpoRUJCMERRZw?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    },
+    "univ": {
+      "report": {
+        "title": "2026・2027年入試動向分析：新科目「情報1」と得意科目重視の戦略",
+        "summary": "直近1週間は2026年共通テスト「情報1」の対策開始や、関学大・叡啓大などによる得意科目重視の一般選抜方針が相次いで発表された。文系人気と安全志向が高まる中、大学入試の多様化する選抜方式に対応した戦略が求められている。",
+        "key_trends": "新科目「情報1」は得点差がつきやすく早期対策が不可欠である。また、関学大の2027年入試など得意科目を活かせる方式や系統別統合が進んでおり、配点や科目選択の有利不利を見極めた併願戦略の構築が重要となっている。",
+        "advice": "公開された「情報1」の過去問解説や対策講座を活用し、早期に問題傾向を把握すること。また、共通テストの得意科目を活かせる入試方式や説明会情報を確認し、安全校の確保と攻めの併願作戦を具体的に組み立てよ。",
+        "analyzed_at": "12/24 08:43"
+      },
+      "news": [
+        {
+          "id": "5506b993a8",
+          "category_id": "univ",
+          "title": "大学入試 ＃共通テスト ＃情報１ 2026年全問題・解答解説～市議＆予備校講師として～",
+          "headline": "2026年共通テスト「情報1」の対策開始",
+          "points": [
+            "2026年度共通テストの全問題と解答解説が選挙ドットコムで公開され注目を集めている。",
+            "市議兼予備校講師の視点からプログラミングやデータ活用の実践的な解法分析が期待される。"
+          ],
+          "takeaway": "新課程で導入された「情報1」は得点差がつきやすいため、過去問や公開解説を活用して早期に問題傾向を把握させましょう。",
+          "source": "選挙ドットコム",
+          "pub_date": "昨日 19:55",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYTkZZQXNpdUlSejl0Zm5HSmdzWFBFWnhyV1ZWenZnajdRSUhTZmNMOU1pUkpockxqOHlzYXRoandEWUZuWVlCSWUzOW9BTmFaU1JSazdRYXIxdGQwTlE?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "2ba74d2cfb",
+          "category_id": "univ",
+          "title": "【大学受験2027】関西学院大、得意科目を生かせる入試が充実…一般入試は1/22まで出願可",
+          "headline": "関西学院大2027年入試は得意科目重視",
+          "points": [
+            "関西学院大学は受験生の得意科目を最大限に生かせる多様な一般入試方式を充実させている。",
+            "2027年度入試に向けた一般選抜の出願受付は1月22日まで実施されており出願準備を急ぐ必要がある。"
+          ],
+          "takeaway": "配点や科目選択の有利不利を過去問分析と併せて検証し、自分の得意科目が最大限に活きる方式を戦略的に選択させましょう。",
+          "source": "リセマム",
+          "pub_date": "昨日 10:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaUzVtOFFfQlFnQlM4VXFYV3JlLUhXd3l6YnlmdUJ5cUx6V1VZX2Uxd2VVOFV6aTYyMVJXNy0yOGw3alhpTnFiaTQwZG1CQXpfa3JZOWhYTzRIVzJj?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "67dcf1663a",
+          "category_id": "univ",
+          "title": "大学入試で使える「読解力検定」が誕生 AI研究での気づきが始まり [大学入学共通テスト]",
+          "headline": "新思考力を測る「読解力検定」が誕生",
+          "points": [
+            "AI研究の知見を背景に大学入試での活用を視野に入れた新たな読解力検定が新たに開発された。",
+            "共通テストや個別試験で求められる深い思考力や文章読解のプロセスを測る指標として期待される。"
+          ],
+          "takeaway": "外部検定の活用を見据え、単なる暗記型ではなく論理的な思考力や文章の背景を読み解くトレーニングを日常から積ませましょう。",
+          "source": "朝日新聞",
+          "pub_date": "昨日 09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DZUFDSWtHTkdCNVM4WEI0bUJxRk9CZ2M1ZUY4enJKQ3VvYm9NRmRCZnJBSVJQOTlkV01PR0VpQ2JGdDh1ZzJCbE9XRFo4MzQ0YmRXVFktZXFSdEc4b1VzdXdueUZuZEk?oc=5",
+          "is_new": true,
+          "badge_label": "🏅英語・検定",
+          "badge_cls": "badge-cert"
+        },
+        {
+          "id": "2cb011faad",
+          "category_id": "univ",
+          "title": "2027年度入試特集：梨花女子大学、大学入試センター試験で815名中323名を系統別に統合選抜、薬学部は「A」群に移動、理科探求に6%の加算",
+          "headline": "梨花女子大の2027年度入試で系統別統合",
+          "points": [
+            "2027年度入試で梨花女子大学はセンター試験利用により815名中323名を系統別に統合選抜する。",
+            "薬学部が「A」群へ移動し理科探求に6%の加算点が課されるなど理系特有の配点変動に注意が必要だ。"
+          ],
+          "takeaway": "海外・他国の難関大入試における配点変更や系統別募集の動向を把握し、理系選択者は加算点や群の移動に合わせた対策をとりましょう。",
+          "source": "亜州日報",
+          "pub_date": "昨日 06:12",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXdnc3VUR0dDhqVE9RcUJKTHQweGlxQXRBOWZDUlhfQUNfX2lJUmxpQklkcXFja0VPMkJoeDV1M29TMi1pclNMY1UzZDV1VklaTzF0TzRwYlh3ZUdF?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "6716657ba3",
+          "category_id": "univ",
+          "title": "【叡啓大学】国公立大学、もう1校受験できる！大学入試共通テストの得意科目を活かせる一般選抜｜1月21日オンライン入試説明会開催",
+          "headline": "叡啓大学が共通テストの得意科目を活かせる一般選抜説明会を開催",
+          "points": [
+            "国公立大学でありながら共通テストの得意科目を有効に活かせる一般選抜の仕組みを解説するオンライン説明会を1月21日に実施。",
+            "国公立大の併願パターンを増やしたい受験生にとって、出願戦略の幅を大きく広げる貴重な情報源となる。"
+          ],
+          "takeaway": "併願校の選択肢を広げるため、共通テストの高得点科目を活かせる入試方式を検討中の受験生は説明会に参加を。",
+          "source": "山陽新聞",
+          "pub_date": "昨日 06:09",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5NV80Q19XNFNNUUFZbmhDSW9OWTc1c0xmNV9mV0hqV29DaTJQMFQ0dVN1dWVjRHl1R3dGRzdVTmdaYnlBSWpqRzkxamh2TkdGSnc?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "1229c9027b",
+          "category_id": "univ",
+          "title": "大学入試の一般選抜、文系が人気 「安全志向でもチャレンジを」 [大学入学共通テスト]",
+          "headline": "一般選抜は文系人気と安全志向が顕著に",
+          "points": [
+            "大学入試の一般選抜において文系学部の人気が高まっており安全志向の傾向が強く見られている。",
+            "過度な安全志向に陥る受験生に対し、アナリストは確実な併願に加え積極的なチャレンジを推奨している。"
+          ],
+          "takeaway": "倍率上昇が予想される文系学部を受験する際は、安全校の確保と同時に合格可能性を広げる攻めの併願作戦を組み立てましょう。",
+          "source": "朝日新聞",
+          "pub_date": "昨日 06:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DUU1fb0trbm5WQ2ZrVzVhZXpNbWFFT3J2RWtXYTJnZ2otTVhZdU5lV2JMaURkc1FmSWFLSmJ5NWxCdlNrNE1jM2hSVTRiUmN4SlUteGhSQzhibXg5NWttanJ1U3BUS0U?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    }
+  }
+}

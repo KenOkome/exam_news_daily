@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-23",
-  "total_days": 87,
+  "latest_date": "2026-12-24",
+  "total_days": 88,
   "dates": [
+    {
+      "date": "2026-12-24",
+      "updated_at": "12月24日 08:43",
+      "label": "12/24",
+      "total_news": 18
+    },
     {
       "date": "2026-12-23",
       "updated_at": "12月23日 08:48",
