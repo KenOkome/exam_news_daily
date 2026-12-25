@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "12月26日 08:26",
+  "categories": {
+    "junior": {
+      "report": {
+        "title": "過去最多予想の首都圏中学入試：埼玉初戦と多様化する選択肢への戦略",
+        "summary": "受験者数過去最多予想の中学入試において、埼玉・千葉の初戦校出願が本格化し、四大塾以外の名門塾や中高一貫校の多様な動向が注目を集めています。制度改革や学費上昇も重なり、冷静な情勢分析が不可欠となっています。",
+        "key_trends": "埼玉県私立中の出願が始まり、栄東や開智などの動向が東京本命生のメンタルに影響を与えています。また、千葉県立中の検査1日化や神奈川共学校の躍進など、入試環境や学校選択の多様化が加速しています。",
+        "advice": "模試の偏差値だけに頼らず、最新の倍率や出願状況を踏まえた現実的な併願パターンを再構築しましょう。また、特待制度や家計のキャッシュフローも家族で共有し、直前演習で過去問の得点率を確実に引き上げてください。",
+        "analyzed_at": "12/26 08:26"
+      },
+      "news": [
+        {
+          "id": "87bfe7257c",
+          "category_id": "junior",
+          "title": "【独自調査】中学受験の塾関係者161人が選ぶ「“四大塾以外”の名門塾」ランキング（首都圏編） 本当の実力派はここだ！",
+          "headline": "首都圏四大塾以外で注目される実力派名門塾の最新評価",
+          "points": [
+            "塾関係者161人が選んだ四大塾以外の名門塾ランキングが新潮QUEで公開された。",
+            "大手以外の隠れた指導力や合格実績を持つ実力派の学習環境が浮き彫りになった。"
+          ],
+          "takeaway": "大手塾のカリキュラムにとらわれず、子どもの特性や学習スタイルに合わせた併塾や転塾の選択肢として面談で活用しよう。",
+          "source": "新潮QUE",
+          "pub_date": "本日 07:04",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1La19XNTFiX1djNm9CeF9aemtlaXkySlk3VVZwU1lxRHZ2QXlyekEzMmZlcWZpQmF1eG85dHl6Yk5NNWZBT2pJWEppYzlkVXct?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "e829a948af",
+          "category_id": "junior",
+          "title": "中学入試、受験者は過去最多の予想 増える「ボリュームゾーン」 [大学入学共通テスト]",
+          "headline": "中学受験者数は過去最多予想、拡大するボリュームゾーン",
+          "points": [
+            "朝日新聞の報道によると中学入試の受験者数は過去最多となる見込みである。",
+            "中堅層のボリュームゾーンが急増しており、安全校選びが一層重要になっている。"
+          ],
+          "takeaway": "模試の偏差値だけで判断せず、併願パターンの再構築と最新の倍率変動データを踏まえた現実的な出願作戦を急ぎ策定しよう。",
+          "source": "朝日新聞",
+          "pub_date": "本日 06:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16WXdFRG5Zc0JrVXM1N3VrNjNCLUh0c1Zzc0FneGtDckF4dDNFNTdGd0pzMXhmcFV2Ty15bFIwcWw3TFc0dUJDTGJjX2RsRVpxLTduai1teVlnaFFVelNXM2dDOUMwZlE?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "9457b95020",
+          "category_id": "junior",
+          "title": "【中学受験2027】埼玉県私立中の出願状況（12/24時点）栄東・開智など",
+          "headline": "埼玉県私立中の12/24時点出願状況と主要校動向",
+          "points": [
+            "栄東や開智など埼玉県主要私立中の12月24日時点における出願状況が判明した。",
+            "前哨戦となる埼玉入試の動向は、首都圏全体の中学入試トレンドを占う指標になる。"
+          ],
+          "takeaway": "埼玉・千葉の初戦校の結果は本命の東京・神奈川入試のメンタルに直結するため、直前演習で過去問の得点率を確実に引き上げよう。",
+          "source": "リセマム",
+          "pub_date": "昨日 19:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iVWxta1RJUTN3Mm8wWnVZMk92TUlXNS1kTDlRLVpGXzVHQzJKa2l1M05meG5pN1JXSGtOTkFHUzZYTzBtSU45RWNzS2dSU29aVlBGS19zTHExZU54?oc=5",
+          "is_new": true,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "c0b3de751f",
+          "category_id": "junior",
+          "title": "【中学受験2027】【高校受験2027】都内私立中の初年度納付金107万円、高校は103万円",
+          "headline": "都内私立中の初年度納付金が平均107万円に到達",
+          "points": [
+            "都内私立中学校の初年度納付金平均が107万円、高校が103万円であることが分かった。",
+            "学費の高騰が進む中、教育費の総額を見据えた長期的な資金計画が不可欠である。"
+          ],
+          "takeaway": "特待生制度や授業料軽減助成金の活用条件を事前に確認し、複数年を通した家計のキャッシュフローを家族で共有しておこう。",
+          "source": "リセマム",
+          "pub_date": "昨日 13:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fR3VJWGVndmhOblE4S1ppejAyLXF6R0FFclBRS296QmYzd256YlFTZXpzcGNmZ0p5TF9iTFhiT2pyRF9zVEI4czJKek1tRWFBWEdwMnMxd19rMVZV?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "a60a12b6d7",
+          "category_id": "junior",
+          "title": "「中学受験研究会」を開催 実施直後の2027年の入試問題を解説、東京で2月",
+          "headline": "2027年入試問題を速報解説する中学受験研究会が2月開催",
+          "points": [
+            "実施直後の2027年入試問題を徹底解説する中学受験研究会が2月に東京で開催される。",
+            "最新の出題傾向の変化や各校の合否を分けたポイントがいち早く明らかになる。"
+          ],
+          "takeaway": "新小6や低学年の保護者は、最新のトレンド変化を先回りして把握するために研究会のレポートや過去問分析を学習計画に反映させよう。",
+          "source": "朝日新聞",
+          "pub_date": "昨日 11:01",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZWE9SUmo2Z0Z1S3hYQ0xvamdFSnRlQnBCV183Q0pUTDNFTFFkOTFxN2w5OUxtTFRPXzdER09yWWJBV2ZlVmoyaVlpaElzYm1Wa3lnOGRGSXlQVE84QjM5TjRXeWY?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "add8eb105d",
+          "category_id": "junior",
+          "title": "注目の「開智横浜国際」躍進の「鎌倉国際文理」、「横浜英和」「公文国際」の女子動向は？神奈川共学校【首都圏中学入試2027】",
+          "headline": "神奈川共学校の注目校躍進と女子動向の最新トレンド",
+          "points": [
+            "開智横浜国際の躍進や鎌倉国際文理、横浜英和、公文国際の女子動向が注目されている。",
+            "神奈川エリアの共学校や国際系私立中の人気が高まり、入試難易度に影響を与えている。"
+          ],
+          "takeaway": "神奈川・東京西側の併願校選定では、英語教育や共学化に伴う最新の出題傾向の変更点を確認し、過去問演習の優先順位を調整しよう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "昨日 10:00",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHRCSjNkek1zTTNvdnRYcjhpVFFCeWhTS2pKbDE1c0x6M0VnRF9XaEJYaGNEUlJHSFhLNEVsV3pOWGp2Z0FyUHBMaDk1bTRQcThRaDNKZkFYM2dNVk9oYzdRR2xYTTZNMWlhNlRZU0IwUGtMdGwxWVhCV0dkSm9ZekszVVoxaUlf?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        }
+      ]
+    },
+    "high": {
+      "report": {
+        "title": "首都圏高校受験の最新動向：CBT導入と出願・内申対策の要点",
+        "summary": "直近1週間では、都立高校入試における小テスト等のCBT化推進や、千葉県公立高のネット出願マニュアル公開など、入試のデジタル化と制度改革が急ピッチで進んでいます。また、TIPSフォーラムを通じた探究学習への注目も高まっています。",
+        "key_trends": "都立高入試でのCBT導入検討により、ペーパーテスト以外のデジタル端末対応力が問われる流れが加速しています。さらに、千葉県の2027年入試に向けたネット出願マニュアルの公開や、無料の内申点計算ツールが登場し、事前の準備と数値管理の重要性が増しています。",
+        "advice": "まずは無料の内申点計算ツールを活用して現状の数値を正確に把握しましょう。千葉県の受験生はネット出願マニュアルに目を通して推奨端末や必要書類を確認し、都立視野の層はオンライン模試や学習アプリでCBT形式に慣れておくことが重要です。",
+        "analyzed_at": "12/26 08:26"
+      },
+      "news": [
+        {
+          "id": "38cb55ed51",
+          "category_id": "high",
+          "title": "都立高校入試での導入も視野に、小テストや定期テストのCBT化推進 都教委",
+          "headline": "都立高入試も視野に小テスト等のCBT化が本格推進",
+          "points": [
+            "都教委が校内テストのCBT化を推進し、将来的には都立高校入試への導入も視野に入れた検討が進められている。",
+            "タブレット等のICT端末を活用した解答方式への移行は、今後の受検生の学習スタイルや対策に大きな影響を与える。"
+          ],
+          "takeaway": "ペーパーテストだけでなく、デジタル端末での記述や選択に慣れるため、日頃からオンライン模試や学習アプリを活用しておこう。",
+          "source": "日本教育新聞電子版 NIKKYOWEB",
+          "pub_date": "昨日 16:55",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hZUgzOXNudGRDYWVsUkl0ZmlyOHNFQ3dLclRLbXFGaURYRjhxczdSeUthNU9vTDFrVTRKem5JWG96VEFtNmMyQ21IYnhVelhxN2lZ?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "5a21775353",
+          "category_id": "high",
+          "title": "「都立高校TIPSフォーラム2026」開催レポート",
+          "headline": "「都立高校TIPSフォーラム2026」開催の最新動向",
+          "points": [
+            "最新の都立高校入試の傾向や学校選びのポイントを発信する「都立高校TIPSフォーラム2026」が開催された。",
+            "各校の特色や求められる学力層、効果的な受検準備に関する最新情報が受験関係者の間で共有されている。"
+          ],
+          "takeaway": "志望校選定の幅を広げるため、フォーラム等で得られた最新の学校別評価や入試変更点を早めに面談で確認しよう。",
+          "source": "オリコンニュース",
+          "pub_date": "昨日 10:46",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5YlNQR29JT3FZMnNwLXU3RkxyZkliVUF1OE5ud21SZGkyRlo3VDNrSkk4MGtxMVhBZXp1dThKc2hvai02c3lyekxCMXNLMm5fX0NYam1fdDdYZw?oc=5",
+          "is_new": true,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "4cfb6a041e",
+          "category_id": "high",
+          "title": "ペンギン家庭教師、内申点がわかる無料の計算ツール 東京・神奈川・大阪の公立高校入試に対応",
+          "headline": "内申点計算ツールが無料公開、東京等に対応",
+          "points": [
+            "ペンギン家庭教師が東京・神奈川・大阪の公立入試向けの内申点計算ツールを無料でリリースした。",
+            "複雑な副教科の換算や地域ごとの計算方法の違いを手軽に把握し、受験対策に活用できる。"
+          ],
+          "takeaway": "志望校合格に必要な内申点の下限を早めに把握するため、今すぐツールを活用して現状を数値化しよう。",
+          "source": "ICT教育ニュース",
+          "pub_date": "12/24 16:59",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yS2hONGhNcHktS2REUklxaVpTdHMybVVaNGdUY3dIX2VRcGRMSGZ3Y0JkQnJZX2xNckxrVXBubGtJVndTUGNCTW4tMExacXhxSUxXT0h4ekdkb1dN?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "b5e5a11537",
+          "category_id": "high",
+          "title": "〈先生のことは黙っておく〉〈ありがてぇ〉都立高校教諭が生徒と住居侵入…裁判で判明した”やり取り”（FRIDAY）",
+          "headline": "都立高教諭の住居侵入事件、裁判で発覚",
+          "points": [
+            "都立高校の教諭が生徒との間で住居侵入事件を起こしていたことが裁判のやり取りで判明した。",
+            "教職倫理の崩壊や学校現場のガバナンス欠如が露呈し、教育行政や保護者間に大きな衝撃を与えた。"
+          ],
+          "takeaway": "学校選びでは進学実績だけでなく、教員のモラルや生徒へのサポート体制も慎重に見極める視点を持とう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/24 10:00",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tTWJVXzRVcmp2eVZCRG0yb2QzOTlDTWxCSDBEdFFKSXhEWXhfZE42S0l5S0NPYU5mTzV5YzVjT3B0OUhvZklaSHJQRkRnUU5GZ3VZeUhTRVZfWjVTSU1MZU1SX2kwVzByWmxobEdwTkpCdTVRRmVwOERXazJmNFE?oc=5",
+          "is_new": false,
+          "badge_label": "💡学習・戦略",
+          "badge_cls": "badge-strategy"
+        },
+        {
+          "id": "cda43a14af",
+          "category_id": "high",
+          "title": "【レポート】「都立高校TIPSフォーラム2026」の探究学習発表に感じた人間の考える力",
+          "headline": "都立TIPSフォーラム2026：AI時代の探究学習が示す人間の思考力の本質",
+          "points": [
+            "都立高校TIPSフォーラム2026が開催され、生徒たちによる高度な探究学習の成果発表が行われた。",
+            "知識の暗記偏重から脱却し、AIには代替できない人間の深い思考力や表現力を問う活動が注目されている。"
+          ],
+          "takeaway": "推薦入試や自己PR文対策では、単なる活動実績の列挙ではなく、自ら問いを立て深掘りしたプロセスを言語化する練習が不可欠です。",
+          "source": "千葉テレビ放送株式会社",
+          "pub_date": "12/23 16:56",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITFVlRFJFN3RhcTc5YnVWa1ZnMkZzb2xvWnUwa2NjSy1QVHZURXNsODUzOFJXOFBCSnlDcGJqOUJNUjRPUGhpTExlZ0w4SXlxbzlvNXhOMVpDdHVkMVlz?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "06f79ac385",
+          "category_id": "high",
+          "title": "【高校受験2027】千葉県公立高入試、ネット出願マニュアル公開（リセマム）",
+          "headline": "千葉県公立高ネット出願マニュアル公開、2027年入試に向け直前確認を",
+          "points": [
+            "千葉県公立高校入試におけるネット出願の具体的な手順を解説した公式マニュアルが公開された。",
+            "2027年度入試の受検生や保護者がシステムトラブルを防ぎ、事前準備を万全にするために不可欠な情報となる。"
+          ],
+          "takeaway": "操作ミスによる出願漏れを防ぐため、今のうちにマニュアルを一読し、推奨端末や必要書類の準備を進めましょう。",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/21 17:15",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15WG5scUR4SWk4eHlUS0plUU8zbDd6VkJhaV8tWVE4ZjFENHNvZDlMU2lGYlRoZ3JNbWFKQmlaNVZmQkpTR0dpMnE5VVIxSXM0bXVMRk9FblotNjVyUjFiOEtkLWw0dzUzTnRWdVV0RWJfX1ptYXJvZV90WTRRbGc?oc=5",
+          "is_new": false,
+          "badge_label": "📍千葉注目",
+          "badge_cls": "badge-chiba"
+        }
+      ]
+    },
+    "univ": {
+      "report": {
+        "title": "【大学受験AI調査】文系安全志向と共通テスト動向の徹底分析",
+        "summary": "過去1週間、共通テストの志願者数や現役生割合の減少傾向が判明し、浪人生比率の上昇による激しい得点争いが予想されます。また、一般選抜では文系人気と安全志向が顕著となり、各大学で得意科目を活かした多様な入試方式の導入が進んでいます。",
+        "key_trends": "関西学院大や叡啓大学など、共通テストの得意科目を活かせる入試方式が注目を集めています。さらに新課程の「情報1」対策や、海外難関大における系統別統合・理科探求の加算など、受験生の選択肢と配点戦略の重要性が増しています。",
+        "advice": "文系学部を受験する層は安全校の確保と攻めの併願作戦を両立させてください。「情報1」や得意科目を最大限に活かせる配点方式を過去問分析とともに再検証し、基礎固めを急ぎつつ戦略的な出願プランを構築しましょう。",
+        "analyzed_at": "12/26 08:26"
+      },
+      "news": [
+        {
+          "id": "5dcc6419e8",
+          "category_id": "univ",
+          "title": "【共通テスト2027】志願者数は前年度並み、2年連続で現役減…旺文社分析",
+          "headline": "共通テスト2027志願者数は前年並み、現役生割合は2年連続で減少傾向",
+          "points": [
+            "旺文社の分析によると、2027年共通テストの全体の志願者数は前年度と同水準を維持する見通し。",
+            "少子化と進路多様化の影響により、現役生の志願者割合は2年連続で減少するトレンドが続いている。"
+          ],
+          "takeaway": "現役生の割合低下は浪人生の比率上昇を意味するため、私立大の一般選抜や共通テスト利用では従来以上に厳しい得点争いが予想され、基礎固めを急ぐべきです。",
+          "source": "リセマム",
+          "pub_date": "12/24 17:15",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpQm8yeHhrSHBTYXFyYmNRYzVrQ0hXazFUUkpTcHQzaHg3cGlGd0EtWWtUb0xqS0FuVWdJcHROTWtkOG1HLXd4a0xTcFF4em5jUjMwVnJ6MTFjbXNmSENYX1Y5bUpUUQ?oc=5",
+          "is_new": false,
+          "badge_label": "📊模試・倍率",
+          "badge_cls": "badge-exam"
+        },
+        {
+          "id": "5506b993a8",
+          "category_id": "univ",
+          "title": "大学入試 ＃共通テスト ＃情報１ 2026年全問題・解答解説～市議＆予備校講師として～",
+          "headline": "2026年共通テスト「情報1」の対策開始",
+          "points": [
+            "2026年度共通テストの全問題と解答解説が選挙ドットコムで公開され注目を集めている。",
+            "市議兼予備校講師の視点からプログラミングやデータ活用の実践的な解法分析が期待される。"
+          ],
+          "takeaway": "新課程で導入された「情報1」は得点差がつきやすいため、過去問や公開解説を活用して早期に問題傾向を把握させましょう。",
+          "source": "選挙ドットコム",
+          "pub_date": "12/23 19:55",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYTkZZQXNpdUlSejl0Zm5HSmdzWFBFWnhyV1ZWenZnajdRSUhTZmNMOU1pUkpockxqOHlzYXRoandEWUZuWVlCSWUzOW9BTmFaU1JSazdRYXIxdGQwTlE?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "2ba74d2cfb",
+          "category_id": "univ",
+          "title": "【大学受験2027】関西学院大、得意科目を生かせる入試が充実…一般入試は1/22まで出願可",
+          "headline": "関西学院大2027年入試は得意科目重視",
+          "points": [
+            "関西学院大学は受験生の得意科目を最大限に生かせる多様な一般入試方式を充実させている。",
+            "2027年度入試に向けた一般選抜の出願受付は1月22日まで実施されており出願準備を急ぐ必要がある。"
+          ],
+          "takeaway": "配点や科目選択の有利不利を過去問分析と併せて検証し、自分の得意科目が最大限に活きる方式を戦略的に選択させましょう。",
+          "source": "リセマム",
+          "pub_date": "12/23 10:15",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaUzVtOFFfQlFnQlM4VXFYV3JlLUhXd3l6YnlmdUJ5cUx6V1VZX2Uxd2VVOFV6aTYyMVJXNy0yOGw3alhpTnFiaTQwZG1CQXpfa3JZOWhYTzRIVzJj?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "2cb011faad",
+          "category_id": "univ",
+          "title": "2027年度入試特集：梨花女子大学、大学入試センター試験で815名中323名を系統別に統合選抜、薬学部は「A」群に移動、理科探求に6%の加算",
+          "headline": "梨花女子大の2027年度入試で系統別統合",
+          "points": [
+            "2027年度入試で梨花女子大学はセンター試験利用により815名中323名を系統別に統合選抜する。",
+            "薬学部が「A」群へ移動し理科探求に6%の加算点が課されるなど理系特有の配点変動に注意が必要だ。"
+          ],
+          "takeaway": "海外・他国の難関大入試における配点変更や系統別募集の動向を把握し、理系選択者は加算点や群の移動に合わせた対策をとりましょう。",
+          "source": "亜州日報",
+          "pub_date": "12/23 06:12",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXdnc3VUR0dDhqVE9RcUJKTHQweGlxQXRBOWZDUlhfQUNfX2lJUmxpQklkcXFja0VPMkJoeDV1M29TMi1pclNMY1UzZDV1VklaTzF0TzRwYlh3ZUdF?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "6716657ba3",
+          "category_id": "univ",
+          "title": "【叡啓大学】国公立大学、もう1校受験できる！大学入試共通テストの得意科目を活かせる一般選抜｜1月21日オンライン入試説明会開催",
+          "headline": "叡啓大学が共通テストの得意科目を活かせる一般選抜説明会を開催",
+          "points": [
+            "国公立大学でありながら共通テストの得意科目を有効に活かせる一般選抜の仕組みを解説するオンライン説明会を1月21日に実施。",
+            "国公立大の併願パターンを増やしたい受験生にとって、出願戦略の幅を大きく広げる貴重な情報源となる。"
+          ],
+          "takeaway": "併願校の選択肢を広げるため、共通テストの高得点科目を活かせる入試方式を検討中の受験生は説明会に参加を。",
+          "source": "山陽新聞",
+          "pub_date": "12/23 06:09",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5NV80Q19XNFNNUUFZbmhDSW9OWTc1c0xmNV9mV0hqV29DaTJQMFQ0dVN1dWVjRHl1R3dGRzdVTmdaYnlBSWpqRzkxamh2TkdGSnc?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        },
+        {
+          "id": "1229c9027b",
+          "category_id": "univ",
+          "title": "大学入試の一般選抜、文系が人気 「安全志向でもチャレンジを」 [大学入学共通テスト]",
+          "headline": "一般選抜は文系人気と安全志向が顕著に",
+          "points": [
+            "大学入試の一般選抜において文系学部の人気が高まっており安全志向の傾向が強く見られている。",
+            "過度な安全志向に陥る受験生に対し、アナリストは確実な併願に加え積極的なチャレンジを推奨している。"
+          ],
+          "takeaway": "倍率上昇が予想される文系学部を受験する際は、安全校の確保と同時に合格可能性を広げる攻めの併願作戦を組み立てましょう。",
+          "source": "朝日新聞",
+          "pub_date": "12/23 06:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DUU1fb0trbm5WQ2ZrVzVhZXpNbWFFT3J2RWtXYTJnZ2otTVhZdU5lV2JMaURkc1FmSWFLSmJ5NWxCdlNrNE1jM2hSVTRiUmN4SlUteGhSQzhibXg5NWttanJ1U3BUS0U?oc=5",
+          "is_new": false,
+          "badge_label": "📝制度・日程",
+          "badge_cls": "badge-system"
+        }
+      ]
+    }
+  }
+}
