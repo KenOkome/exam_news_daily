@@ -506,7 +506,7 @@ def summarize_with_gemini(category_name, news_items, api_key, archive_cache):
         }
     }
 
-    models_to_try = ["gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-flash-latest"]
+    models_to_try = ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-3.1-flash-lite"]
 
     for model in models_to_try:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -782,7 +782,7 @@ def generate_weekly_ai_report(category_id, category_name, news_items, api_key, s
 
     report_obj = None
     if api_key:
-        models_to_try = ["gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-flash-latest"]
+        models_to_try = ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-3.1-flash-lite"]
         for model in models_to_try:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             body = {
